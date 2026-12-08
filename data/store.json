@@ -2,7 +2,7 @@
  "version": 1,
  "jobs": {
   "provider": {
-   "index": 150,
+   "index": 300,
    "cycles": 0
   }
  },
@@ -717,7 +717,7 @@
       "Proveedor"
      ],
      "rank": 127,
-     "seen": 1796693212503,
+     "seen": 1796693347363,
      "audioStreams": 1,
      "evidence": [
       "[RD+] Torrentio 1080p The.holdovers.2023.1080p-dual-lat-cinecalidad.re.mp4 👤 2 💾 2.37 GB ⚙️ Cinecalidad Dual Audio / 🇲🇽 The.holdovers.20"
@@ -734,15 +734,4596 @@
     "Drama"
    ],
    "rating": 79
+  },
+  "tt4154796": {
+   "id": "tt4154796",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 75,
+     "seen": 1796693347363,
+     "audioStreams": 34,
+     "evidence": [
+      "[RD+] Torrentio 4k HDR Avengers.endgame.2019.2160p.x265.hdr.5.1-dual-lat-cinecalidad.link.mkv 👤 3 💾 7.48 GB ⚙️ Cinecalidad Dual Audio / 🇲",
+      "[RD+] Torrentio 4k HDR Avengers - Endgame (2019) (2160p BluRay x265 HEVC 10bit HDR AAC 7.1 Tigole) [QxR] 👤 27 💾 7.43 GB ⚙️ 1337x 🇬🇧 / 🇪"
+     ]
+    }
+   },
+   "name": "Avengers: Endgame",
+   "poster": "https://images.metahub.space/poster/small/tt4154796/img",
+   "background": "https://images.metahub.space/background/medium/tt4154796/img",
+   "description": "After the devastating events of Avengers: Infinity War (2018), the universe is in ruins. With the help of remaining allies, the Avengers assemble once more in order to reverse Thanos' actions and restore balance to the universe.",
+   "releaseInfo": "2019",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "rating": 84
+  },
+  "tt11280740": {
+   "id": "tt11280740",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 75,
+     "seen": 1796693347363,
+     "audioStreams": 6,
+     "evidence": [
+      "[RD+] Torrentio 4k DV | HDR Severance.S01.Eng.Fre.Ger.Ita.Por.Spa.2160p.WEBMux.DV.HDR.HEVC.Atmos-SGF Severance.S01E01.Eng.Fre.Ger.Ita.Por.Sp",
+      "[RD+] Torrentio 1080p Severance.S01.Eng.Fre.Ger.Ita.Por.Spa.1080p.WEBMux.AVC.Atmos-SGF Severance.S01E01.Eng.Fre.Ger.Ita.Por.Spa.1080p.WEBMux"
+     ]
+    }
+   },
+   "name": "Severance",
+   "poster": "https://images.metahub.space/poster/small/tt11280740/img",
+   "background": "https://images.metahub.space/background/medium/tt11280740/img",
+   "description": "Mark leads a team of office workers whose memories have been surgically divided between their work and personal lives. When a mysterious colleague appears outside of work, it begins a journey to discover the truth about their jobs.",
+   "releaseInfo": "2022–",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Sci-Fi"
+   ],
+   "rating": 86
+  },
+  "tt0038650": {
+   "id": "tt0038650",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 76,
+     "seen": 1796693347363,
+     "audioStreams": 4,
+     "evidence": [
+      "[RD+] Torrentio 1080p Эта (прекрасная) замечательная жизнь / It's a Wonderful Life / ?Que bello es vivir! / La vie est belle [1946 HD MKV 10",
+      "[RD+] Torrentio 1080p Que Bello es Vivir [MicroHD][1080 px][AC3 -Castellano-AC3-Ingles+Subs][ES-EN] 👤 0 💾 5.63 GB ⚙️ MejorTorrent 🇬🇧 / \ud83c"
+     ]
+    }
+   },
+   "name": "It's a Wonderful Life",
+   "poster": "https://images.metahub.space/poster/small/tt0038650/img",
+   "background": "https://images.metahub.space/background/medium/tt0038650/img",
+   "description": "An angel is sent from Heaven to help a desperately frustrated businessman see the value of his own life.",
+   "releaseInfo": "1947",
+   "genres": [
+    "Drama",
+    "Family",
+    "Fantasy"
+   ],
+   "rating": 86
+  },
+  "tt0185906": {
+   "id": "tt0185906",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 76,
+     "seen": 1796693347363,
+     "audioStreams": 8,
+     "evidence": [
+      "[RD+] Torrentio 1080p Band.Of.Brothers.S01.COMPLETE.1080p.BluRay.REMUX.MULTi.DTS-HD.MA.VC1-BEN.THE.MEN Band.Of.Brothers.S01E01.1080p.BluRay.",
+      "[RD+] Torrentio 1080p Band of Brothers - Fratelli al fronte (2001 ITA-ENG-ESP-FRE) [COMPLETA][1080p] 1. Currahee.mkv 👤 6 💾 4.38 GB ⚙️ Torr"
+     ]
+    }
+   },
+   "name": "Band of Brothers",
+   "poster": "https://images.metahub.space/poster/small/tt0185906/img",
+   "background": "https://images.metahub.space/background/medium/tt0185906/img",
+   "description": "The men of Easy Company, 506th Parachute Infantry Regiment, train for war and fight across Europe during World War II, forging bonds of brotherhood amid the brutal realities of combat.",
+   "releaseInfo": "2001",
+   "genres": [
+    "Action",
+    "Drama",
+    "History"
+   ],
+   "rating": 94
+  },
+  "tt27681354": {
+   "id": "tt27681354",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 77,
+     "seen": 1796693347363,
+     "audioStreams": 15,
+     "evidence": [
+      "[RD+] Torrentio 4k HDR In.The.Grey.2026.2160p.UHD.BluRay.REMUX.HDR.MULTi.TrueHD.Atmos.H265-BTM 👤 49 💾 57.84 GB ⚙️ EXT Multi Audio / 🇬🇧 /",
+      "[RD+] Torrentio 4k En la zona gris (In the Grey) (2026) [4k 2160p][Esp] 👤 100 💾 15.84 GB ⚙️ Wolfmax4k 🇬🇧 / 🇪🇸 En la zona gris (In the "
+     ]
+    }
+   },
+   "name": "In the Grey",
+   "poster": "https://images.metahub.space/poster/small/tt27681354/img",
+   "background": "https://images.metahub.space/background/medium/tt27681354/img",
+   "description": "A covert team of elite operatives are living in the shadows. When a ruthless despot steals a billion-dollar fortune, they're sent to steal it back--an impossible heist that erupts into a deadly game of strategy, deception and surv...",
+   "releaseInfo": "2026",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ],
+   "rating": 63
+  },
+  "tt0108778": {
+   "id": "tt0108778",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 77,
+     "seen": 1796693347363,
+     "audioStreams": 6,
+     "evidence": [
+      "[RD+] Torrentio 1080p Friends (1994) All Seasons (1-10) 1080p H264 (Spanish & English - Audio & Sub) S01/Friends_S01E01_The One Where Monica",
+      "[RD+] Torrentio 720p Friends Temporada 01 BRrip 720p Spanish (x264+aac)(Hi10) Friends 1x01 - Episodio Piloto 720p (Spa)(x264+aac)(Hi10).mkv "
+     ]
+    }
+   },
+   "name": "Friends",
+   "poster": "https://images.metahub.space/poster/small/tt0108778/img",
+   "background": "https://images.metahub.space/background/medium/tt0108778/img",
+   "description": "The personal and professional lives of six friends living in the Manhattan borough of New York City.",
+   "releaseInfo": "1994–2004",
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "rating": 88
+  },
+  "tt20969586": {
+   "id": "tt20969586",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 78,
+     "seen": 1796693347363,
+     "audioStreams": 21,
+     "evidence": [
+      "[RD+] Torrentio 4k DV | HDR Thunderbolts* (2025) (2160p BluRay x265 10bit DV HDR10 TrueHD Atmos 7.1 English French Spanish r00t) [QxR] 👤 52",
+      "[RD+] Torrentio 4k HDR Thunderbolts.2025.2160p.x265.hdr.5.1-dual-lat-cinecalidad.rs.mkv 👤 2 💾 8.82 GB ⚙️ Cinecalidad Dual Audio / 🇲🇽 Thu"
+     ]
+    }
+   },
+   "name": "Thunderbolts*",
+   "poster": "https://images.metahub.space/poster/small/tt20969586/img",
+   "background": "https://images.metahub.space/background/medium/tt20969586/img",
+   "description": "After finding themselves ensnared in a death trap, an unconventional team of antiheroes must go on a dangerous mission that will force them to confront the darkest corners of their pasts.",
+   "releaseInfo": "2025",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Crime"
+   ],
+   "rating": 71
+  },
+  "tt33270224": {
+   "id": "tt33270224",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 78,
+     "seen": 1796693347363,
+     "audioStreams": 3,
+     "evidence": [
+      "[RD+] Torrentio 1080p Cupertino [HDTV 1080p][Cap.101] 👤 15 💾 2.8 GB ⚙️ Wolfmax4k 🇪🇸 Cupertino [HDTV 1080p][Cap.101].mkv",
+      "[RD+] Torrentio HDTV Cupertino.S01E01.HDTV.Subtitulado.Esp.SC 👤 1 💾 445.26 MB ⚙️ EXT 🇪🇸 Cupertino.S01E01.HDTV.Subtitulado.Esp.SC.mp4"
+     ]
+    }
+   },
+   "name": "Cupertino",
+   "poster": "https://images.metahub.space/poster/small/tt33270224/img",
+   "background": "https://images.metahub.space/background/medium/tt33270224/img",
+   "description": "A scrappy lawyer takes on a powerful tech giant in a high-stakes legal battle, navigating the cutthroat world of Silicon Valley while fighting for justice and the little guy's rights.",
+   "releaseInfo": "2026–",
+   "genres": [
+    "Drama"
+   ]
+  },
+  "tt14129116": {
+   "id": "tt14129116",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 79,
+     "seen": 1796693347363,
+     "audioStreams": 1,
+     "evidence": [
+      "[RD+] Torrentio 4k Switzerland (2026) [2160p] [WEBRip] [x265] [10bit] [5.1] 👤 100 💾 4.71 GB ⚙️ EXT 🇬🇧 / 🇪🇸 A.Talent.For.Murder.2026.21"
+     ]
+    }
+   },
+   "name": "A Talent for Murder",
+   "poster": "https://images.metahub.space/poster/small/tt14129116/img",
+   "background": "https://images.metahub.space/background/medium/tt14129116/img",
+   "description": "A mysterious young man from a New York publisher is sent to Switzerland to persuade the renowned writer Patricia Highsmith to write one final installment of the Ripley anthology.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Biography",
+    "Crime",
+    "Drama"
+   ]
+  },
+  "tt39325975": {
+   "id": "tt39325975",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 79,
+     "seen": 1796693347363,
+     "audioStreams": 4,
+     "evidence": [
+      "[RD+] Torrentio 1080p La emperatriz divorciada [HDTV 1080p][Cap.101] 👤 18 💾 2.76 GB ⚙️ Wolfmax4k 🇪🇸 La emperatriz divorciada [HDTV 1080p",
+      "[RD+] Torrentio 1080p [SUBTITLES #0 POLISH] [AUDIO #1 KOREAN] Ponowne Zaslubiny Cesarzowej / Jaehonhwanghu / The Remarried Empress S01 KOMPL"
+     ]
+    }
+   },
+   "name": "The Remarried Empress",
+   "poster": "https://images.metahub.space/poster/small/tt39325975/img",
+   "background": "https://images.metahub.space/background/medium/tt39325975/img",
+   "description": "Empress Navier is shocked when her husband seeks divorce to wed his mistress. Refusing defeat, she allies with enigmatic Prince Heinrey, risking all to reclaim her throne and outshine her ex amid palace intrigue and romance.",
+   "releaseInfo": "2026–",
+   "genres": [
+    "Drama",
+    "History",
+    "Romance"
+   ]
+  },
+  "tt1951265": {
+   "id": "tt1951265",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 80,
+     "seen": 1796693347363,
+     "audioStreams": 10,
+     "evidence": [
+      "[RD+] Torrentio 1080p Los juegos del hambre Sinsajo. Parte 1 [BDremux 1080 px][DTS 5.1 Castellano-DTS 5.1 Ingles+Subs][ES-EN] 👤 0 💾 29.92 ",
+      "[RD+] Torrentio 1080p Los Juegos del Hambre Sinsajo parte 1 [MicroHD][1080 px][AC3 5.1-Castellano-AC3 5.1 Ingles+Subs][ES-EN] 👤 6 💾 4.38 G"
+     ]
+    }
+   },
+   "name": "The Hunger Games: Mockingjay - Part 1",
+   "poster": "https://images.metahub.space/poster/small/tt1951265/img",
+   "background": "https://images.metahub.space/background/medium/tt1951265/img",
+   "description": "Katniss Everdeen is in District 13 after she shatters the games forever. Under the leadership of President Coin and the advice of her trusted friends, Katniss spreads her wings as she fights to save Peeta and a nation moved by her...",
+   "releaseInfo": "2014",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "rating": 66
+  },
+  "tt0452046": {
+   "id": "tt0452046",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 80,
+     "seen": 1796693347363,
+     "audioStreams": 5,
+     "evidence": [
+      "[RD+] Torrentio 1080p SAC En la mente criminal [HDTV][Cap.101] 👤 1 💾 594 MB ⚙️ Wolfmax4k 🇬🇧 / 🇪🇸 cndct.crmnl.1x01.m1080p.es.mp4",
+      "[RD+] Torrentio 720p Mentes Criminales Evolution - Temporada 1 [HDTV 720p][Cap.101][AC3 5.1 Castellano][www.atomohd.win] 👤 0 💾 1.23 GB ⚙️ "
+     ]
+    }
+   },
+   "name": "Criminal Minds",
+   "poster": "https://images.metahub.space/poster/small/tt0452046/img",
+   "background": "https://images.metahub.space/background/medium/tt0452046/img",
+   "description": "The FBI's Behavioral Analysis Unit in Quantico helps police solve violent serial crimes using profiling. Team members analyze evidence and psychology to catch unknown subjects, but their demanding work affects personal lives.",
+   "releaseInfo": "2005–",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "rating": 81
+  },
+  "tt1375666": {
+   "id": "tt1375666",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 81,
+     "seen": 1796693347363,
+     "audioStreams": 18,
+     "evidence": [
+      "[RD+] Torrentio 4k DV | HDR Inception.2010.Eng.Fre.Ger.Ita.Por.Spa.Cze.Hun.Pol.Rus.Tha.Tur.Chi.Jpn.2160p.BluRay.Hybrid.Remux.DV.HDR.HEVC.DTS",
+      "[RD+] Torrentio 4k DV | HDR Inception.2010.2160p.BluRay.DV.HDR.ENG.LATINO.CASTELLANO.HINDI.ITA.GER.FRE.CHI.RUS.UKR.THAI.H265.MP4-BEN.THE.MEN"
+     ]
+    }
+   },
+   "name": "Inception",
+   "poster": "https://images.metahub.space/poster/small/tt1375666/img",
+   "background": "https://images.metahub.space/background/medium/tt1375666/img",
+   "description": "A thief who steals corporate secrets through the use of dream-sharing technology is given the inverse task of planting an idea into the mind of a CEO, but his tragic past may doom the project and his team to disaster.",
+   "releaseInfo": "2010",
+   "genres": [
+    "Adventure",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "rating": 88
+  },
+  "tt18332852": {
+   "id": "tt18332852",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 81,
+     "seen": 1796693347363,
+     "audioStreams": 5,
+     "evidence": [
+      "[RD+] Torrentio 1080p Outlander Sangre de mi sangre [HDTV 1080p][Cap.101] 👤 0 💾 2.82 GB ⚙️ Wolfmax4k 🇪🇸 Outlander Sangre de mi sangre [H",
+      "[RD+] Torrentio 1080p Outlander.Sangre.de.mi.sangre.S01E01.2025.1080p-Dual-Lat 👤 0 💾 1.29 GB ⚙️ Cinecalidad Dual Audio / 🇲🇽 Outlander.Sa"
+     ]
+    }
+   },
+   "name": "Outlander: Blood of My Blood",
+   "poster": "https://images.metahub.space/poster/small/tt18332852/img",
+   "background": "https://images.metahub.space/background/medium/tt18332852/img",
+   "description": "This prequel to the Outlander series focuses on the lives and courtship of the parents of Jamie Fraser: Brian Fraser and Ellen Mackenzie as well as Claire Beauchamp's parents, Henry Beauchamp and Julia Moriston.",
+   "releaseInfo": "2025–",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Romance"
+   ],
+   "rating": 81
+  },
+  "tt32565993": {
+   "id": "tt32565993",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 82,
+     "seen": 1796693347363,
+     "audioStreams": 21,
+     "evidence": [
+      "[RD+] Torrentio 4k HDR The Sheep Detectives 2026 HDR 2160p WEB h265-ETHEL 👤 224 💾 15.59 GB ⚙️ ThePirateBay 🇬🇧 / 🇯🇵 / 🇷🇺 / 🇮🇹 / 🇵\ud83c",
+      "[RD+] Torrentio 4k Las ovejas detectives (The Sheep Detectives) (2026) [4k 2160p][Esp] 👤 11 💾 12.93 GB ⚙️ Wolfmax4k 🇪🇸 Las ovejas detect"
+     ]
+    }
+   },
+   "name": "The Sheep Detectives",
+   "poster": "https://images.metahub.space/poster/small/tt32565993/img",
+   "background": "https://images.metahub.space/background/medium/tt32565993/img",
+   "description": "Every night a shepherd reads aloud a murder mystery, pretending his sheep can understand. When he is found dead, the sheep realize at once that it was a murder and think they know everything about how to go about solving it.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Comedy",
+    "Family",
+    "Mystery"
+   ],
+   "rating": 74
+  },
+  "tt27497448": {
+   "id": "tt27497448",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 82,
+     "seen": 1796693347363,
+     "audioStreams": 13,
+     "evidence": [
+      "[RD+] Torrentio 4k El caballero de los Siete Reinos [4k 2160p][Cap.101] 👤 3 💾 5.88 GB ⚙️ Wolfmax4k 🇪🇸 El caballero de los Siete Reinos [",
+      "[RD+] Torrentio 1080p El caballero de los Siete Reinos [HDTV 1080p][Cap.101] 👤 31 💾 2.7 GB ⚙️ MejorTorrent 🇪🇸 El caballero de los Siete "
+     ]
+    }
+   },
+   "name": "A Knight of the Seven Kingdoms",
+   "poster": "https://images.metahub.space/poster/small/tt27497448/img",
+   "background": "https://images.metahub.space/background/medium/tt27497448/img",
+   "description": "A century before the events of \"Game of Thrones,\" Ser Duncan the Tall, and his squire, Egg, wander through Westeros while the Targaryen dynasty rule the Iron Throne. Great destinies and enemies await the incomparable friends.",
+   "releaseInfo": "2026–",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Fantasy"
+   ],
+   "rating": 86
+  },
+  "tt0068646": {
+   "id": "tt0068646",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 83,
+     "seen": 1796693347363,
+     "audioStreams": 19,
+     "evidence": [
+      "[RD+] Torrentio 4k DV | HDR Крестный отец / The Godfather [1972 UHD Blu-ray disc 2160p HDR10 Dolby Vision] Dub + Sub Rus Eng + Original Eng ",
+      "[RD+] Torrentio 4k DV | HDR Крестный отец / The Godfather (1972) UHD Blu-Ray EUR 2160p | 4K | HDR | Dolby Vision | Лицензия 👤 0 💾 90.26 GB"
+     ]
+    }
+   },
+   "name": "The Godfather",
+   "poster": "https://images.metahub.space/poster/small/tt0068646/img",
+   "background": "https://images.metahub.space/background/medium/tt0068646/img",
+   "description": "The aging patriarch of an organized crime dynasty transfers control of his clandestine empire to his reluctant son.",
+   "releaseInfo": "1972",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "rating": 92
+  },
+  "tt38336631": {
+   "id": "tt38336631",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 83,
+     "seen": 1796693347363,
+     "audioStreams": 1,
+     "evidence": [
+      "[RD download] Torrentio 1080p The Blue Road S01E01 1080p WEB h264-GRACE 👤 1 💾 3.14 GB ⚙️ UIndex 🇬🇧 / 🇯🇵 / 🇷🇺 / 🇮🇹 / 🇵🇹 / 🇪🇸 / "
+     ]
+    }
+   },
+   "name": "Road",
+   "poster": "https://images.metahub.space/poster/small/tt38336631/img",
+   "background": "https://images.metahub.space/background/medium/tt38336631/img",
+   "description": "Two detectives pursue a killer leaving mutilated bodies and cryptic messages across Japan and Korea. Korean text appears with Tokyo victims, Japanese with Korean victims, leading to an international manhunt.",
+   "releaseInfo": "2026–",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ]
+  },
+  "tt36983905": {
+   "id": "tt36983905",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 84,
+     "seen": 1796693347363,
+     "audioStreams": 12,
+     "evidence": [
+      "[RD+] Torrentio 4k DV | HDR The.Uprising.2026.2160p.UHD.BluRay.REMUX.DV.P7.HDR.MULTi.LAT.FRE.RUS.H265-BTM 👤 15 💾 77.82 GB ⚙️ EXT Multi Aud",
+      "[RD+] Torrentio 4k HDR The.uprising.2026.2160p.x265.hdr.5.1-dual-lat-cinecalidad.my.mkv 👤 10 💾 8.85 GB ⚙️ EXT Dual Audio / 🇲🇽 The.uprisi"
+     ]
+    }
+   },
+   "name": "The Uprising",
+   "poster": "https://images.metahub.space/poster/small/tt36983905/img",
+   "background": "https://images.metahub.space/background/medium/tt36983905/img",
+   "description": "Based on the true story of the uprising that inspired the legend of Robin Hood, Andrew Garfield stars as the leader of a rebellion against the tyranny of King Richard II in a fight for justice.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Action",
+    "Drama",
+    "History"
+   ]
+  },
+  "tt31438328": {
+   "id": "tt31438328",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 84,
+     "seen": 1796693347363,
+     "audioStreams": 3,
+     "evidence": [
+      "[RD+] Torrentio 1080p Los amos de la ciudad [HDTV 1080p][Cap.101] 👤 1 💾 2.12 GB ⚙️ Wolfmax4k 🇪🇸 Los amos de la ciudad [HDTV 1080p][Cap.1",
+      "[RD+] Torrentio 720p Los amos de la ciudad [HDTV 720p][Cap.101] 👤 3 💾 1.67 GB ⚙️ MejorTorrent 🇪🇸 Los amos de la ciudad [HDTV 720p][Cap.1"
+     ]
+    }
+   },
+   "name": "This City Is Ours: A Crime Family Saga",
+   "poster": "https://images.metahub.space/poster/small/tt31438328/img",
+   "background": "https://images.metahub.space/background/medium/tt31438328/img",
+   "description": "Michael, a longtime member of organized crime, falls in love with Diana, prompting him to reevaluate his life and contemplate a future beyond his criminal activities. His newfound love becomes both a motivation and a potential lia...",
+   "releaseInfo": "2025–",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "rating": 78
+  },
+  "tt30144839": {
+   "id": "tt30144839",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 85,
+     "seen": 1796693347363,
+     "audioStreams": 14,
+     "evidence": [
+      "[RD+] Torrentio 4k DV | HDR One.Battle.After.Another.2025.2160p.UHD.BluRay.Remux.DV.P7.HDR.MULTi.TrueHD-BTM 👤 111 💾 70.78 GB ⚙️ ThePirateB",
+      "[RD+] Torrentio 4k DV | HDR One Battle After Another (2025) (2160p UHD BluRay x265 10bit DV HDR10 TrueHD Atmos 7.1 English French German Ita"
+     ]
+    }
+   },
+   "name": "One Battle After Another",
+   "poster": "https://images.metahub.space/poster/small/tt30144839/img",
+   "background": "https://images.metahub.space/background/medium/tt30144839/img",
+   "description": "When their enemy resurfaces after 16 years, a group of ex-revolutionaries reunite to rescue the daughter of one of their own.",
+   "releaseInfo": "2025",
+   "genres": [
+    "Crime",
+    "Thriller"
+   ],
+   "rating": 76
+  },
+  "tt2085059": {
+   "id": "tt2085059",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 85,
+     "seen": 1796693347363,
+     "audioStreams": 3,
+     "evidence": [
+      "[RD+] Torrentio 1080p Black Mirror S01e01-03 [1080p Ita Eng Spa h265 10bit SubS] byMe7alh [MIRCrew] Black.Mirror.S01e01.Ita.Eng.Spa.1080p.h2",
+      "[RD+] Torrentio 720p Black Mirror S01e01-03 [720p Ita Eng Spa SubS] byMe7alh [MIRCrew] Black.Mirror.S01e01.Ita.Eng.Spa.720p.h264.SubS-Me7alh"
+     ]
+    }
+   },
+   "name": "Black Mirror",
+   "poster": "https://images.metahub.space/poster/small/tt2085059/img",
+   "background": "https://images.metahub.space/background/medium/tt2085059/img",
+   "description": "Featuring stand-alone dramas -- sharp, suspenseful, satirical tales that explore techno-paranoia -- \"Black Mirror\" is a contemporary reworking of \"The Twilight Zone\" with stories that tap into the collective unease about the moder...",
+   "releaseInfo": "2011–",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "rating": 87
+  },
+  "tt26581740": {
+   "id": "tt26581740",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 86,
+     "seen": 1796693347363,
+     "audioStreams": 12,
+     "evidence": [
+      "[RD+] Torrentio 4k DV | HDR Weapons.2025.2160p.UHD.BluRay.REMUX.DV.P7.HDR.MULTi.TrueHD.Atmos.7.1.H265-BTM 👤 54 💾 77.54 GB ⚙️ ThePirateBay ",
+      "[RD+] Torrentio 4k DV Weapons.2025.UHD.BluRay.2160p.TrueHD.Atmos.7.1.DV.HEVC.REMUX-FraMeSToR 👤 12 💾 73.87 GB ⚙️ ThePirateBay 🇬🇧 / 🇷🇺 /"
+     ]
+    }
+   },
+   "name": "Weapons",
+   "poster": "https://images.metahub.space/poster/small/tt26581740/img",
+   "background": "https://images.metahub.space/background/medium/tt26581740/img",
+   "description": "When all but one child from the same class mysteriously vanish on the same night at exactly the same time, a community is left questioning who or what is behind their disappearance.",
+   "releaseInfo": "2025",
+   "genres": [
+    "Horror",
+    "Mystery"
+   ],
+   "rating": 74
+  },
+  "tt2802850": {
+   "id": "tt2802850",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 86,
+     "seen": 1796693347363,
+     "audioStreams": 1,
+     "evidence": [
+      "[RD+] Torrentio 1080p Fargo S01e01-10 [1080p Ita Eng Spa h265 10bit SubS] byMe7alh [MIRCrew] Fargo.S01e01.Ita.Eng.Spa.1080p.h265.10bit.SubS-"
+     ]
+    }
+   },
+   "name": "Fargo",
+   "poster": "https://images.metahub.space/poster/small/tt2802850/img",
+   "background": "https://images.metahub.space/background/medium/tt2802850/img",
+   "description": "Various chronicles of deception, intrigue, and murder in and around frozen Minnesota. All of these tales mysteriously lead back one way or another to Fargo, North Dakota.",
+   "releaseInfo": "2014–2024",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "rating": 88
+  },
+  "tt0120903": {
+   "id": "tt0120903",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 87,
+     "seen": 1796693347363,
+     "audioStreams": 13,
+     "evidence": [
+      "[RD+] Torrentio 4k HDR X-Men.2000.UHD.2160p.BluRay.Remux.HEVC.HDR.DTS-XLL-DTOne 👤 43 💾 53.74 GB ⚙️ ThePirateBay 🇬🇧 / 🇪🇸",
+      "[RD+] Torrentio 4k HDR X-Men.2000.Eng.Fre.Ger.Ita.Spa.Cze.Pol.Jpn.2160p.BluRay.Remux.HDR.HEVC.DTS-HD.MA-SGF 👤 14 💾 53.18 GB ⚙️ TorrentGala"
+     ]
+    }
+   },
+   "name": "X-Men",
+   "poster": "https://images.metahub.space/poster/small/tt0120903/img",
+   "background": "https://images.metahub.space/background/medium/tt0120903/img",
+   "description": "In a world where mutants (evolved super-powered humans) exist and are discriminated against, two groups form for an inevitable clash: the supremacist Brotherhood, and the pacifist X-Men.",
+   "releaseInfo": "2000",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "rating": 73
+  },
+  "tt23148340": {
+   "id": "tt23148340",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 87,
+     "seen": 1796693347363,
+     "audioStreams": 7,
+     "evidence": [
+      "[RD+] Torrentio 1080p Crystal Lake [HDTV 1080p][Cap.101] 👤 32 💾 3.85 GB ⚙️ Wolfmax4k 🇪🇸 Crystal Lake [HDTV 1080p][Cap.101].mkv",
+      "[RD+] Torrentio 1080p Crystal.Lake.S01E01.2026.1080P-Dual-Lat 👤 4 💾 2.66 GB ⚙️ EXT Dual Audio / 🇲🇽 Crystal.Lake.S01E01.2026.1080P-Dual-L"
+     ]
+    }
+   },
+   "name": "Crystal Lake",
+   "poster": "https://images.metahub.space/poster/small/tt23148340/img",
+   "background": "https://images.metahub.space/background/medium/tt23148340/img",
+   "description": "Prequel series to Friday the 13th, follows a doomed small town where camp counselors come to die.",
+   "releaseInfo": "2026–",
+   "genres": [
+    "Drama",
+    "Horror",
+    "Thriller"
+   ],
+   "rating": 78
+  },
+  "tt0381061": {
+   "id": "tt0381061",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 88,
+     "seen": 1796693347363,
+     "audioStreams": 13,
+     "evidence": [
+      "[RD+] Torrentio 4k DV | HDR Casino.Royale.2006.Eng.Fre.Ger.Ita.Spa.Cze.Hun.Pol.Jpn.2160p.BluRay.Remux.DV.HDR.HEVC.DTS-HD.MA-SGF 👤 13 💾 52.",
+      "[RD+] Torrentio 1080p Casino Royale [BDremux 1080 px][DTS 5.1 Castellano-DTS 5.1 Ingles+Subs][ES-EN] 👤 2 💾 29.03 GB ⚙️ MejorTorrent 🇬🇧 /"
+     ]
+    }
+   },
+   "name": "Casino Royale",
+   "poster": "https://images.metahub.space/poster/small/tt0381061/img",
+   "background": "https://images.metahub.space/background/medium/tt0381061/img",
+   "description": "After earning a licence to kill, secret agent James Bond sets out on his first mission as 007. Bond must defeat a private banker funding terrorists in a high-stakes game of poker at Casino Royale, in Montenegro.",
+   "releaseInfo": "2006",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Thriller"
+   ],
+   "rating": 80
+  },
+  "tt10802170": {
+   "id": "tt10802170",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 88,
+     "seen": 1796693347363,
+     "audioStreams": 2,
+     "evidence": [
+      "[RD+] Torrentio 720p Los ensayos - Temporada 1 [HDTV 720p][Cap.101][AC3 5.1 Castellano][www.AtomoHD.LINK] 👤 7 💾 1.24 GB ⚙️ MejorTorrent 🇪",
+      "[RD+] Torrentio HDTV Los ensayos - Temporada 1 [HDTV][Cap.101][Castellano][www.AtomoHD.LINK] 👤 4 💾 499.85 MB ⚙️ MejorTorrent 🇪🇸 Los ensa"
+     ]
+    }
+   },
+   "name": "The Rehearsal",
+   "poster": "https://images.metahub.space/poster/small/tt10802170/img",
+   "background": "https://images.metahub.space/background/medium/tt10802170/img",
+   "description": "Nathan Fielder gives people a chance to rehearse for their own lives in a world where nothing ever works out as expected.",
+   "releaseInfo": "2022–",
+   "genres": [
+    "Documentary",
+    "Comedy"
+   ],
+   "rating": 85
+  },
+  "tt15398776": {
+   "id": "tt15398776",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 89,
+     "seen": 1796693347363,
+     "audioStreams": 15,
+     "evidence": [
+      "[RD+] Torrentio 4k DV | HDR Oppenheimer.2023.Eng.Fre.Ger.Ita.Spa.Cze.Pol.2160p.BluRay.Hybrid.Remux.DV.HDR.HEVC.DTS-HD.MA-SGF.mkv 👤 18 💾 90",
+      "[RD+] Torrentio 4k HDR Oppenheimer.2023.Eng.Fre.Ger.Ita.Spa.Cze.Pol.2160p.BluRay.Remux.HDR.HEVC.DTS-HD.MA-SGF 👤 15 💾 90.16 GB ⚙️ TorrentGa"
+     ]
+    }
+   },
+   "name": "Oppenheimer",
+   "poster": "https://images.metahub.space/poster/small/tt15398776/img",
+   "background": "https://images.metahub.space/background/medium/tt15398776/img",
+   "description": "A dramatization of the life story of J. Robert Oppenheimer, the physicist who had a large hand in the development of the atomic bombs that brought an end to World War II.",
+   "releaseInfo": "2023",
+   "genres": [
+    "Biography",
+    "Drama",
+    "History"
+   ],
+   "rating": 82
+  },
+  "tt38681811": {
+   "id": "tt38681811",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 89,
+     "seen": 1796693347363,
+     "audioStreams": 1,
+     "evidence": [
+      "[RD+] Torrentio 1080p Toos The Van der Valk Kidnapping S01E01 1080p WEB H264-9Minus5in 👤 71 💾 1.74 GB ⚙️ EXT 🇬🇧 / 🇯🇵 / 🇷🇺 / 🇮🇹 / \ud83c"
+     ]
+    }
+   },
+   "name": "Toos: The Van der Valk Kidnapping",
+   "poster": "https://live.metahub.space/poster/small/tt38681811/img",
+   "background": "https://live.metahub.space/background/medium/tt38681811/img",
+   "description": "1982. When the matriarch of a Dutch hotel empire is kidnapped for ransom, her family launches a desperate effort to free her.",
+   "releaseInfo": "2026–2026",
+   "genres": [
+    "Drama",
+    "Crime"
+   ],
+   "rating": 71
+  },
+  "tt6933238": {
+   "id": "tt6933238",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 90,
+     "seen": 1796693347363,
+     "audioStreams": 11,
+     "evidence": [
+      "[RD+] Torrentio 4k Unabomber (2026) [4k 2160p][Esp] 👤 12 💾 10.82 GB ⚙️ Wolfmax4k 🇬🇧 / 🇪🇸 Unabomber (2026) [4k 2160p][Esp].mkv",
+      "[RD+] Torrentio 4k Unabomber (2026) 4K - Telegram @infoiptvs 👤 2 💾 10.82 GB ⚙️ EXT 🇬🇧 / 🇪🇸 Unabomber (2026) 4K - Telegram @infoiptvs.m"
+     ]
+    }
+   },
+   "name": "Unabomber",
+   "poster": "https://images.metahub.space/poster/small/tt6933238/img",
+   "background": "https://images.metahub.space/background/medium/tt6933238/img",
+   "description": "A Harvard student becomes the Unabomber after psychological experiments. Years later, an FBI agent's pursuit reveals how his past shaped his deadly campaign that killed 3 and injured 23 from 1978-1995.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Biography",
+    "Crime",
+    "Drama"
+   ],
+   "rating": 62
+  },
+  "tt7660850": {
+   "id": "tt7660850",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 90,
+     "seen": 1796693347363,
+     "audioStreams": 5,
+     "evidence": [
+      "[RD+] Torrentio 1080p Succession S01e01-10 [1080p Ita Eng Spa H265 SubS][MirCrewRelease] REPACK byMe7alh Succession.S01e01.Ita.Eng.Spa.1080p",
+      "[RD+] Torrentio 720p Succession - Temporada 1 [HDTV 720p][Cap.101][AC3 5.1 Castellano] 👤 0 💾 1.99 GB ⚙️ MejorTorrent 🇪🇸 Succession 720p "
+     ]
+    }
+   },
+   "name": "Succession",
+   "poster": "https://images.metahub.space/poster/small/tt7660850/img",
+   "background": "https://images.metahub.space/background/medium/tt7660850/img",
+   "description": "The Roy family is known for controlling the biggest media and entertainment company in the world. However, their world changes when their father steps down from the company.",
+   "releaseInfo": "2018–2023",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "rating": 88
+  },
+  "tt1392214": {
+   "id": "tt1392214",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 91,
+     "seen": 1796693347363,
+     "audioStreams": 13,
+     "evidence": [
+      "[RD+] Torrentio 1080p Prisioneros [BDremux 1080p][AC3 5.1 Castellano-DTS 5.1 Ingles+Subs][ES-EN] 👤 3 💾 25.53 GB ⚙️ MejorTorrent 🇬🇧 / 🇪\ud83c",
+      "[RD+] Torrentio 1080p Prisioneros [BluRay 1080p][AC3 5.1 Castellano DTS 5.1-Ingles+Subs][ES-EN] 👤 18 💾 12.76 GB ⚙️ MejorTorrent 🇬🇧 / 🇪\ud83c"
+     ]
+    }
+   },
+   "name": "Prisoners",
+   "poster": "https://images.metahub.space/poster/small/tt1392214/img",
+   "background": "https://images.metahub.space/background/medium/tt1392214/img",
+   "description": "A desperate father takes the law into his own hands after police fail to find two kidnapped girls.",
+   "releaseInfo": "2013",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "rating": 82
+  },
+  "tt17677860": {
+   "id": "tt17677860",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 91,
+     "seen": 1796693347363,
+     "audioStreams": 10,
+     "evidence": [
+      "[RD+] Torrentio 4k DV | HDR Presumed.Innocent.S01.Eng.Fre.Ger.Ita.Por.Spa.2160p.WEBMux.DV.HDR.HEVC.Atmos-SGF Presumed.Innocent.S01E01.Eng.Fr",
+      "[RD+] Torrentio 1080p Presumed.Innocent.S01.Eng.Fre.Ger.Ita.Por.Spa.1080p.WEBMux.AVC.Atmos-SGF Presumed.Innocent.S01E01.Eng.Fre.Ger.Ita.Por."
+     ]
+    }
+   },
+   "name": "Presumed Innocent",
+   "poster": "https://images.metahub.space/poster/small/tt17677860/img",
+   "background": "https://images.metahub.space/background/medium/tt17677860/img",
+   "description": "A horrific murder upends the Chicago Prosecuting Attorney's' office when one of its own is suspected of the crime.",
+   "releaseInfo": "2024–",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "rating": 77
+  },
+  "tt11561116": {
+   "id": "tt11561116",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 92,
+     "seen": 1796693347363,
+     "audioStreams": 12,
+     "evidence": [
+      "[RD+] Torrentio 4k HDR Der.Kinderfluesterer.2026.GERMAN.DL.HDR.2160p.WEB.h265-TRB Sample/der.kinderfluesterer.2026.german.dl.hdr.2160p.web.h",
+      "[RD+] Torrentio 4k Susurran tu nombre (The Whisper Man) (2026) [4k 2160p][Esp] 👤 9 💾 16.93 GB ⚙️ Wolfmax4k 🇪🇸 Susurran tu nombre (The Wh"
+     ]
+    }
+   },
+   "name": "The Whisper Man",
+   "poster": "https://images.metahub.space/poster/small/tt11561116/img",
+   "background": "https://images.metahub.space/background/medium/tt11561116/img",
+   "description": "A grieving father and his young son relocate to the quiet town of Featherbank, which was terrorized by a serial killer known as The Whisper Man 15 years earlier, while rumors circulated that Whisper Man worked with an accomplice.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ]
+  },
+  "tt31193180": {
+   "id": "tt31193180",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 93,
+     "seen": 1796693347363,
+     "audioStreams": 13,
+     "evidence": [
+      "[RD+] Torrentio 4k DV | HDR Sinners.2025.2160p.UHD.BluRay.REMUX.DV.P7.HDR.LATINO.FRE.ITA.TrueHD.Atmos-BTM 👤 67 💾 68.63 GB ⚙️ ThePirateBay ",
+      "[RD+] Torrentio 4k DV | HDR Sinners (2025) (2160p BluRay x265 10bit DV HDR TrueHD Atmos 7.1 English French Spanish r00t) [QxR] 👤 35 💾 31.7"
+     ]
+    }
+   },
+   "name": "Sinners",
+   "poster": "https://images.metahub.space/poster/small/tt31193180/img",
+   "background": "https://images.metahub.space/background/medium/tt31193180/img",
+   "description": "Trying to leave their troubled lives behind, twin brothers return to their hometown to start again, only to discover that an even greater evil is waiting to welcome them back.",
+   "releaseInfo": "2025",
+   "genres": [
+    "Horror"
+   ],
+   "rating": 75
+  },
+  "tt24053860": {
+   "id": "tt24053860",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 93,
+     "seen": 1796693347363,
+     "audioStreams": 11,
+     "evidence": [
+      "[RD+] Torrentio 4k Chacal [4k 2160p][Cap.101] 👤 4 💾 6.46 GB ⚙️ Wolfmax4k 🇪🇸 Chacal [4k 2160p][Cap.101](wolfmax4k.com).mkv",
+      "[RD+] Torrentio 1080p Chacal [HDTV 1080p][Cap.101] 👤 4 💾 3.61 GB ⚙️ Wolfmax4k 🇪🇸 Chacal [HDTV 1080p][Cap.101](wolfmax4k.com).mkv"
+     ]
+    }
+   },
+   "name": "The Day of the Jackal",
+   "poster": "https://images.metahub.space/poster/small/tt24053860/img",
+   "background": "https://images.metahub.space/background/medium/tt24053860/img",
+   "description": "The Jackal is an elusive assassin who makes his living carrying out hits for the highest fee. He soon meets his match in a tenacious British intelligence officer who tracks him down in a thrilling cat-and-mouse chase across Europe.",
+   "releaseInfo": "2024–",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ],
+   "rating": 81
+  },
+  "tt6262770": {
+   "id": "tt6262770",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 94,
+     "seen": 1796693347363,
+     "audioStreams": 13,
+     "evidence": [
+      "[RD+] Torrentio 4k Tenzing Conquistando el Everest (2026) [4k 2160p][Esp] 👤 17 💾 23.24 GB ⚙️ Wolfmax4k 🇪🇸 Tenzing Conquistando el Everes",
+      "[RD+] Torrentio 4k Tenzing 2026 2160p WEBRip 👤 154 💾 5.6 GB ⚙️ YTS 🇬🇧 / 🇯🇵 / 🇷🇺 / 🇮🇹 / 🇵🇹 / 🇪🇸 / 🇰🇷 / 🇫🇷 / 🇩🇪 / 🇮🇳 / \ud83c"
+     ]
+    }
+   },
+   "name": "Tenzing",
+   "poster": "https://images.metahub.space/poster/small/tt6262770/img",
+   "background": "https://images.metahub.space/background/medium/tt6262770/img",
+   "description": "The untold and inspiring tale of one of the most important mountain climbers in history who, with Edmund Hillary, became the first person to reach the summit of Mount Everest.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Adventure",
+    "Biography",
+    "Drama"
+   ],
+   "rating": 74
+  },
+  "tt13207736": {
+   "id": "tt13207736",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 94,
+     "seen": 1796693347363,
+     "audioStreams": 12,
+     "evidence": [
+      "[RD+] Torrentio 1080p Monstruo La historia de Lizzie Borden [HDTV 1080p][Cap.101] 👤 6 💾 2.88 GB ⚙️ Wolfmax4k 🇪🇸 Monstruo La historia de ",
+      "[RD+] Torrentio 1080p Monster - The Jeffrey Dahmer Story - S01E01 - Episode One.1080p.dual-lat.cinecalidad.run.mp4 👤 0 💾 933.08 MB ⚙️ Cine"
+     ]
+    }
+   },
+   "name": "Monster",
+   "poster": "https://images.metahub.space/poster/small/tt13207736/img",
+   "background": "https://images.metahub.space/background/medium/tt13207736/img",
+   "description": "This true-crime anthology series delivers a multi-layered psychological study of individuals whose extreme actions shocked society.",
+   "releaseInfo": "2022–",
+   "genres": [
+    "Biography",
+    "Crime",
+    "Drama"
+   ],
+   "rating": 77
+  },
+  "tt33296751": {
+   "id": "tt33296751",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 95,
+     "seen": 1796693347363,
+     "audioStreams": 16,
+     "evidence": [
+      "[RD+] Torrentio 4k Un talento unico (2025) [4k 2160p][Esp] 👤 11 💾 19.77 GB ⚙️ Wolfmax4k 🇪🇸 Un talento unico (2025) [4k 2160p][Esp].mkv",
+      "[RD+] Torrentio 1080p Настройщик / Tuner [2025 BDRemux 1080p] Dub (CPI Films) + MVO (WinMedia TVShows) + Dub MVO DVO Ukr + Sub (Rus Ukr Eng "
+     ]
+    }
+   },
+   "name": "Tuner",
+   "poster": "https://images.metahub.space/poster/small/tt33296751/img",
+   "background": "https://images.metahub.space/background/medium/tt33296751/img",
+   "description": "A talented piano tuner who suffers from hyperacusis discovers an unexpected aptitude for cracking safes, turning his life upside down.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Music"
+   ],
+   "rating": 72
+  },
+  "tt28014327": {
+   "id": "tt28014327",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 96,
+     "seen": 1796693347363,
+     "audioStreams": 11,
+     "evidence": [
+      "[RD+] Torrentio 4k Mayday [4K 2160p][Esp] 👤 28 💾 20.63 GB ⚙️ Wolfmax4k 🇪🇸 Mayday [4K 2160p][Esp].mkv",
+      "[RD+] Torrentio 1080p Mayday [Bluray 1080p][Esp] 👤 36 💾 9.26 GB ⚙️ Wolfmax4k 🇪🇸 Mayday [Bluray 1080p][Esp].mkv"
+     ]
+    }
+   },
+   "name": "Mayday",
+   "poster": "https://images.metahub.space/poster/small/tt28014327/img",
+   "background": "https://images.metahub.space/background/medium/tt28014327/img",
+   "description": "Lieutenant Troy Brennan's reconnaissance mission over Soviet territory goes awry, forcing him to crash-land and survive in Russian wilderness while evading capture or rescue.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "rating": 68
+  },
+  "tt21952924": {
+   "id": "tt21952924",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 96,
+     "seen": 1796693347363,
+     "audioStreams": 5,
+     "evidence": [
+      "[RD+] Torrentio 1080p Phony S01E01 1080p WEB H264-CAKES 👤 223 💾 1.24 GB ⚙️ EZTV 🇬🇧 / 🇯🇵 / 🇮🇹 / 🇵🇹 / 🇪🇸 / 🇰🇷 / 🇫🇷 / 🇩🇪 / 🇵",
+      "[RD+] Torrentio 1080p Phony.La.Otra.Madre.S01e01.2026.1080P-Dual-Lat 👤 2 💾 696.73 MB ⚙️ EXT Dual Audio / 🇲🇽 Phony.La.Otra.Madre.S01e01.2"
+     ]
+    }
+   },
+   "name": "Phony",
+   "poster": "https://images.metahub.space/poster/small/tt21952924/img",
+   "background": "https://images.metahub.space/background/medium/tt21952924/img",
+   "description": "After waking up from a freak car accident, Sonny discovers that his mother has been replaced by an impostor.",
+   "releaseInfo": "2026–",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Mystery"
+   ]
+  },
+  "tt39943756": {
+   "id": "tt39943756",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 97,
+     "seen": 1796693347363,
+     "audioStreams": 6,
+     "evidence": [
+      "[RD+] Torrentio 1080p Campus Drivers S01E01 1080p WEB h264-GRACE 👤 102 💾 2.72 GB ⚙️ EZTV 🇬🇧 / 🇯🇵 / 🇮🇹 / 🇵🇹 / 🇪🇸 / 🇰🇷 / 🇨🇳 / ",
+      "[RD+] Torrentio 1080p Campus Drivers S01E01 1080p WEB h264-GRACE 👤 1 💾 2.72 GB ⚙️ UIndex 🇬🇧 / 🇯🇵 / 🇮🇹 / 🇵🇹 / 🇪🇸 / 🇰🇷 / 🇨🇳 / "
+     ]
+    }
+   },
+   "name": "Campus Drivers",
+   "poster": "https://images.metahub.space/poster/small/tt39943756/img",
+   "background": "https://images.metahub.space/background/medium/tt39943756/img",
+   "description": "",
+   "releaseInfo": "2026–",
+   "genres": [
+    "Drama",
+    "Romance"
+   ]
+  },
+  "tt14364480": {
+   "id": "tt14364480",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 98,
+     "seen": 1796693347363,
+     "audioStreams": 9,
+     "evidence": [
+      "[RD+] Torrentio 4k Punales por la espalda De entre los muertos (2025) [4k 2160p][Esp] 👤 2 💾 21.42 GB ⚙️ Wolfmax4k 🇵🇹 / 🇪🇸 Punales por ",
+      "[RD+] Torrentio 4k Wake Up Dead Man: A Knives Out Mystery 2025 2160p WEBRip 👤 125 💾 6.54 GB ⚙️ YTS 🇬🇧 / 🇯🇵 / 🇷🇺 / 🇮🇹 / 🇵🇹 / 🇪🇸"
+     ]
+    }
+   },
+   "name": "Wake Up Dead Man",
+   "poster": "https://images.metahub.space/poster/small/tt14364480/img",
+   "background": "https://images.metahub.space/background/medium/tt14364480/img",
+   "description": "Detective Benoit Blanc teams up with an earnest young priest to investigate a perfectly impossible crime at a small-town church with a dark history.",
+   "releaseInfo": "2025",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Drama"
+   ],
+   "rating": 73
+  },
+  "tt2531336": {
+   "id": "tt2531336",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 98,
+     "seen": 1796693347363,
+     "audioStreams": 2,
+     "evidence": [
+      "[RD+] Torrentio 720p Lupin - Temporada 1 [HDTV 720p][Cap.101_105][AC3 5.1 Castellano][www.PctMix.Com] Lupin - Temporada 1 [HDTV 720p][Cap.10",
+      "[RD+] Torrentio 720p Lupin - Temporada 1 [HDTV][Cap.101_105][Castellano][www.PctMix.Com] Lupin - Temporada 1 [HDTV][Cap.101][Castellano][www"
+     ]
+    }
+   },
+   "name": "Lupin",
+   "poster": "https://live.metahub.space/poster/small/tt2531336/img",
+   "background": "https://live.metahub.space/background/medium/tt2531336/img",
+   "description": "Inspired by the adventures of Arsène Lupin, gentleman thief Assane Diop sets out to avenge his father for an injustice inflicted by a wealthy family.",
+   "releaseInfo": "2021–",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "rating": 75
+  },
+  "tt1877830": {
+   "id": "tt1877830",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 99,
+     "seen": 1796693347363,
+     "audioStreams": 13,
+     "evidence": [
+      "[RD+] Torrentio 4k DV | HDR The.Batman.2022.Eng.Fre.Ger.Ita.Spa.Cze.Hun.Pol.Slo.Hin.Tam.Tel.Chi.Jpn.2160p.BluRay.Hybrid.Remux.DV.HDR.HEVC.At",
+      "[RD+] Torrentio 4k DV The.Batman.2022.UHD.BluRay.2160p.TrueHD.Atmos.7.1.DV.HEVC.REMUX-FraMeSToR 👤 34 💾 70.55 GB ⚙️ ThePirateBay 🇬🇧 / 🇮\ud83c"
+     ]
+    }
+   },
+   "name": "The Batman",
+   "poster": "https://images.metahub.space/poster/small/tt1877830/img",
+   "background": "https://images.metahub.space/background/medium/tt1877830/img",
+   "description": "When a sadistic serial killer begins murdering key political figures in Gotham, the Batman is forced to investigate the city's hidden corruption and question his family's involvement.",
+   "releaseInfo": "2022",
+   "genres": [
+    "Action",
+    "Crime",
+    "Mystery"
+   ],
+   "rating": 78
+  },
+  "tt33546863": {
+   "id": "tt33546863",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 99,
+     "seen": 1796693347363,
+     "audioStreams": 4,
+     "evidence": [
+      "[RD+] Torrentio 1080p Kiss Me (2026) [HDTV 1080p][Cap.101] 👤 2 💾 3.63 GB ⚙️ Wolfmax4k 🇪🇸 Kiss Me (2026) [HDTV 1080p][Cap.101].mkv",
+      "[RD+] Torrentio 720p Kiss Me (2026) [HDTV 720p][Cap101] 👤 2 💾 1.43 GB ⚙️ Wolfmax4k 🇪🇸 Kiss Me (2026) [HDTV 720p][Cap101].mkv"
+     ]
+    }
+   },
+   "name": "Off Campus",
+   "poster": "https://images.metahub.space/poster/small/tt33546863/img",
+   "background": "https://images.metahub.space/background/medium/tt33546863/img",
+   "description": "A college-set romantic drama chronicling the unexpected love story between a music student and the university's star hockey player, exploring themes of love and the complexities of adulthood through deep friendships and enduring b...",
+   "releaseInfo": "2026–",
+   "genres": [
+    "Drama",
+    "Romance",
+    "Sport"
+   ],
+   "rating": 78
+  },
+  "tt28607951": {
+   "id": "tt28607951",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 100,
+     "seen": 1796693347363,
+     "audioStreams": 11,
+     "evidence": [
+      "[RD+] Torrentio 4k HDR10+ Anora.2024.2160p.Hybrid.UHD.Blu-ray.Remux.HDR10Plus.HEVC.DTS-HD.MA.5.1-CRiTERiON 👤 15 💾 82.18 GB ⚙️ ThePirateBay",
+      "[RD+] Torrentio 4k Anora (2024) [4k 2160p][Esp] 👤 2 💾 25.23 GB ⚙️ Wolfmax4k 🇪🇸 Anora (2024) [4k 2160p][Esp](wolfmax4k.com).mkv"
+     ]
+    }
+   },
+   "name": "Anora",
+   "poster": "https://images.metahub.space/poster/small/tt28607951/img",
+   "background": "https://images.metahub.space/background/medium/tt28607951/img",
+   "description": "A young stripper from Brooklyn impulsively marries the son of Russian oligarchs, but her fairy tale is threatened when his parents set out for New York to get the marriage annulled.",
+   "releaseInfo": "2024",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "rating": 74
+  },
+  "tt0388629": {
+   "id": "tt0388629",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 100,
+     "seen": 1796693347363,
+     "audioStreams": 5,
+     "evidence": [
+      "[RD+] Torrentio 1080p One Piece [HDTV 1080p][Cap.101](wolfmax4k.com) 👤 11 💾 2.76 GB ⚙️ Wolfmax4k 🇪🇸 One Piece [HDTV 1080p][Cap.101](wolf",
+      "[RD+] Torrentio 1080p [Erai-raws] One Piece - 0892 ~ 1089 [1080p][HEVC][BATCH][Multiple Subtitle] [ENG][POR-BR][SPA-LA][SPA][ARA][FRE][GER]["
+     ]
+    }
+   },
+   "name": "One Piece",
+   "poster": "https://images.metahub.space/poster/small/tt0388629/img",
+   "background": "https://images.metahub.space/background/medium/tt0388629/img",
+   "description": "A spirited young pirate sets sail with a growing crew in search of the legendary One Piece, facing dangerous seas and powerful rivals on his quest to become King of the Pirates.",
+   "releaseInfo": "1999–",
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure"
+   ],
+   "rating": 90
+  },
+  "tt10872600": {
+   "id": "tt10872600",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 101,
+     "seen": 1796693347363,
+     "audioStreams": 23,
+     "evidence": [
+      "[RD+] Torrentio 4k DV | HDR Spider-Man.No.Way.Home.2021.Eng.Fre.Ger.Ita.Por.Rus.Spa.Cze.Hun.Pol.Slo.Tha.Tur.Hin.Tam.Tel.2160p.BluRay.Remux.H",
+      "[RD+] Torrentio 4k DV | HDR Spider-Man.No.Way.Home.2021.2160p.UHD.BluRay.REMUX.DV.P7.HDR.MULTi.H265-BTM 👤 115 💾 80.69 GB ⚙️ EXT Multi Audi"
+     ]
+    }
+   },
+   "name": "Spider-Man: No Way Home",
+   "poster": "https://images.metahub.space/poster/small/tt10872600/img",
+   "background": "https://images.metahub.space/background/medium/tt10872600/img",
+   "description": "Peter Parker turns to Doctor Strange after his identity destroys the life he knows, but a magical mistake draws powerful outsiders into his world and forces him to confront what being Spider Man really means.",
+   "releaseInfo": "2021",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "rating": 81
+  },
+  "tt39365612": {
+   "id": "tt39365612",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 101,
+     "seen": 1796693347363,
+     "audioStreams": 9,
+     "evidence": [
+      "[RD+] Torrentio 1080p Line.of.Fire.S01E01-E03.1080p Line.of.Fire.S01E01.1080p.mkv 👤 4 💾 2.9 GB ⚙️ EXT 🇬🇧 / 🇷🇺 / 🇪🇸 Line.of.Fire.S01E",
+      "[RD+] Torrentio 1080p Line.of.Fire.S01E01-E02.1080p Line.of.Fire.S01E01.1080p.mkv 👤 2 💾 2.9 GB ⚙️ EXT 🇬🇧 / 🇷🇺 / 🇪🇸 Line.of.Fire.S01E"
+     ]
+    }
+   },
+   "name": "Line of Fire",
+   "poster": "https://images.metahub.space/poster/small/tt39365612/img",
+   "background": "https://images.metahub.space/background/medium/tt39365612/img",
+   "description": "A family of law enforcement agents become targets of a mysterious assassin after a U.S. Marshal falls in the line of duty, forcing them to use their expertise to protect each other.",
+   "releaseInfo": "2026–",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ],
+   "rating": 64
+  },
+  "tt0427340": {
+   "id": "tt0427340",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 102,
+     "seen": 1796693347363,
+     "audioStreams": 32,
+     "evidence": [
+      "[RD+] Torrentio 4320p HDR Masters of the Universe (2026) 4320p HDR Ai Upscale 7.1 Atmos MultiDub/Sub -Mesc 👤 2 💾 57.08 GB ⚙️ ThePirateBay ",
+      "[RD+] Torrentio 4k DV | HDR10+ Masters.Of.The.Universe.2026.2160p.UHD.BluRay.REMUX.DV.P7.HDR10+.MULTi.H265-BTM 👤 46 💾 72.97 GB ⚙️ ThePirat"
+     ]
+    }
+   },
+   "name": "Masters of the Universe",
+   "poster": "https://images.metahub.space/poster/small/tt0427340/img",
+   "background": "https://images.metahub.space/background/medium/tt0427340/img",
+   "description": "Prince Adam discovers that the strange memories shaping his life are real when the lost Sword of Power resurfaces, forcing him to return to Eternia and challenge the tyrant who shattered his family and kingdom.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "rating": 64
+  },
+  "tt19231492": {
+   "id": "tt19231492",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 102,
+     "seen": 1796693347363,
+     "audioStreams": 7,
+     "evidence": [
+      "[RD+] Torrentio 4k DV | HDR Dark.Matter.2024.S01.Eng.Fre.Ger.Ita.Por.Spa.2160p.WEBMux.DV.HDR.HEVC.Atmos-SGF Dark.Matter.2024.S01E01.Eng.Fre.",
+      "[RD+] Torrentio 4k DV | HDR Dark.Matter.2024.S01.Eng.Fre.Ger.Ita.Por.Spa.2160p.WEBMux.DV.HDR.HEVC.Atmos-SGF Dark.Matter.2024.S01E01.Eng.Fre."
+     ]
+    }
+   },
+   "name": "Dark Matter",
+   "poster": "https://images.metahub.space/poster/small/tt19231492/img",
+   "background": "https://images.metahub.space/background/medium/tt19231492/img",
+   "description": "A man is abducted into an alternate version of his life. Amid the mind-bending landscape of lives he could've lived, he embarks on a harrowing journey to get back to his true family and save them from a most terrifying foe: himself..",
+   "releaseInfo": "2024–",
+   "genres": [
+    "Drama",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "rating": 76
+  },
+  "tt1341338": {
+   "id": "tt1341338",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 103,
+     "seen": 1796693347363,
+     "audioStreams": 11,
+     "evidence": [
+      "[RD+] Torrentio 4k Buena Suerte Pasalo Bien No Mueras (2026) [4K 2160p][Esp] 👤 11 💾 29.93 GB ⚙️ Wolfmax4k 🇪🇸 Buena Suerte Pasalo Bien No",
+      "[RD+] Torrentio 1080p Удачи веселья не сдохни / Good Luck Have Fun Don't Die [2025 BDRemux 1080p] 3x MVO + Dub (WinMedia) + VO (Яроцкий) + M"
+     ]
+    }
+   },
+   "name": "Good Luck, Have Fun, Don't Die",
+   "poster": "https://images.metahub.space/poster/small/tt1341338/img",
+   "background": "https://images.metahub.space/background/medium/tt1341338/img",
+   "description": "A \"Man From the Future\" arrives at a diner in Los Angeles where he must recruit the precise combination of disgruntled patrons to join him on a one-night quest to save the world from the terminal threat of a rogue artificial intel...",
+   "releaseInfo": "2026",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "rating": 70
+  },
+  "tt1190634": {
+   "id": "tt1190634",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 103,
+     "seen": 1796693347363,
+     "audioStreams": 5,
+     "evidence": [
+      "[RD+] Torrentio 4k HDR The.Boys.S01.Eng.Fre.Ger.Ita.Por.Spa.2160p.WEBMux.HDR.HEVC.DDP-SGF The.Boys.S01E01.Eng.Fre.Ger.Ita.Por.Spa.2160p.WEBM",
+      "[RD+] Torrentio 1080p The.Boys.S01.Eng.Fre.Ger.Ita.Por.Spa.1080p.WEBMux.AVC.DDP-SGF The.Boys.S01E01.Eng.Fre.Ger.Ita.Por.Spa.1080p.WEBMux.AVC"
+     ]
+    }
+   },
+   "name": "The Boys",
+   "poster": "https://images.metahub.space/poster/small/tt1190634/img",
+   "background": "https://images.metahub.space/background/medium/tt1190634/img",
+   "description": "A group of vigilantes set out to take down corrupt superheroes who abuse their superpowers.",
+   "releaseInfo": "2019–2026",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime"
+   ],
+   "rating": 85
+  },
+  "tt5177120": {
+   "id": "tt5177120",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 104,
+     "seen": 1796693347363,
+     "audioStreams": 8,
+     "evidence": [
+      "[RD+] Torrentio 4k HDR The.ministry.of.ungentlemanly.warfare.2024.2160p.x265.hdr.5.1-dual-lat-cinecalidad.re.mkv 👤 2 💾 8.34 GB ⚙️ Cinecali",
+      "[RD+] Torrentio 4k HDR The Ministry Of Ungentlemanly Warfare 2024 Bluray 2160p AV1 HDR10 EN/ES OPUS.7.1-UH [UserHEVC] 👤 13 💾 7.59 GB ⚙️ 13"
+     ]
+    }
+   },
+   "name": "The Ministry of Ungentlemanly Warfare",
+   "poster": "https://images.metahub.space/poster/small/tt5177120/img",
+   "background": "https://images.metahub.space/background/medium/tt5177120/img",
+   "description": "The British military recruits a small group of highly skilled soldiers to strike against German forces behind enemy lines during World War II.",
+   "releaseInfo": "2024",
+   "genres": [
+    "Action",
+    "Comedy",
+    "War"
+   ],
+   "rating": 68
+  },
+  "tt0411008": {
+   "id": "tt0411008",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 104,
+     "seen": 1796693347363,
+     "audioStreams": 3,
+     "evidence": [
+      "[RD+] Torrentio 1080p Perdidos 1 Temporada Completa [BluRay 1080p][AC3 5.1 Castellano DTS 5.1-Ingles+Subs][ES-EN] Perdidos 1x01 BD1080.www.d",
+      "[RD+] Torrentio 1080p lost.S01E01.2004.1080p-Dual-Lat 👤 1 💾 830.02 MB ⚙️ Cinecalidad Dual Audio / 🇲🇽"
+     ]
+    }
+   },
+   "name": "Lost",
+   "poster": "https://images.metahub.space/poster/small/tt0411008/img",
+   "background": "https://images.metahub.space/background/medium/tt0411008/img",
+   "description": "The survivors of a plane crash are forced to work together in order to survive on a seemingly deserted tropical island.",
+   "releaseInfo": "2004–2010",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Fantasy"
+   ],
+   "rating": 83
+  },
+  "tt0114369": {
+   "id": "tt0114369",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 105,
+     "seen": 1796693347363,
+     "audioStreams": 18,
+     "evidence": [
+      "[RD+] Torrentio 4k DV | HDR Семь / Se7en (1995) UHD BDRemux 2160p | 4K | HDR10 | Dolby Vision 8.1 | D P P2 A L1 👤 4 💾 100.62 GB ⚙️ Rutor \ud83c",
+      "[RD+] Torrentio 4k DV | HDR Se7en.1995.Eng.Fre.Ger.Spa.Cze.Jpn.2160p.BluRay.Hybrid.Remux.DV.HDR.HEVC.DTS-HD.MA-SGF 👤 35 💾 69.89 GB ⚙️ Torr"
+     ]
+    }
+   },
+   "name": "Seven",
+   "poster": "https://images.metahub.space/poster/small/tt0114369/img",
+   "background": "https://images.metahub.space/background/medium/tt0114369/img",
+   "description": "Two detectives try to track down a serial killer who chooses his victims based on the Seven Deadly Sins.",
+   "releaseInfo": "1995",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "rating": 86
+  },
+  "tt1839578": {
+   "id": "tt1839578",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 105,
+     "seen": 1796693347363,
+     "audioStreams": 2,
+     "evidence": [
+      "[RD+] Torrentio 720p Person of Interest - Temporada 1 [HDTV 720p][Cap.101_123][AC3 5.1 Castellano][www.pctnew.com] Person of Interest - Temp",
+      "[RD download] Torrentio HDTV Person Of Interest - Temporada 1 [HDTV][Cap.101_123][AC3 5.1 Castellano][www.descargas2020.org][www.pctnew.org]"
+     ]
+    }
+   },
+   "name": "Person of Interest",
+   "poster": "https://images.metahub.space/poster/small/tt1839578/img",
+   "background": "https://images.metahub.space/background/medium/tt1839578/img",
+   "description": "An off-the-grid and presumed-dead former CIA agent, John Reese, is hired by a mysterious tech billionaire software genius, Harold Finch, to prevent violent crimes before they happen in New York City via an advanced surveillance so...",
+   "releaseInfo": "2011–2016",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ],
+   "rating": 85
+  },
+  "tt32430579": {
+   "id": "tt32430579",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 106,
+     "seen": 1796693347363,
+     "audioStreams": 17,
+     "evidence": [
+      "[RD+] Torrentio 4k DV | HDR Crime.101.2026.2160p.UHD.BluRya.REMUX.DV.P7.HDR.MULTi.TrueHD.Atmos.H265-BTM 👤 32 💾 79.93 GB ⚙️ ThePirateBay Mu",
+      "[RD+] Torrentio 4k DV | HDR10+ Crime 101 (2026) (2160p UHD BluRay x265 10bit DV HDR10+ TrueHD Atmos 7.1 English + French + German + Italian "
+     ]
+    }
+   },
+   "name": "Crime 101",
+   "poster": "https://images.metahub.space/poster/small/tt32430579/img",
+   "background": "https://images.metahub.space/background/medium/tt32430579/img",
+   "description": "A meticulous jewel thief risks his flawless record against an equally obsessive detective and a volatile rival, while an underestimated insurance broker turns accomplice after decades of professional disrespect.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "rating": 68
+  },
+  "tt22202452": {
+   "id": "tt22202452",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 106,
+     "seen": 1796693347363,
+     "audioStreams": 13,
+     "evidence": [
+      "[RD+] Torrentio 4k Pluribus [4k 2160p][Cap.101] 👤 9 💾 10.31 GB ⚙️ Wolfmax4k 🇪🇸 Pluribus [4k 2160p][Cap.101].mkv",
+      "[RD+] Torrentio 1080p Pluribus.S01E01.1080p.WEB.h264-ETHEL 👤 124 💾 4.26 GB ⚙️ ThePirateBay 🇬🇧 / 🇯🇵 / 🇷🇺 / 🇮🇹 / 🇵🇹 / 🇪🇸 / 🇰🇷 "
+     ]
+    }
+   },
+   "name": "Pluribus",
+   "poster": "https://images.metahub.space/poster/small/tt22202452/img",
+   "background": "https://images.metahub.space/background/medium/tt22202452/img",
+   "description": "In a world overtaken by a mysterious wave of forced happiness, Carol Sturka, one of the immune few, must uncover what's really going on - and save humanity from its artificial bliss.",
+   "releaseInfo": "2025–",
+   "genres": [
+    "Drama",
+    "Sci-Fi"
+   ],
+   "rating": 79
+  },
+  "tt32273171": {
+   "id": "tt32273171",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 107,
+     "seen": 1796693347363,
+     "audioStreams": 16,
+     "evidence": [
+      "[RD+] Torrentio 4k The.Death.Of.Robin.Hood.2026.2160p.UHD.BluRay.Remux.SDR.MULTi.LAT.FRE.RUS-BTM 👤 16 💾 69.77 GB ⚙️ EXT Multi Audio / 🇬🇧",
+      "[RD+] Torrentio 4k The.Death.of.Robin.Hood.2026.UHD.BluRay.2160p.DTS-HD.MA.5.1.SDR.… 👤 9 💾 68.61 GB ⚙️ TorrentGalaxy 🇬🇧 / 🇪🇸 / 🇫🇷 / "
+     ]
+    }
+   },
+   "name": "The Death of Robin Hood",
+   "poster": "https://images.metahub.space/poster/small/tt32273171/img",
+   "background": "https://images.metahub.space/background/medium/tt32273171/img",
+   "description": "Grappling with his past after a life of crime and murder, Robin Hood finds himself gravely injured after a battle he thought would be his last. In the hands of a mysterious woman, he is offered a chance at salvation.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama"
+   ],
+   "rating": 60
+  },
+  "tt2396135": {
+   "id": "tt2396135",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 107,
+     "seen": 1796693347363,
+     "audioStreams": 2,
+     "evidence": [
+      "[RD+] Torrentio 720p Shetland [HDTV 720p][cap.101] 👤 1 💾 1.26 GB ⚙️ Wolfmax4k 🇪🇸 Shetland [HDTV 720p][cap.101](wolfmax4k.com).mkv",
+      "[RD+] Torrentio HDTV Shetland [HDTV][Cap.101] 👤 1 💾 225.16 MB ⚙️ Wolfmax4k 🇪🇸 Shetland [HDTV][Cap.101](wolfmax4k.com).avi"
+     ]
+    }
+   },
+   "name": "Shetland",
+   "poster": "https://images.metahub.space/poster/small/tt2396135/img",
+   "background": "https://images.metahub.space/background/medium/tt2396135/img",
+   "description": "A local police team investigates crimes within the close-knit island community of Shetland.",
+   "releaseInfo": "2013–",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "rating": 83
+  },
+  "tt0412142": {
+   "id": "tt0412142",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 108,
+     "seen": 1796693347363,
+     "audioStreams": 3,
+     "evidence": [
+      "[RD+] Torrentio 1080p House - Temporada 1 Completa [BluRay 1080p][AC3 5.1 Español Castellano] House 1x01.mkv 👤 4 💾 2.01 GB ⚙️ MejorTorrent",
+      "[RD+] Torrentio HDTV House - Temporada 1 [HDTV][Cap.101_122][Castellano][www.descargas2020.org][www.pctnew.org] House - Temporada 1 [HDTV][C"
+     ]
+    }
+   },
+   "name": "House",
+   "poster": "https://images.metahub.space/poster/small/tt0412142/img",
+   "background": "https://images.metahub.space/background/medium/tt0412142/img",
+   "description": "Using a crack team of doctors and his wits, an antisocial maverick doctor specializing in diagnostic medicine does whatever it takes to solve puzzling cases that come his way.",
+   "releaseInfo": "2004–2012",
+   "genres": [
+    "Drama"
+   ],
+   "rating": 87
+  },
+  "tt7734244": {
+   "id": "tt7734244",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 109,
+     "seen": 1796693347363,
+     "audioStreams": 7,
+     "evidence": [
+      "[RD+] Torrentio 4k El.Arbol.Magico.2026.REMUX.4k-Dual-Lat 👤 3 💾 51.34 GB ⚙️ Cinecalidad Dual Audio / 🇲🇽 El.Arbol.Magico.2026.REMUX.4k-Du",
+      "[RD+] Torrentio 1080p El.Arbol.Magico.2026.REMUX.1080p-Dual-Lat 👤 2 💾 19.42 GB ⚙️ Cinecalidad Dual Audio / 🇲🇽 El.Arbol.Magico.2026.REMUX"
+     ]
+    }
+   },
+   "name": "The Magic Faraway Tree",
+   "poster": "https://images.metahub.space/poster/small/tt7734244/img",
+   "background": "https://images.metahub.space/background/medium/tt7734244/img",
+   "description": "A modern family relocates to the countryside where the children discover a magical tree with eccentric residents. They're transported to fantastical lands, rekindling their family bond through adventures.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Adventure",
+    "Family",
+    "Fantasy"
+   ],
+   "rating": 62
+  },
+  "tt26545992": {
+   "id": "tt26545992",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 109,
+     "seen": 1796693347363,
+     "audioStreams": 42,
+     "evidence": [
+      "[RD+] Torrentio 4k DV Lanterns.2026.S01E01.iNTERNAL.DV.2160p.WEB.h265-EDITH 👤 1 💾 8.07 GB ⚙️ EXT 🇬🇧 / 🇮🇹 / 🇵🇹 / 🇪🇸 / 🇫🇷 / 🇩🇪 /",
+      "[RD+] Torrentio 4k HDR Lanterns.2026.S01E01.iNTERNAL.HDR.2160p.WEB.h265-EDITH 👤 4 💾 7.84 GB ⚙️ EXT 🇬🇧 / 🇮🇹 / 🇵🇹 / 🇪🇸 / 🇫🇷 / 🇩🇪"
+     ]
+    }
+   },
+   "name": "Lanterns",
+   "poster": "https://images.metahub.space/poster/small/tt26545992/img",
+   "background": "https://images.metahub.space/background/medium/tt26545992/img",
+   "description": "Lanterns follows new recruit John Stewart and Lantern legend Hal Jordan, two intergalactic cops drawn into a dark, Earth-based mystery as they investigate a murder in the American heartland.",
+   "releaseInfo": "2026–",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ],
+   "rating": 78
+  },
+  "tt34384900": {
+   "id": "tt34384900",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 110,
+     "seen": 1796693347363,
+     "audioStreams": 10,
+     "evidence": [
+      "[RD+] Torrentio 4k El Amor De Tu Vida (2026) [4k 2160p][Esp] 👤 4 💾 12.97 GB ⚙️ Wolfmax4k 🇪🇸 El Amor De Tu Vida (2026) [4k 2160p][Esp].mk",
+      "[RD+] Torrentio 4k Love of Your Life 2026 2160p WEBRip 👤 67 💾 4.97 GB ⚙️ YTS 🇬🇧 / 🇯🇵 / 🇮🇹 / 🇵🇹 / 🇪🇸 / 🇰🇷 / 🇫🇷 / 🇩🇪 / 🇮🇳 "
+     ]
+    }
+   },
+   "name": "Love of Your Life",
+   "poster": "https://images.metahub.space/poster/small/tt34384900/img",
+   "background": "https://images.metahub.space/background/medium/tt34384900/img",
+   "description": "Maya, a smart, wry nurse, is swept up in an immersive love, that sets her life on a trajectory she never would have imagined.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Drama",
+    "Romance"
+   ]
+  },
+  "tt0118401": {
+   "id": "tt0118401",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 110,
+     "seen": 1796693347363,
+     "audioStreams": 3,
+     "evidence": [
+      "[RD+] Torrentio 1080p Los asesinatos de Breslavia [HDTV 1080p][Cap.101] 👤 0 💾 1.33 GB ⚙️ Wolfmax4k 🇪🇸 Los asesinatos de Breslavia [HDTV ",
+      "[RD download] Torrentio 720p Los asesinatos de Breslavia [HDTV 720p][Cap.101] 👤 1 💾 1.32 GB ⚙️ Wolfmax4k 🇪🇸 Los asesinatos de Breslavia "
+     ]
+    }
+   },
+   "name": "Midsomer Murders",
+   "poster": "https://images.metahub.space/poster/small/tt0118401/img",
+   "background": "https://images.metahub.space/background/medium/tt0118401/img",
+   "description": "A veteran Detective Chief Inspector and his young Sergeant investigate murders around the regional community of Midsomer County.",
+   "releaseInfo": "1997–",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "rating": 79
+  },
+  "tt1756855": {
+   "id": "tt1756855",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 111,
+     "seen": 1796693347363,
+     "audioStreams": 22,
+     "evidence": [
+      "[RD+] Torrentio 4k DV | HDR Coyote.VS.Acme.2026.2160p.UHD.BluRay.REMUX.DV.P7.HDR.MULTi.LAT.FRE.RUS.H265-BTM 👤 55 💾 51.45 GB ⚙️ EXT Multi A",
+      "[RD+] Torrentio 4k HDR Coyote.vs.acme.2026.2160p.x265.hdr.5.1-dual-lat-cinecalidad.my.mkv 👤 22 💾 7.08 GB ⚙️ EXT Dual Audio / 🇬🇧 / 🇪🇸 /"
+     ]
+    }
+   },
+   "name": "Coyote vs. Acme",
+   "poster": "https://images.metahub.space/poster/small/tt1756855/img",
+   "background": "https://images.metahub.space/background/medium/tt1756855/img",
+   "description": "After enduring years of malfunctioning products, Wile E. Coyote teams up with a local personal injury attorney to take on ACME, the manufacturer of anything and everything used by the Looney Tunes characters.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ],
+   "rating": 73
+  },
+  "tt3281796": {
+   "id": "tt3281796",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 111,
+     "seen": 1796693347363,
+     "audioStreams": 1,
+     "evidence": [
+      "[RD+] Torrentio HDTV Power - Temporada 1 [HDTV][Cap.101][Castellano][www.pctnew.com] 👤 2 💾 652.73 MB ⚙️ MejorTorrent 🇪🇸 Power - Temporad"
+     ]
+    }
+   },
+   "name": "Power",
+   "poster": "https://images.metahub.space/poster/small/tt3281796/img",
+   "background": "https://images.metahub.space/background/medium/tt3281796/img",
+   "description": "James \"Ghost\" St. Patrick--a wealthy New York nightclub owner who has it all: dreaming big, catering to the city's elite, and living a double life as a drug kingpin.",
+   "releaseInfo": "2014–2020",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "rating": 81
+  },
+  "tt0113277": {
+   "id": "tt0113277",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 112,
+     "seen": 1796693347363,
+     "audioStreams": 13,
+     "evidence": [
+      "[RD+] Torrentio 4k HDR Heat [4K UHDremux][2160p][HDR10][DTS 5.1 AC3 5.1 Castellano-DTS-HD 5.1-Ingles+Subs][ES-EN] 👤 9 💾 54.88 GB ⚙️ MejorT",
+      "[RD+] Torrentio 1080p Heat [BDremux 1080 px][AC3 5.1 Castellano-DTS 5.1 Ingles+Subs][ES-EN] 👤 2 💾 30.24 GB ⚙️ MejorTorrent 🇬🇧 / 🇪🇸 Hea"
+     ]
+    }
+   },
+   "name": "Heat",
+   "poster": "https://images.metahub.space/poster/small/tt0113277/img",
+   "background": "https://images.metahub.space/background/medium/tt0113277/img",
+   "description": "A group of high-end professional thieves start to feel the heat from the LAPD when they unknowingly leave a verbal clue at their latest heist.",
+   "releaseInfo": "1995",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ],
+   "rating": 83
+  },
+  "tt0106179": {
+   "id": "tt0106179",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 112,
+     "seen": 1796693347363,
+     "audioStreams": 9,
+     "evidence": [
+      "[RD+] Torrentio 720p Expediente X - Temporada 1 Completa [BluRay Rip 720p][Cap. 101_124][AC3 2.0 Español Castellano-English-Subs] Expediente",
+      "[RD+] Torrentio Los Expedientes Secretos X - Temporada 1 [Espanol Latino] Temporada 1/01 Los Expedientes Secretos X.wmv 👤 2 💾 431.63 MB ⚙️"
+     ]
+    }
+   },
+   "name": "The X-Files",
+   "poster": "https://images.metahub.space/poster/small/tt0106179/img",
+   "background": "https://images.metahub.space/background/medium/tt0106179/img",
+   "description": "FBI Special Agents Fox Mulder and Dana Scully investigate unsolved unexplained cases known as X-Files.",
+   "releaseInfo": "1993–2018",
+   "genres": [
+    "Adventure",
+    "Crime",
+    "Drama"
+   ],
+   "rating": 86
+  },
+  "tt0407887": {
+   "id": "tt0407887",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 113,
+     "seen": 1796693347363,
+     "audioStreams": 12,
+     "evidence": [
+      "[RD+] Torrentio 4k DV | HDR The.Departed.2006.2160p.REMUX.BluRay.DV.HDR.ENG.LATINO.CASTELLANO.ITA.RUS.DDP5.1.H265.MP4-BEN.THE.MEN 👤 1 💾 64",
+      "[RD+] Torrentio 1080p Infiltrados [BDremux 1080 px][AC3 5.1 Castellano-AC3 5.1 Ingles+Subs][ES-EN] 👤 1 💾 17.11 GB ⚙️ MejorTorrent 🇬🇧 / \ud83c"
+     ]
+    }
+   },
+   "name": "The Departed",
+   "poster": "https://images.metahub.space/poster/small/tt0407887/img",
+   "background": "https://images.metahub.space/background/medium/tt0407887/img",
+   "description": "An undercover cop and a mole in the police attempt to identify each other while infiltrating an Irish gang in South Boston.",
+   "releaseInfo": "2006",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "rating": 85
+  },
+  "tt0804503": {
+   "id": "tt0804503",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 113,
+     "seen": 1796693347363,
+     "audioStreams": 3,
+     "evidence": [
+      "[RD+] Torrentio 720p Mad Men - Temporada 1 [HDTV 720p][Cap.101_113][AC3 5.1 Castellano][www.descargas2020.org][www.pctnew.org] Mad Men - Tem",
+      "[RD+] Torrentio 720p Mad Men - Temporada 1 Completa [BluRay Rip 720p][Cap. 101_113][AC3 2.0 Español Castellano- AC3 5.1 English-Subs] Mad_Me"
+     ]
+    }
+   },
+   "name": "Mad Men",
+   "poster": "https://images.metahub.space/poster/small/tt0804503/img",
+   "background": "https://images.metahub.space/background/medium/tt0804503/img",
+   "description": "A drama about one of New York's most prestigious ad agencies at the beginning of the 1960s, focusing on one of the firm's most mysterious but extremely talented ad executives, Donald Draper.",
+   "releaseInfo": "2007–2015",
+   "genres": [
+    "Drama"
+   ],
+   "rating": 87
+  },
+  "tt12300742": {
+   "id": "tt12300742",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 114,
+     "seen": 1796693347363,
+     "audioStreams": 16,
+     "evidence": [
+      "[RD+] Torrentio 4k DV | HDR10+ | HDR Бугония / Bugonia [2025 UHD BDRemux 2160p HDR10 HDR10+ Dolby Vision] [HYBRID] [Universal Studios EUR] D",
+      "[RD+] Torrentio 4k DV | HDR10+ Bugonia.2025.2160p.Hybrid.UHD.BluRay.REMUX.DV.HDR10+.MULTi.TrueHD.Atmos.H265-BTM 👤 77 💾 54.27 GB ⚙️ ThePira"
+     ]
+    }
+   },
+   "name": "Bugonia",
+   "poster": "https://images.metahub.space/poster/small/tt12300742/img",
+   "background": "https://images.metahub.space/background/medium/tt12300742/img",
+   "description": "Two conspiracy-obsessed young men kidnap the high-powered CEO of a major company, convinced that she is an alien intent on destroying planet Earth.",
+   "releaseInfo": "2025",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Sci-Fi"
+   ],
+   "rating": 74
+  },
+  "tt1442437": {
+   "id": "tt1442437",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 114,
+     "seen": 1796693347363,
+     "audioStreams": 5,
+     "evidence": [
+      "[RD+] Torrentio HDTV Modern Family - Temp.1 [HDTV][Cap.101_104][Spanish] Modern Family - Temp.1 [HDTV][Cap.101][Spanish][www.pctestrenos.com",
+      "[RD download] Torrentio 720p Modern Family - Temporada 1 [HDTV 720p][Cap.101_124][AC3 5.1 Castellano][www.descargas2020.org][www.pctnew.org]"
+     ]
+    }
+   },
+   "name": "Modern Family",
+   "poster": "https://images.metahub.space/poster/small/tt1442437/img",
+   "background": "https://images.metahub.space/background/medium/tt1442437/img",
+   "description": "Three different, but related, families face trials and tribulations in their own uniquely comedic ways.",
+   "releaseInfo": "2009–2020",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "rating": 85
+  },
+  "tt6723592": {
+   "id": "tt6723592",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 115,
+     "seen": 1796693347363,
+     "audioStreams": 17,
+     "evidence": [
+      "[RD+] Torrentio 4k HDR Tenet [FullUHD 2160p][HDR10][Castellano AC3 5.1-Ingles DTS-HD 5.1+Subs][ES-EN] 👤 2 💾 82.54 GB ⚙️ Wolfmax4k 🇬🇧 / \ud83c",
+      "[RD+] Torrentio 4k DV | HDR Tenet.2020.Eng.Fre.Ger.Ita.Spa.Cze.Pol.Jpn.2160p.BluRay.Hybrid.Remux.IMAX.DV.HDR.HEVC.DTS-HD.MA-SGF 👤 20 💾 74."
+     ]
+    }
+   },
+   "name": "Tenet",
+   "poster": "https://images.metahub.space/poster/small/tt6723592/img",
+   "background": "https://images.metahub.space/background/medium/tt6723592/img",
+   "description": "Armed with only the word \"Tenet,\" and fighting for the survival of the entire world, CIA operative, The Protagonist, journeys through a twilight world of international espionage on a global mission that unfolds beyond real time.",
+   "releaseInfo": "2020",
+   "genres": [
+    "Action",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "rating": 73
+  },
+  "tt14452776": {
+   "id": "tt14452776",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 115,
+     "seen": 1796693347363,
+     "audioStreams": 4,
+     "evidence": [
+      "[RD+] Torrentio 1080p The Bear S01e01-08 [1080p Ita Eng Spa 5.1 HEVC10 SubS] byMe7alh [MIRCrew] The.Bear.S01e01.Ita.Eng.Spa.5.1.1080p.Hevc10",
+      "[RD+] Torrentio 720p The Bear S01e01-08 [720p Ita Eng Spa 5.1 SubS] byMe7alh [MIRCrew] The.Bear.S01e01.Ita.Eng.Spa.5.1.720p.h264.SubS-Me7alh"
+     ]
+    }
+   },
+   "name": "The Bear",
+   "poster": "https://images.metahub.space/poster/small/tt14452776/img",
+   "background": "https://images.metahub.space/background/medium/tt14452776/img",
+   "description": "A young chef from the fine-dining world returns to Chicago to run his family's sandwich shop.",
+   "releaseInfo": "2022–2026",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "rating": 85
+  },
+  "tt6263850": {
+   "id": "tt6263850",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 116,
+     "seen": 1796693347363,
+     "audioStreams": 19,
+     "evidence": [
+      "[RD+] Torrentio 4k DV | HDR Deadpool.and.Wolverine.2024.Eng.Fre.Ger.Ita.Spa.Cze.Pol.2160p.BluRay.Hybrid.Remux.DV.HDR.HEVC.Atmos-SGF 👤 11 💾",
+      "[RD+] Torrentio 4k DV | HDR Deadpool And Wolverine (2024) [2160p.BluRay.REMUX.DV.P7.HDR.TrueHD.Atmos.7.1.H265] [ENG] [NapisyPL] 👤 87 💾 50."
+     ]
+    }
+   },
+   "name": "Deadpool & Wolverine",
+   "poster": "https://images.metahub.space/poster/small/tt6263850/img",
+   "background": "https://images.metahub.space/background/medium/tt6263850/img",
+   "description": "Deadpool is offered a place in the Marvel Cinematic Universe by the Time Variance Authority, but instead recruits a variant of Wolverine to save his universe from extinction.",
+   "releaseInfo": "2024",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "rating": 75
+  },
+  "tt1844624": {
+   "id": "tt1844624",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 116,
+     "seen": 1796693347363,
+     "audioStreams": 4,
+     "evidence": [
+      "[RD+] Torrentio HDTV American Horror Story - Temp.1 [HDTV][Cap.101][Spanish] 👤 0 💾 549.81 MB ⚙️ MejorTorrent 🇪🇸 American Horror Story - ",
+      "[RD+] Torrentio American Horror Story (2011) S01E01-E12 American Horror Story (2011) - 01x01 - Pilot.mkv 👤 1 💾 1.4 GB ⚙️ EXT 🇬🇧 / 🇪🇸 A"
+     ]
+    }
+   },
+   "name": "American Horror Story",
+   "poster": "https://images.metahub.space/poster/small/tt1844624/img",
+   "background": "https://images.metahub.space/background/medium/tt1844624/img",
+   "description": "An anthology horror drama series centering on different characters and locations, showcasing different aspects of horror. Created and produced by Ryan Murphy and Brad Falchuk.",
+   "releaseInfo": "2011–",
+   "genres": [
+    "Drama",
+    "Horror",
+    "Sci-Fi"
+   ],
+   "rating": 79
+  },
+  "tt0110912": {
+   "id": "tt0110912",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 117,
+     "seen": 1796693347363,
+     "audioStreams": 14,
+     "evidence": [
+      "[RD+] Torrentio 4k DV Pulp.Fiction.1994.Hybrid.2160p.UHD.Blu-ray.Remux.DV.HDR10P.HEVC.DTS-HD.MA.5.1-CiNEPHiLES 👤 92 💾 83.5 GB ⚙️ ThePirate",
+      "[RD+] Torrentio 4k DV | HDR Pulp.Fiction.1994.UNCUT.UHD.2160p.REMUX.Hybrid.HDR.DV.DTS-HD.TrueHD.5.1.H265-KC 👤 3 💾 82.18 GB ⚙️ ThePirateBay"
+     ]
+    }
+   },
+   "name": "Pulp Fiction",
+   "poster": "https://images.metahub.space/poster/small/tt0110912/img",
+   "background": "https://images.metahub.space/background/medium/tt0110912/img",
+   "description": "The lives of two mob hitmen, a boxer, a gangster and his wife, and a pair of diner bandits intertwine in four tales of violence and redemption.",
+   "releaseInfo": "1994",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "rating": 88
+  },
+  "tt8772296": {
+   "id": "tt8772296",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 117,
+     "seen": 1796693347363,
+     "audioStreams": 7,
+     "evidence": [
+      "[RD+] Torrentio 1080p Euphoria1x01.1080p.dual-lat.cinecalidad.lol.mp4 👤 3 💾 963.64 MB ⚙️ Cinecalidad Dual Audio / 🇲🇽 Euphoria 1x01.1080p",
+      "[RD+] Torrentio 1080p Euphoria US S01e01-10 [1080p Ita Eng Spa HEVC10 SubS] REPACK byMe7alh [MIRCrew] Euphoria.US.S01e01.Ita.Eng.Spa.1080p.H"
+     ]
+    }
+   },
+   "name": "Euphoria",
+   "poster": "https://images.metahub.space/poster/small/tt8772296/img",
+   "background": "https://images.metahub.space/background/medium/tt8772296/img",
+   "description": "A dark coming-of-age drama exploring love, addiction, friendship and identity in a world full of temptation and uncertainty.",
+   "releaseInfo": "2019–2026",
+   "genres": [
+    "Drama"
+   ],
+   "rating": 81
+  },
+  "tt11712058": {
+   "id": "tt11712058",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 118,
+     "seen": 1796693347363,
+     "audioStreams": 1,
+     "evidence": [
+      "[RD+] Torrentio 720p Mayor Of Kingstown - Temporada 1 [HDTV 720p][Cap.101][AC3 5.1 Castellano][www.AtomoHD.HOW] 👤 3 💾 2.36 GB ⚙️ MejorTorr"
+     ]
+    }
+   },
+   "name": "Mayor of Kingstown",
+   "poster": "https://images.metahub.space/poster/small/tt11712058/img",
+   "background": "https://images.metahub.space/background/medium/tt11712058/img",
+   "description": "The McLusky family are power brokers tackling themes of systemic racism, corruption and inequality in Kingstown, Michigan, where the business of incarceration is the only thriving industry.",
+   "releaseInfo": "2021–",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "rating": 81
+  },
+  "tt0085334": {
+   "id": "tt0085334",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 119,
+     "seen": 1796693347363,
+     "audioStreams": 3,
+     "evidence": [
+      "[RD+] Torrentio 1080p A Christmas Story (1983) 30th Anniversary Extras (1080p BluRay x265 HEVC 10bit AAC 1.0 English Spanish FreetheFish) [Q",
+      "[RD+] Torrentio 1080p Nuestra.Historia.De.Navidad.2024.1080p-Dual-Lat 👤 0 💾 1.67 GB ⚙️ Cinecalidad Dual Audio / 🇲🇽 Nuestra.Historia.De.N"
+     ]
+    }
+   },
+   "name": "A Christmas Story",
+   "poster": "https://images.metahub.space/poster/small/tt0085334/img",
+   "background": "https://images.metahub.space/background/medium/tt0085334/img",
+   "description": "In the 1940s, a young boy named Ralphie Parker attempts to convince his parents, teacher, and Santa Claus that a Red Ryder Range 200 Shot BB gun really is the perfect Christmas gift.",
+   "releaseInfo": "1983",
+   "genres": [
+    "Comedy",
+    "Family"
+   ],
+   "rating": 79
+  },
+  "tt0098844": {
+   "id": "tt0098844",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 119,
+     "seen": 1796693347363,
+     "audioStreams": 2,
+     "evidence": [
+      "[RD+] Torrentio 1080p Ley y Orden Toronto [HDTV 1080p][Cap.101] 👤 7 💾 1.53 GB ⚙️ Wolfmax4k 🇪🇸 Ley y Orden Toronto [HDTV 1080p][Cap.101].",
+      "[RD+] Torrentio 720p Ley y Orden Toronto [HDTV 720p][Cap.101] 👤 19 💾 1.2 GB ⚙️ Wolfmax4k 🇪🇸 Ley y Orden Toronto [HDTV 720p][Cap.101].mkv"
+     ]
+    }
+   },
+   "name": "Law & Order",
+   "poster": "https://images.metahub.space/poster/small/tt0098844/img",
+   "background": "https://images.metahub.space/background/medium/tt0098844/img",
+   "description": "A two-part drama that focuses on the New York criminal-justice system by showing a violent crime investigated by police detectives in the first half and then the trial of the accused in court by prosecutors in the second half.",
+   "releaseInfo": "1990–",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "rating": 78
+  },
+  "tt4729430": {
+   "id": "tt4729430",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 120,
+     "seen": 1796693347363,
+     "audioStreams": 2,
+     "evidence": [
+      "[RD+] Torrentio 1080p Klaus.2019.1080P-Dual-Lat 👤 11 💾 1.57 GB ⚙️ Cinecalidad Dual Audio / 🇲🇽 Klaus.2019.1080P-Dual-Lat.mp4",
+      "[RD+] Torrentio WEB-DL Клаус / Klaus [2019 WEB-DLRip-AVC] Dub (Невафильм) + Original Eng + Sub (Rus Eng Spa) 👤 48 💾 1.89 GB ⚙️ Rutracker \ud83c"
+     ]
+    }
+   },
+   "name": "Klaus",
+   "poster": "https://images.metahub.space/poster/small/tt4729430/img",
+   "background": "https://images.metahub.space/background/medium/tt4729430/img",
+   "description": "A simple act of kindness always sparks another, even in a frozen, faraway place. When Smeerensburg's new postman, Jesper, befriends toymaker Klaus, their gifts melt an age-old feud and deliver a sleigh full of holiday traditions.",
+   "releaseInfo": "2019",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ],
+   "rating": 82
+  },
+  "tt0898266": {
+   "id": "tt0898266",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 120,
+     "seen": 1796693347363,
+     "audioStreams": 14,
+     "evidence": [
+      "[RD+] Torrentio 1080p The Big Bang Theory (2007) Season 1 S01 Extras (1080p BluRay x265 HEVC 10bit AAC 5.1 English German Spanish RCVR) [QxR",
+      "[RD+] Torrentio 720p The Big Bang Theory - Temporada 1 [HDTV 720p][Cap.101_117][AC3 5.1 Castellano][www.descargas2020.org] The Big Bang Theo"
+     ]
+    }
+   },
+   "name": "The Big Bang Theory",
+   "poster": "https://images.metahub.space/poster/small/tt0898266/img",
+   "background": "https://images.metahub.space/background/medium/tt0898266/img",
+   "description": "The lives of four socially awkward scientists take a wild turn when a beautiful and free-spirited girl moves in next door.",
+   "releaseInfo": "2007–2019",
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "rating": 81
+  },
+  "tt0238784": {
+   "id": "tt0238784",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 121,
+     "seen": 1796693347363,
+     "audioStreams": 2,
+     "evidence": [
+      "[RD+] Torrentio 720p Las.Chicas.Gilmore.S01E01.2000.720p-Dual-Lat 👤 1 💾 335.64 MB ⚙️ Cinecalidad Dual Audio / 🇲🇽",
+      "[RD+] Torrentio HDTV Las Chicas Gilmore - Temporada 1 [HDTV][Cap.101_121][Castellano][www.pctnew.ORG] Las Chicas Gilmore - Temporada 1 [HDTV"
+     ]
+    }
+   },
+   "name": "Gilmore Girls",
+   "poster": "https://images.metahub.space/poster/small/tt0238784/img",
+   "background": "https://images.metahub.space/background/medium/tt0238784/img",
+   "description": "A dramedy centering around the relationship between a thirtysomething single mother and her teen daughter living in Stars Hollow, Connecticut.",
+   "releaseInfo": "2000–2007",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "rating": 82
+  },
+  "tt2382320": {
+   "id": "tt2382320",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 122,
+     "seen": 1796693347363,
+     "audioStreams": 13,
+     "evidence": [
+      "[RD+] Torrentio 4k DV | HDR No.Time.to.Die.2021.Eng.Fre.Ger.Ita.Spa.Cze.Hun.Pol.2160p.BluRay.Remux.DV.HDR.HEVC.Atmos-SGF 👤 11 💾 72.51 GB ⚙",
+      "[RD+] Torrentio 4k No.Time.to.Die.(2021).4K.2160p.Dual-Lat.Cinecalidad.link.mkv 👤 0 💾 17.54 GB ⚙️ Cinecalidad Dual Audio / 🇲🇽 No.Time.to"
+     ]
+    }
+   },
+   "name": "No Time to Die",
+   "poster": "https://images.metahub.space/poster/small/tt2382320/img",
+   "background": "https://images.metahub.space/background/medium/tt2382320/img",
+   "description": "James Bond has left active service. His peace is short-lived when Felix Leiter, an old friend from the CIA, turns up asking for help, leading Bond onto the trail of a mysterious villain armed with dangerous new technology.",
+   "releaseInfo": "2021",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Thriller"
+   ],
+   "rating": 73
+  },
+  "tt36475261": {
+   "id": "tt36475261",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 122,
+     "seen": 1796693347363,
+     "audioStreams": 2,
+     "evidence": [
+      "[RD download] Torrentio 1080p Orgullo.Y.Prejuicio.S01e01.2026.1080P-Dual-Lat 👤 1 💾 1.08 GB ⚙️ EXT Dual Audio / 🇲🇽 Orgullo.Y.Prejuicio.S0",
+      "[RD download] Torrentio 1080p Pride.and.Prejudice.S01E01.1080p.HDTV.Subtitulado.Esp.SC 👤 4 💾 539.16 MB ⚙️ EXT 🇪🇸 Pride.and.Prejudice.S01"
+     ]
+    }
+   },
+   "name": "Pride and Prejudice",
+   "poster": "https://images.metahub.space/poster/small/tt36475261/img",
+   "background": "https://images.metahub.space/background/medium/tt36475261/img",
+   "description": "Elizabeth Bennet and wealthy landowner Fitzwilliam Darcy navigate pride and prejudice as obstacles in their complex relationship before finding love and marriage.",
+   "releaseInfo": "2026–",
+   "genres": [
+    "Drama",
+    "Romance"
+   ]
+  },
+  "tt0137523": {
+   "id": "tt0137523",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 123,
+     "seen": 1796693347363,
+     "audioStreams": 18,
+     "evidence": [
+      "[RD+] Torrentio 4k HDR Fight.Club.1999.2160p.UHD.Bluray.Remux.HDR.HEVC.DTS-HD.MA.5.1-CiNEPHiLES 👤 21 💾 70.69 GB ⚙️ ThePirateBay 🇬🇧 / 🇯\ud83c",
+      "[RD+] Torrentio 4k HDR El club de la Lucha [4K UHDreescaldo][2160p][HDR10][AC3 5.1-DTS 5.1 Castellano-DTS-HD 5.1-Ingles+Subs][ES-EN] 👤 11 \ud83d"
+     ]
+    }
+   },
+   "name": "Fight Club",
+   "poster": "https://images.metahub.space/poster/small/tt0137523/img",
+   "background": "https://images.metahub.space/background/medium/tt0137523/img",
+   "description": "An insomniac office worker and a devil-may-care soap maker form an underground fight club that evolves into much more.",
+   "releaseInfo": "1999",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "rating": 88
+  },
+  "tt13720112": {
+   "id": "tt13720112",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 123,
+     "seen": 1796693347363,
+     "audioStreams": 2,
+     "evidence": [
+      "[RD+] Torrentio 720p La emperatriz - Temporada 1 [HDTV 720p][Cap.101][AC3 5.1 Castellano][www.AtomoHD.vip] 👤 2 💾 1.25 GB ⚙️ MejorTorrent \ud83c",
+      "[RD+] Torrentio HDTV La emperatriz - Temporada 1 [HDTV][Cap.101][Castellano][www.AtomoHD.vip] 👤 0 💾 726.26 MB ⚙️ MejorTorrent 🇪🇸 La empe"
+     ]
+    }
+   },
+   "name": "The Empress",
+   "poster": "https://images.metahub.space/poster/small/tt13720112/img",
+   "background": "https://images.metahub.space/background/medium/tt13720112/img",
+   "description": "Two young people meet. A fateful encounter - the proverbial love at first sight. He is Emperor Franz Joseph of Austria-Hungary, she is Elisabeth von Wittelsbach, Princess of Bavaria and the sister of the woman Franz is to marry.",
+   "releaseInfo": "2022–",
+   "genres": [
+    "Drama",
+    "History",
+    "Romance"
+   ],
+   "rating": 78
+  },
+  "tt32916440": {
+   "id": "tt32916440",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 124,
+     "seen": 1796693347363,
+     "audioStreams": 7,
+     "evidence": [
+      "[RD+] Torrentio 4k DV | HDR Marty.Supreme.2025.2160p.UHD.BluRay.REMUX.DV.P7.HDR.MULTi.TrueHD… 👤 73 💾 79.1 GB ⚙️ TorrentGalaxy Multi Audio ",
+      "[RD+] Torrentio 4k Marty Supreme (2025) [4k 2160p][Esp] 👤 9 💾 21.29 GB ⚙️ Wolfmax4k 🇪🇸 Marty Supreme (2025) [4k 2160p][Esp].mkv"
+     ]
+    }
+   },
+   "name": "Marty Supreme",
+   "poster": "https://images.metahub.space/poster/small/tt32916440/img",
+   "background": "https://images.metahub.space/background/medium/tt32916440/img",
+   "description": "Marty Mauser, a young man with a dream no one respects, goes to hell and back in pursuit of greatness.",
+   "releaseInfo": "2025",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Sport"
+   ],
+   "rating": 75
+  },
+  "tt37803364": {
+   "id": "tt37803364",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 125,
+     "seen": 1796693347363,
+     "audioStreams": 9,
+     "evidence": [
+      "[RD+] Torrentio 4k Un amor posible (2026) [4k 2160p][Esp] 👤 17 💾 25.26 GB ⚙️ Wolfmax4k 🇪🇸 Un amor posible (2026) [4k 2160p][Esp].mkv",
+      "[RD+] Torrentio 4k Ganeunghan sarang (2026) [2160p] [WEBRip] [x265] [10bit] [5.1] 👤 36 💾 7.44 GB ⚙️ UIndex 🇬🇧 / 🇯🇵 / 🇷🇺 / 🇮🇹 / 🇵\ud83c"
+     ]
+    }
+   },
+   "name": "Possible Love",
+   "poster": "https://images.metahub.space/poster/small/tt37803364/img",
+   "background": "https://images.metahub.space/background/medium/tt37803364/img",
+   "description": "Four strangers' paths cross by chance, leading to complex emotional entanglements that challenge their existing relationships and force them to confront uncomfortable truths about love and commitment.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "rating": 76
+  },
+  "tt3006802": {
+   "id": "tt3006802",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 125,
+     "seen": 1796693347363,
+     "audioStreams": 5,
+     "evidence": [
+      "[RD+] Torrentio 1080p Outlander.S01E01.2014.1080p-Dual-Lat 👤 1 💾 1.14 GB ⚙️ Cinecalidad Dual Audio / 🇲🇽",
+      "[RD+] Torrentio 720p Outlander - Temporada 1 [HDTV 720p][Cap.101][AC3 5.1 Español Castellano] 👤 1 💾 2.29 GB ⚙️ MejorTorrent 🇪🇸 Outl10172"
+     ]
+    }
+   },
+   "name": "Outlander",
+   "poster": "https://images.metahub.space/poster/small/tt3006802/img",
+   "background": "https://images.metahub.space/background/medium/tt3006802/img",
+   "description": "Honeymooning in 1945 Scotland, a combat nurse is suddenly transported back to the 1700s.",
+   "releaseInfo": "2014–2026",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Fantasy"
+   ],
+   "rating": 83
+  },
+  "tt0086066": {
+   "id": "tt0086066",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 126,
+     "seen": 1796693347363,
+     "audioStreams": 5,
+     "evidence": [
+      "[RD+] Torrentio 1080p DV | HDR The Outsiders 1983 Theatrical Cut 1080p BluRay DoVi HDR10 x265-GeneMige 👤 2 💾 7.22 GB ⚙️ EXT 🇬🇧 / 🇪🇸 / ",
+      "[RD+] Torrentio 1080p DV | HDR The Outsiders 1983 Directors Cut REPACK UHD BluRay 1080p DDP 5 1 DoVi HDR10 x265-SM737 👤 2 💾 6.64 GB ⚙️ EXT"
+     ]
+    }
+   },
+   "name": "The Outsiders",
+   "poster": "https://images.metahub.space/poster/small/tt0086066/img",
+   "background": "https://images.metahub.space/background/medium/tt0086066/img",
+   "description": "In Tulsa, Oklahoma in 1964, the rivalry between two gangs, the poor Greasers and the rich Socs, heats up when one gang member accidentally kills a member of the other.",
+   "releaseInfo": "1983",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "rating": 70
+  },
+  "tt3914054": {
+   "id": "tt3914054",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 126,
+     "seen": 1796693347363,
+     "audioStreams": 1,
+     "evidence": [
+      "[RD+] Torrentio 1080p Eramos Mentirosos [HDTV 1080p][Cap.101] 👤 1 💾 3.64 GB ⚙️ Wolfmax4k 🇪🇸 Eramos Mentirosos [HDTV 1080p][Cap.101].mkv"
+     ]
+    }
+   },
+   "name": "We Were Liars",
+   "poster": "https://images.metahub.space/poster/small/tt3914054/img",
+   "background": "https://images.metahub.space/background/medium/tt3914054/img",
+   "description": "A 17 year-old girl from a wealthy family, Cady Sinclair, spends her summers on a private island. After suffering a terrible accident, she struggles to remember events from her increasingly frightening past.",
+   "releaseInfo": "2025–",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Romance"
+   ],
+   "rating": 68
+  },
+  "tt33539520": {
+   "id": "tt33539520",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 127,
+     "seen": 1796693347363,
+     "audioStreams": 24,
+     "evidence": [
+      "[RD+] Torrentio 1080p Neagley S01E01 1080p WEB H264-CAKES 👤 133 💾 3.36 GB ⚙️ EZTV 🇬🇧 / 🇯🇵 / 🇮🇹 / 🇵🇹 / 🇪🇸 / 🇰🇷 / 🇫🇷 / 🇩🇪 / ",
+      "[RD+] Torrentio 1080p Neagley [HDTV 1080p][Cap.101] 👤 17 💾 1.91 GB ⚙️ Wolfmax4k 🇪🇸 Neagley [HDTV 1080p][Cap.101].mkv"
+     ]
+    }
+   },
+   "name": "Neagley",
+   "poster": "https://images.metahub.space/poster/small/tt33539520/img",
+   "background": "https://images.metahub.space/background/medium/tt33539520/img",
+   "description": "Neagley, drawing from her experience with Jack Reacher and the 110 Special Investigators, embarks on a perilous mission to expose a sinister threat, risking her life to unravel the mystery.",
+   "releaseInfo": "2026–",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ],
+   "rating": 77
+  },
+  "tt2582802": {
+   "id": "tt2582802",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 128,
+     "seen": 1796693347363,
+     "audioStreams": 6,
+     "evidence": [
+      "[RD+] Torrentio 4k HDR Whiplash [4K UHDremux][HDR10][Castellano DTS 5.1-Ingles Dolby TrueHD 7.1+Subs][ES-EN] 👤 9 💾 42.17 GB ⚙️ MejorTorren",
+      "[RD+] Torrentio 1080p DV | HDR Whiplash 2014 REPACK UHD BluRay 1080p DD Atmos 5 1 DoVi HDR10 x265-SM737 👤 1 💾 5.99 GB ⚙️ EXT 🇬🇧 / 🇮🇹 /"
+     ]
+    }
+   },
+   "name": "Whiplash",
+   "poster": "https://images.metahub.space/poster/small/tt2582802/img",
+   "background": "https://images.metahub.space/background/medium/tt2582802/img",
+   "description": "A promising young drummer enrolls at a cut-throat music conservatory where his dreams of greatness are mentored by an instructor who will stop at nothing to realize a student's potential.",
+   "releaseInfo": "2014",
+   "genres": [
+    "Drama",
+    "Music"
+   ],
+   "rating": 85
+  },
+  "tt2442560": {
+   "id": "tt2442560",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 128,
+     "seen": 1796693347363,
+     "audioStreams": 7,
+     "evidence": [
+      "[RD+] Torrentio 1080p Peaky Blinders (2013) [tmdbid-60574] Season 01/Peaky Blinders - S01E01 - Episodio 1 - [BluRay-1080p][Dolby Digital Plu",
+      "[RD+] Torrentio 1080p Peaky Blinders Temporada 1-5 Completa [BluRay 1080p][AC3 5.1 Castellano AC3 2.0-Castellano][ES-EN] Peaky Blinders 01x0"
+     ]
+    }
+   },
+   "name": "Peaky Blinders",
+   "poster": "https://images.metahub.space/poster/small/tt2442560/img",
+   "background": "https://images.metahub.space/background/medium/tt2442560/img",
+   "description": "A gangster family epic set in 1919 Birmingham, England; centered on a gang who sew razor blades in the peaks of their caps, and their fierce boss Tommy Shelby.",
+   "releaseInfo": "2013–2022",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "rating": 87
+  },
+  "tt36583977": {
+   "id": "tt36583977",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 129,
+     "seen": 1796693347363,
+     "audioStreams": 8,
+     "evidence": [
+      "[RD+] Torrentio 4k HDR Forgotten.island.2026.2160p.x265.hdr.5.1-dual-lat-cinecalidad.my.mkv 👤 8 💾 7.54 GB ⚙️ EXT Dual Audio / 🇬🇧 / 🇪🇸 ",
+      "[RD+] Torrentio 4k Forgotten Island 2026 2160p WEBRip 👤 320 💾 4.86 GB ⚙️ YTS 🇬🇧 / 🇪🇸 / 🇫🇷 Forgotten.Island.2026.2160p.4K.WEB.x265.10"
+     ]
+    }
+   },
+   "name": "Forgotten Island",
+   "poster": "https://images.metahub.space/poster/small/tt36583977/img",
+   "background": "https://images.metahub.space/background/medium/tt36583977/img",
+   "description": "Two best friends become stranded on the mystical world of Nakali, where their only escape might cost them their shared lifetime of memories.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure"
+   ],
+   "rating": 77
+  },
+  "tt3581920": {
+   "id": "tt3581920",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 129,
+     "seen": 1796693347363,
+     "audioStreams": 12,
+     "evidence": [
+      "[RD+] Torrentio 4k DV | HDR The.Last.of.Us.S01.Eng.Fre.Ger.Ita.Spa.Cze.Jpn.2160p.BluRay.Remux.DV.HDR.HEVC.Atmos-SGF The.Last.of.Us.S01E01.En",
+      "[RD+] Torrentio 4k DV | HDR The.Last.of.Us.S01.2160p.REMUX.Dolby.Vision.And.HDR10.ENG.And.ESP.LATINO.DDP5.1.DV.x265.MP4-BEN.THE.MEN The.Last"
+     ]
+    }
+   },
+   "name": "The Last of Us",
+   "poster": "https://images.metahub.space/poster/small/tt3581920/img",
+   "background": "https://images.metahub.space/background/medium/tt3581920/img",
+   "description": "After a global pandemic destroys civilization, a hardened survivor takes charge of a 14-year-old girl who may be humanity's last hope.",
+   "releaseInfo": "2023–",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama"
+   ],
+   "rating": 84
+  },
+  "tt40197357": {
+   "id": "tt40197357",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 130,
+     "seen": 1796693347363,
+     "audioStreams": 3,
+     "evidence": [
+      "[RD+] Torrentio 4k HDR Scrubs (2026) - S01E01 - My Return - 2160p HDR Ai Upscale 5.1 MultiSub MKV -Mesc Scrubs (2026) - S01E01 - My Return -",
+      "[RD+] Torrentio 1080p Scrubs.S01E01.2026.1080p-Dual-Lat 👤 0 💾 756.78 MB ⚙️ Cinecalidad Dual Audio / 🇲🇽"
+     ]
+    }
+   },
+   "name": "Scrubs",
+   "poster": "https://images.metahub.space/poster/small/tt40197357/img",
+   "background": "https://images.metahub.space/background/medium/tt40197357/img",
+   "description": "JD and Turk scrub in together after a long break. Medicine and interns have evolved, but their friendship remains strong. New and familiar faces at Sacred Heart bring laughs, emotion, and unexpected moments.",
+   "releaseInfo": "2026–",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "rating": 82
+  },
+  "tt35298123": {
+   "id": "tt35298123",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 131,
+     "seen": 1796693347363,
+     "audioStreams": 4,
+     "evidence": [
+      "[RD+] Torrentio 4k Teenage Sex And Death at Camp Miasma 2026 2160p AMZN WEB-DL DDP2… 👤 364 💾 11.85 GB ⚙️ TorrentGalaxy 🇬🇧 / 🇮🇹 / 🇵🇹 ",
+      "[RD+] Torrentio 4k Teenage Sex and Death at Camp Miasma 2026 2160p WEBRip 👤 166 💾 5.02 GB ⚙️ YTS 🇬🇧 / 🇮🇹 / 🇵🇹 / 🇪🇸 / 🇫🇷 / 🇩🇪 /"
+     ]
+    }
+   },
+   "name": "Teenage Sex and Death at Camp Miasma",
+   "poster": "https://images.metahub.space/poster/small/tt35298123/img",
+   "background": "https://images.metahub.space/background/medium/tt35298123/img",
+   "description": "A director making a slasher sequel becomes obsessed with casting the original film's 'final girl,' leading both women into psychological and sexual chaos.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Comedy",
+    "Horror",
+    "Romance"
+   ],
+   "rating": 71
+  },
+  "tt14218830": {
+   "id": "tt14218830",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 131,
+     "seen": 1796693347363,
+     "audioStreams": 3,
+     "evidence": [
+      "[RD+] Torrentio 720p Abbott Elementary - Temporada 1 [HDTV 720p][Cap.101_103][AC3 5.1 Castellano][www.AtomixHQ.CLUB] Abbott Elementary - Tem",
+      "[RD+] Torrentio 720p Abbot Elementary - Temporada 1 [HDTV 720p][Cap.101][AC3 5.1 Castellano][www.atomixHQ.ART] 👤 0 💾 654.13 MB ⚙️ Wolfmax4"
+     ]
+    }
+   },
+   "name": "Abbott Elementary",
+   "poster": "https://images.metahub.space/poster/small/tt14218830/img",
+   "background": "https://images.metahub.space/background/medium/tt14218830/img",
+   "description": "A workplace comedy centered on a group of dedicated teachers - and an oblivious principal - in a Philadelphia public school where, despite the odds stacked against them, they are determined to help their students succeed in life.",
+   "releaseInfo": "2021–",
+   "genres": [
+    "Comedy"
+   ],
+   "rating": 82
+  },
+  "tt8036976": {
+   "id": "tt8036976",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 132,
+     "seen": 1796693347363,
+     "audioStreams": 11,
+     "evidence": [
+      "[RD+] Torrentio 4k DV | HDR10+ Send.Help.2026.2160p.Hybrid.UHD.Bluray.REMUX.DV.HDR10+.MULTi.TrueHD.Atmos-BTM 👤 54 💾 56.87 GB ⚙️ ThePirateB",
+      "[RD+] Torrentio 4k DV | HDR Send Help (2026) (2160p UHD BluRay x265 10bit DV HDR10 TrueHD Atmos 7.1 English French German Italian Spanish r0"
+     ]
+    }
+   },
+   "name": "Send Help",
+   "poster": "https://images.metahub.space/poster/small/tt8036976/img",
+   "background": "https://images.metahub.space/background/medium/tt8036976/img",
+   "description": "An overworked analyst and her arrogant nepo-baby boss survive a plane crash near Thailand and must cooperate to survive on a remote jungle island while their workplace power dynamic collapses around them.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Adventure",
+    "Horror",
+    "Thriller"
+   ],
+   "rating": 67
+  },
+  "tt0200276": {
+   "id": "tt0200276",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 132,
+     "seen": 1796693347363,
+     "audioStreams": 3,
+     "evidence": [
+      "[RD+] Torrentio 720p El Ala Oeste De La Casa Blanca - Temporada 1 Completa [BluRay Rip 720p][Cap. 101_122][AC3 2.0 Castellano-AAC 2.0 Englis",
+      "[RD download] Torrentio 720p El Ala Oeste De La Casa Blanca - Temporada 1 [HDTV 720p][Cap.101_122][AC3 5.1 Castellano][www.pctnew.com] El Al"
+     ]
+    }
+   },
+   "name": "The West Wing",
+   "poster": "https://images.metahub.space/poster/small/tt0200276/img",
+   "background": "https://images.metahub.space/background/medium/tt0200276/img",
+   "description": "Follows US president Josiah Bartlet and his administration as they tackle various political issues in order to maintain peace and harmony in the nation.",
+   "releaseInfo": "1999–2006",
+   "genres": [
+    "Drama"
+   ],
+   "rating": 89
+  },
+  "tt31170389": {
+   "id": "tt31170389",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 133,
+     "seen": 1796693347363,
+     "audioStreams": 37,
+     "evidence": [
+      "[RD+] Torrentio 4320p HDR Evil Dead Burn (2026) 4320p HDR Ai Upscale 7.1 Atmos +5.1 MultiDub/Sub MKV -Mesc 👤 3 💾 51.44 GB ⚙️ ThePirateBay ",
+      "[RD+] Torrentio 4k DV | HDR Evil.Dead.Burn.2026.2160p.UHD.BluRay.REMUX.DV.P7.HDR.MULTi.TrueHD.Atmos.H265-BTM 👤 32 💾 50.39 GB ⚙️ EXT Multi "
+     ]
+    }
+   },
+   "name": "Evil Dead Burn",
+   "poster": "https://images.metahub.space/poster/small/tt31170389/img",
+   "background": "https://images.metahub.space/background/medium/tt31170389/img",
+   "description": "After the loss of her husband, a woman seeks solace with her in-laws. As one by one they transform into deadites, she comes to discover that the vows she took in life - survive even in death.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Horror"
+   ],
+   "rating": 63
+  },
+  "tt12637874": {
+   "id": "tt12637874",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 133,
+     "seen": 1796693347363,
+     "audioStreams": 12,
+     "evidence": [
+      "[RD+] Torrentio 4k DV Fallout.S01.Multi.29.Eng.Fre.Ger.Ita.Por.Spa.2160p.WEBMux.DV.HEVC.Atmos-SGF Fallout.S01E01.Multi.29.Eng.Fre.Ger.Ita.Po",
+      "[RD+] Torrentio 4k HDR10+ | HDR Fallout.S01.Multi.29.Eng.Fre.Ger.Ita.Por.Spa.2160p.WEBMux.HDR10Plus.HDR.HEVC.Atmos-SGF Fallout.S01E01.Multi."
+     ]
+    }
+   },
+   "name": "Fallout",
+   "poster": "https://images.metahub.space/poster/small/tt12637874/img",
+   "background": "https://images.metahub.space/background/medium/tt12637874/img",
+   "description": "In a future, post-apocalyptic Los Angeles brought about by nuclear decimation, citizens must live in underground bunkers to protect themselves from radiation, mutants and bandits.",
+   "releaseInfo": "2024–",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama"
+   ],
+   "rating": 83
+  },
+  "tt0047673": {
+   "id": "tt0047673",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 134,
+     "seen": 1796693347363,
+     "audioStreams": 1,
+     "evidence": [
+      "[RD download] Torrentio 720p Светлое Рождество / White Christmas [1954 BDRip 720p] [Anniversary Edition] DVO + Original eng + Sub (eng por F"
+     ]
+    }
+   },
+   "name": "White Christmas",
+   "poster": "https://images.metahub.space/poster/small/tt0047673/img",
+   "background": "https://images.metahub.space/background/medium/tt0047673/img",
+   "description": "A successful song-and-dance team become romantically involved with a sister act and team up to save the failing Vermont inn of their former commanding general.",
+   "releaseInfo": "1954",
+   "genres": [
+    "Comedy",
+    "Musical",
+    "Romance"
+   ],
+   "rating": 76
+  },
+  "tt6773088": {
+   "id": "tt6773088",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 134,
+     "seen": 1796693347363,
+     "audioStreams": 14,
+     "evidence": [
+      "[RD+] Torrentio 1080p Brothers [HDTV 1080p][Cap.101] 👤 9 💾 2.53 GB ⚙️ EXT 🇬🇧 / 🇪🇸 Brothers [HDTV 1080p][Cap.101].mkv",
+      "[RD+] Torrentio 720p Brothers 2026 S01E01 720p WEB H264-JFF 👤 0 💾 1.06 GB ⚙️ EXT 🇬🇧 / 🇯🇵 / 🇷🇺 / 🇮🇹 / 🇵🇹 / 🇪🇸 / 🇰🇷 / 🇨🇳 / \ud83c"
+     ]
+    }
+   },
+   "name": "Brothers",
+   "poster": "https://images.metahub.space/poster/small/tt6773088/img",
+   "background": "https://images.metahub.space/background/medium/tt6773088/img",
+   "description": "Matthew and Woody have been best friends for years, but a shocking family secret suggests their connection might be closer.",
+   "releaseInfo": "2026–",
+   "genres": [
+    "Comedy"
+   ],
+   "rating": 62
+  },
+  "tt0087363": {
+   "id": "tt0087363",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 135,
+     "seen": 1796693347363,
+     "audioStreams": 13,
+     "evidence": [
+      "[RD+] Torrentio 4k DV | HDR Gremlins.1984.UHD.2160p.REMUX.Hybrid.HDR10.DV.P8.DTS-HD.5.1.TrueHD.DDP.H265-KC 👤 4 💾 53.69 GB ⚙️ ThePirateBay ",
+      "[RD+] Torrentio 4k HDR gremlins [4K UHDremux][2160p][HDR10][AC3 5.1 Castellano-DTS-HD 5.1-Ingles+Subs][ES-EN] 👤 8 💾 49.81 GB ⚙️ MejorTorre"
+     ]
+    }
+   },
+   "name": "Gremlins",
+   "poster": "https://images.metahub.space/poster/small/tt0087363/img",
+   "background": "https://images.metahub.space/background/medium/tt0087363/img",
+   "description": "After receiving an exotic small animal as a Christmas gift, a young man inadvertently breaks three important rules concerning his new pet, which unleashes a horde of malevolently mischievous creatures on a small town.",
+   "releaseInfo": "1984",
+   "genres": [
+    "Fantasy",
+    "Horror"
+   ],
+   "rating": 73
+  },
+  "tt7235466": {
+   "id": "tt7235466",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 135,
+     "seen": 1796693347363,
+     "audioStreams": 2,
+     "evidence": [
+      "[RD+] Torrentio 1080p 9-1-1 Nashville [HDTV 1080p][Cap.101] 👤 0 💾 1.81 GB ⚙️ Wolfmax4k 🇪🇸 9-1-1 Nashville [HDTV 1080p][Cap.101].mkv",
+      "[RD+] Torrentio 720p 9-1-1 Nashville [HDTV 720p][Cap.101] 👤 1 💾 1.16 GB ⚙️ Wolfmax4k 🇪🇸 9-1-1 Nashville [HDTV 720p][Cap.101].mkv"
+     ]
+    }
+   },
+   "name": "9-1-1",
+   "poster": "https://images.metahub.space/poster/small/tt7235466/img",
+   "background": "https://images.metahub.space/background/medium/tt7235466/img",
+   "description": "Explores the personal &amp; professional lives of Los Angeles first responders who are thrust into the most shocking and heart-stopping situations, day after day.",
+   "releaseInfo": "2018–",
+   "genres": [
+    "Action",
+    "Drama",
+    "Thriller"
+   ],
+   "rating": 78
+  },
+  "tt0172495": {
+   "id": "tt0172495",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 136,
+     "seen": 1796693347363,
+     "audioStreams": 22,
+     "evidence": [
+      "[RD+] Torrentio 4k DV | HDR Gladiator.2000.2160p.UHD.BluRay.EXTENDED.REMUX.DV.P7.HDR.MULTi.DTS-MA.7.1.H265-BEN.THE.MEN 👤 64 💾 77.21 GB ⚙️ ",
+      "[RD+] Torrentio 4k DV | HDR Gladiador.2000.2160p.REMUX.EXTENDED.Dolby.Vision.And.HDR10.ENG.And.ESP.LATINO.DDP5.1.DV.x265.MP4-BEN.THE.MEN 👤 "
+     ]
+    }
+   },
+   "name": "Gladiator",
+   "poster": "https://images.metahub.space/poster/small/tt0172495/img",
+   "background": "https://images.metahub.space/background/medium/tt0172495/img",
+   "description": "A former Roman General sets out to exact vengeance against the corrupt emperor who murdered his family and sent him into slavery.",
+   "releaseInfo": "2000",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama"
+   ],
+   "rating": 85
+  },
+  "tt1586680": {
+   "id": "tt1586680",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 136,
+     "seen": 1796693347363,
+     "audioStreams": 2,
+     "evidence": [
+      "[RD+] Torrentio HDTV Shameless - Temp.1 [HDTV][Cap.101][Spanish] 👤 2 💾 781.72 MB ⚙️ MejorTorrent 🇪🇸 Shameless - Temp.1 [HDTV][Cap.101][S",
+      "[RD download] Torrentio HDTV Shameless - Temporada 1 [HDTV][Cap.101_112][Castellano][www.PCTRELOAD.COM] Shameless - Temporada 1 [HDTV][Cap.1"
+     ]
+    }
+   },
+   "name": "Shameless",
+   "poster": "https://images.metahub.space/poster/small/tt1586680/img",
+   "background": "https://images.metahub.space/background/medium/tt1586680/img",
+   "description": "A scrappy, feisty, fiercely loyal Chicago family makes no apologies.",
+   "releaseInfo": "2011–2021",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "rating": 85
+  },
+  "tt2347285": {
+   "id": "tt2347285",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 137,
+     "seen": 1796693347363,
+     "audioStreams": 4,
+     "evidence": [
+      "[RD+] Torrentio 1080p The Best Christmas Pageant Ever (2024) (1080p BluRay x265 10bit EAC3 Atmos 7.1 English French Spanish r00t) [QxR] The ",
+      "[RD+] Torrentio 720p La peor obra de Navidad (2024) [Bluray 720p][Esp] 👤 2 💾 2.38 GB ⚙️ Wolfmax4k 🇪🇸 La peor obra de Navidad (2024) [Blu"
+     ]
+    }
+   },
+   "name": "The Best Christmas Pageant Ever",
+   "poster": "https://images.metahub.space/poster/small/tt2347285/img",
+   "background": "https://images.metahub.space/background/medium/tt2347285/img",
+   "description": "Nobody is ready for the mayhem and surprises that ensue when six of the worst youngsters disrupt the town's yearly Christmas performance.",
+   "releaseInfo": "2024",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Drama"
+   ],
+   "rating": 68
+  },
+  "tt32642706": {
+   "id": "tt32642706",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 138,
+     "seen": 1796693347363,
+     "audioStreams": 10,
+     "evidence": [
+      "[RD+] Torrentio 4k El botin (The Rip) (2026) [4k 2160p][Esp] 👤 5 💾 16.66 GB ⚙️ Wolfmax4k 🇪🇸 El botin (The Rip) (2026) [4k 2160p][Esp].mk",
+      "[RD+] Torrentio 4k The Rip 2026 2160p WEBRip 👤 113 💾 5.14 GB ⚙️ YTS 🇬🇧 / 🇯🇵 / 🇷🇺 / 🇮🇹 / 🇵🇹 / 🇪🇸 / 🇰🇷 / 🇨🇳 / 🇫🇷 / 🇩🇪 / "
+     ]
+    }
+   },
+   "name": "The Rip",
+   "poster": "https://images.metahub.space/poster/small/tt32642706/img",
+   "background": "https://images.metahub.space/background/medium/tt32642706/img",
+   "description": "A group of Miami cops discovers a stash of millions in cash, leading to distrust as outsiders learn about the huge seizure, making them question who to rely on.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ],
+   "rating": 67
+  },
+  "tt0167260": {
+   "id": "tt0167260",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 139,
+     "seen": 1796693347363,
+     "audioStreams": 29,
+     "evidence": [
+      "[RD+] Torrentio 4k DV | HDR Властелин колец: Возвращение короля / The Lord of the Rings: The Return of the King [2003 UHD BDRemux 2160p HDR1",
+      "[RD+] Torrentio 4k HDR The Lord of the Rings: The Return of the King (2003) 2160p AV1 HDR10 EN/FR/ES/DE/ITA AC3 5.1-UH 👤 10 💾 30.58 GB ⚙️ "
+     ]
+    }
+   },
+   "name": "The Lord of the Rings: The Return of the King",
+   "poster": "https://images.metahub.space/poster/small/tt0167260/img",
+   "background": "https://images.metahub.space/background/medium/tt0167260/img",
+   "description": "Gandalf and Aragorn lead the World of Men against Sauron's army to draw his gaze from Frodo and Sam as they approach Mount Doom with the One Ring.",
+   "releaseInfo": "2003",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Fantasy"
+   ],
+   "rating": 90
+  },
+  "tt27846061": {
+   "id": "tt27846061",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 139,
+     "seen": 1796693347363,
+     "audioStreams": 3,
+     "evidence": [
+      "[RD+] Torrentio 1080p Ludwig [HDTV 1080p][Cap.101] 👤 4 💾 3.27 GB ⚙️ Wolfmax4k 🇪🇸 Ludwig [HDTV 1080p][Cap.101](wolfmax4k.com).mkv",
+      "[RD+] Torrentio 720p Ludwig [HDTV 720p][Cap.101] 👤 0 💾 1.66 GB ⚙️ Wolfmax4k 🇪🇸 Ludwig [HDTV 720p][Cap.101](wolfmax4k.com).mkv"
+     ]
+    }
+   },
+   "name": "Ludwig",
+   "poster": "https://images.metahub.space/poster/small/tt27846061/img",
+   "background": "https://images.metahub.space/background/medium/tt27846061/img",
+   "description": "While seeking to unravel the mystery of his twin brother's disappearance, reclusive puzzle-designer John 'Ludwig' Taylor takes on his twin brother James's identity as DCI on Cambridge's major crimes squad.",
+   "releaseInfo": "2024–",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Drama"
+   ],
+   "rating": 81
+  },
+  "tt29355505": {
+   "id": "tt29355505",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 140,
+     "seen": 1796693347363,
+     "audioStreams": 31,
+     "evidence": [
+      "[RD+] Torrentio 4k DV Toy Story 5 2026 UHD BluRay 2160p TrueHD Atmos 7 1 DV HEVC REMUX-FraMeSToR MULTI PT-BR 👤 11 💾 48.9 GB ⚙️ EXT Multi A",
+      "[RD+] Torrentio 4k DV | HDR Toy Story 5 2026 UHD BluRay 2160p HDR10 DV HEVC TrueHD Atmos 7.1… 👤 29 💾 26.25 GB ⚙️ TorrentGalaxy 🇬🇧 / 🇪🇸"
+     ]
+    }
+   },
+   "name": "Toy Story 5",
+   "poster": "https://images.metahub.space/poster/small/tt29355505/img",
+   "background": "https://images.metahub.space/background/medium/tt29355505/img",
+   "description": "Woody, Buzz, Jessie and the rest of the gang's jobs are challenged when they're introduced to electronics, a new threat to playtime.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ],
+   "rating": 74
+  },
+  "tt0472954": {
+   "id": "tt0472954",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 140,
+     "seen": 1796693347363,
+     "audioStreams": 2,
+     "evidence": [
+      "[RD+] Torrentio 480p В Филадельфии всегда солнечно / It's Always Sunny in Philadelphia / Сезон: 1-4 / Серии: 1-45 из 45 [2005-2008 DVDRemux]",
+      "[RD+] Torrentio 480p Colgados en Filadelfia (2005) [tmdbid-2710] Season 01/Colgados en Filadelfia - S01E01 - Los chicos se ponen racistas - "
+     ]
+    }
+   },
+   "name": "It's Always Sunny in Philadelphia",
+   "poster": "https://images.metahub.space/poster/small/tt0472954/img",
+   "background": "https://images.metahub.space/background/medium/tt0472954/img",
+   "description": "Five friends with big egos and small brains are the proprietors of an Irish pub in Philadelphia.",
+   "releaseInfo": "2005–",
+   "genres": [
+    "Comedy"
+   ],
+   "rating": 88
+  },
+  "tt4154756": {
+   "id": "tt4154756",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 141,
+     "seen": 1796693347363,
+     "audioStreams": 29,
+     "evidence": [
+      "[RD+] Torrentio 4k HDR Avengers.Infinity.War.2018.Eng.Fre.Ger.Ita.Spa.Jpn.2160p.BluRay.Remux.HDR.HEVC.Atmos-SGF 👤 11 💾 59.82 GB ⚙️ Torrent",
+      "[RD+] Torrentio 4k HDR Vengadores Infinity War [4K UHDremux][2160p][HDR][AC3 5.1 Castellano DTS 5.1-Ingles+Subs][ES-EN] 👤 12 💾 53.17 GB ⚙️"
+     ]
+    }
+   },
+   "name": "Avengers: Infinity War",
+   "poster": "https://images.metahub.space/poster/small/tt4154756/img",
+   "background": "https://images.metahub.space/background/medium/tt4154756/img",
+   "description": "The Avengers and their allies must be willing to sacrifice all in an attempt to defeat the powerful Thanos before his blitz of devastation and ruin puts an end to the universe.",
+   "releaseInfo": "2018",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "rating": 84
+  },
+  "tt15677150": {
+   "id": "tt15677150",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 141,
+     "seen": 1796693347363,
+     "audioStreams": 7,
+     "evidence": [
+      "[RD+] Torrentio 1080p Terapia sin filtro (2023) [tmdbid-136311] Season 01/Terapia sin filtro - S01E01 - Echarlo a suertes - [1080p][Dolby Di",
+      "[RD+] Torrentio 1080p Shrinking.S01.1080p.ATVP.WEB-DL.DDP5.1.Atmos.H264.Dual.YG⭐ S01E01.mkv 👤 4 💾 818.7 MB ⚙️ TorrentGalaxy Dual Audio / \ud83c"
+     ]
+    }
+   },
+   "name": "Shrinking",
+   "poster": "https://images.metahub.space/poster/small/tt15677150/img",
+   "background": "https://images.metahub.space/background/medium/tt15677150/img",
+   "description": "A grieving therapist starts to tell his clients exactly what he thinks. Ignoring his training and ethics, he finds himself making huge changes to people's lives - including his own.",
+   "releaseInfo": "2023–",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "rating": 82
+  },
+  "tt6751668": {
+   "id": "tt6751668",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 142,
+     "seen": 1796693347363,
+     "audioStreams": 17,
+     "evidence": [
+      "[RD+] Torrentio 4k DV | HDR Parasites.2019.2160p.BluRay.REMUX.DV.P7.HDR10.PLUS.JAP.LATINO.Atmos.7.1.H265-BTM 👤 1 💾 84.79 GB ⚙️ ThePirateBa",
+      "[RD+] Torrentio 4k HDR Parasitos [4K UHDremux][2160p][HDR][AC3 5.1 Castellano-True HD 7.1-Coreano+Subs][ES-EN] 👤 1 💾 76.61 GB ⚙️ Wolfmax4k"
+     ]
+    }
+   },
+   "name": "Parasite",
+   "poster": "https://images.metahub.space/poster/small/tt6751668/img",
+   "background": "https://images.metahub.space/background/medium/tt6751668/img",
+   "description": "Greed and class discrimination threaten the newly formed symbiotic relationship between the wealthy Park family and the destitute Kim clan.",
+   "releaseInfo": "2019",
+   "genres": [
+    "Drama",
+    "Thriller"
+   ],
+   "rating": 85
+  },
+  "tt0096697": {
+   "id": "tt0096697",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 142,
+     "seen": 1796693347363,
+     "audioStreams": 10,
+     "evidence": [
+      "[RD+] Torrentio 1080p Simpsons.S01E01.1989.1080p-Dual-Lat 👤 3 💾 450.49 MB ⚙️ Cinecalidad Dual Audio / 🇲🇽",
+      "[RD+] Torrentio 1080p The Simpsons - Season 1 S01 - 1080p DSNP WEBRip x264-Rapta The Simpsons - S01E01 - Simpsons Roasting on an Open Fire.m"
+     ]
+    }
+   },
+   "name": "The Simpsons",
+   "poster": "https://images.metahub.space/poster/small/tt0096697/img",
+   "background": "https://images.metahub.space/background/medium/tt0096697/img",
+   "description": "The satiric half-hour adventures of a working-class family in the misfit city of Springfield.",
+   "releaseInfo": "1989–",
+   "genres": [
+    "Animation",
+    "Comedy"
+   ],
+   "rating": 86
+  },
+  "tt14905854": {
+   "id": "tt14905854",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 143,
+     "seen": 1796693347363,
+     "audioStreams": 18,
+     "evidence": [
+      "[RD+] Torrentio 4k DV | HDR Hamnet.2025.2160p.UHD.Blu-ray.Remux.DV.HDR.HEVC.TrueHD.Atmos.7.1-CiNEPHiLES 👤 14 💾 71.95 GB ⚙️ ThePirateBay 🇬",
+      "[RD+] Torrentio 4k DV | HDR Hamnet (2025) (2160p UHD BluRay x265 10bit DV HDR TrueHD Atmos 7.1 English French Spanish r00t) [QxR] Hamnet (20"
+     ]
+    }
+   },
+   "name": "Hamnet",
+   "poster": "https://images.metahub.space/poster/small/tt14905854/img",
+   "background": "https://images.metahub.space/background/medium/tt14905854/img",
+   "description": "In late 16th-century England, Agnes, a healer sensitive to the world around her, builds a home with William, a local tutor and aspiring playwright. As their lives fracture, they are tested by distance, silence, and grief.",
+   "releaseInfo": "2025",
+   "genres": [
+    "Biography",
+    "Drama",
+    "History"
+   ],
+   "rating": 78
+  },
+  "tt0460627": {
+   "id": "tt0460627",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 143,
+     "seen": 1796693347363,
+     "audioStreams": 2,
+     "evidence": [
+      "[RD download] Torrentio 720p Bones - Temporada 1 [HDTV 720p][Cap.101_122][AC3 5.1 Castellano][www.pctnew.ORG] Bones - Temporada 1 [HDTV 720p",
+      "[RD download] Torrentio HDTV Bones - Temporada 1 [HDTV][Cap.101_122][Castellano][www.pctnew.ORG] Bones - Temporada 1 [HDTV][Cap.101][Castell"
+     ]
+    }
+   },
+   "name": "Bones",
+   "poster": "https://images.metahub.space/poster/small/tt0460627/img",
+   "background": "https://images.metahub.space/background/medium/tt0460627/img",
+   "description": "F.B.I. Special Agent Seeley Booth teams up with the Jeffersonian's top anthropologist, Dr. Temperance Brennan, to investigate cases where all that's left of the victims are their bones.",
+   "releaseInfo": "2005–2017",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "rating": 78
+  },
+  "tt12299608": {
+   "id": "tt12299608",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 144,
+     "seen": 1796693347363,
+     "audioStreams": 14,
+     "evidence": [
+      "[RD+] Torrentio 4k DV | HDR10+ Mickey.17.2025.Hybrid.2160p.UHD.Bluray.Remux.DV.HDR10Plus.HEVC.TrueHD.Atmos.7.1- 👤 39 💾 61.86 GB ⚙️ ThePira",
+      "[RD+] Torrentio 4k DV | HDR Mickey 17 (2025) (2160p BluRay x265 10bit DV HDR10 TrueHD Atmos 7.1 English French Spanish r00t) [QxR] 👤 62 💾 "
+     ]
+    }
+   },
+   "name": "Mickey 17",
+   "poster": "https://images.metahub.space/poster/small/tt12299608/img",
+   "background": "https://images.metahub.space/background/medium/tt12299608/img",
+   "description": "During a human expedition to colonize space, Mickey 17, a so-called \"expendable\" employee, is sent to explore an ice planet.",
+   "releaseInfo": "2025",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "rating": 67
+  },
+  "tt0436992": {
+   "id": "tt0436992",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 144,
+     "seen": 1796693347363,
+     "audioStreams": 3,
+     "evidence": [
+      "[RD+] Torrentio 720p Doctor Who (2005) - Temporada 1 [HDTV 720p][Cap.101_107][AC3 5.1 Castellano][www.PCTRELOAD.COM] Doctor Who (2005) - Tem",
+      "[RD+] Torrentio HDTV Doctor Who (2005) - Temporada 1 [HDTV][Cap.101_107][Castellano][www.PCTRELOAD.COM] Doctor Who (2005) - Temporada 1 [HDT"
+     ]
+    }
+   },
+   "name": "Doctor Who",
+   "poster": "https://images.metahub.space/poster/small/tt0436992/img",
+   "background": "https://images.metahub.space/background/medium/tt0436992/img",
+   "description": "Continuing on from Doctor Who (1963), this revival follows the further adventures of the Doctor and their companions as they encounter various alien threats and save civilizations on different planets and time periods.",
+   "releaseInfo": "2005–2022",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Sci-Fi"
+   ],
+   "rating": 85
+  },
+  "tt2741602": {
+   "id": "tt2741602",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 145,
+     "seen": 1796693347363,
+     "audioStreams": 4,
+     "evidence": [
+      "[RD+] Torrentio 1080p The.Blacklist.S01E01.2013.1080p-Dual-Lat 👤 2 💾 1019.61 MB ⚙️ Cinecalidad Dual Audio / 🇲🇽 The.Blacklist.S01E01.2013",
+      "[RD download] Torrentio 1080p The blacklist [HDTV 1080p][Cap.1021](wolfmax4k.com) 👤 1 💾 2.87 GB ⚙️ Wolfmax4k 🇪🇸 The blacklist [HDTV 1080"
+     ]
+    }
+   },
+   "name": "The Blacklist",
+   "poster": "https://images.metahub.space/poster/small/tt2741602/img",
+   "background": "https://images.metahub.space/background/medium/tt2741602/img",
+   "description": "A new FBI profiler, Elizabeth Keen, has her entire life uprooted when a mysterious criminal, Raymond Reddington, who has eluded capture for decades, turns himself in and insists on speaking only to her.",
+   "releaseInfo": "2013–2023",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "rating": 79
+  },
+  "tt30825738": {
+   "id": "tt30825738",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 146,
+     "seen": 1796693347363,
+     "audioStreams": 44,
+     "evidence": [
+      "[RD+] Torrentio 4k DV | HDR The.Mandalorian.And.Grogu.2026.2160p.UHD.BluRay.REMUX.DV.P7.HDR.MULTi.H265-BTM 👤 114 💾 78.12 GB ⚙️ ThePirateBa",
+      "[RD+] Torrentio 4k DV | HDR The Mandalorian And Grogu 2026 UHD BluRay 2160p HDR10 DV HEVC TrueHD Atmos 7.1 x265-E 👤 20 💾 34.25 GB ⚙️ EXT \ud83c"
+     ]
+    }
+   },
+   "name": "Star Wars: The Mandalorian and Grogu",
+   "poster": "https://images.metahub.space/poster/small/tt30825738/img",
+   "background": "https://images.metahub.space/background/medium/tt30825738/img",
+   "description": "Once a lone bounty hunter, Mandalorian Din Djarin and his apprentice Grogu embark on an exciting new Star Wars adventure.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Family"
+   ],
+   "rating": 67
+  },
+  "tt14466018": {
+   "id": "tt14466018",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 146,
+     "seen": 1796693347363,
+     "audioStreams": 3,
+     "evidence": [
+      "[RD+] Torrentio 1080p Blue Lights [HDTV 1080p][Cap.101](wolfmax4k.com) 👤 1 💾 3.38 GB ⚙️ Wolfmax4k 🇪🇸 Blue Lights [HDTV 1080p][Cap.101](w",
+      "[RD+] Torrentio 720p Blue Lights [HDTV 720p][Cap.101](wolfmax4k.com) 👤 4 💾 1.71 GB ⚙️ MejorTorrent 🇪🇸 Blue Lights [HDTV 720p][Cap.101](w"
+     ]
+    }
+   },
+   "name": "Blue Lights",
+   "poster": "https://images.metahub.space/poster/small/tt14466018/img",
+   "background": "https://images.metahub.space/background/medium/tt14466018/img",
+   "description": "Follows rookie police officers working in Belfast, a city in which being a frontline response cop comes with unique pressures and dangers.",
+   "releaseInfo": "2023–",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "rating": 82
+  },
+  "tt31514146": {
+   "id": "tt31514146",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 147,
+     "seen": 1796693347363,
+     "audioStreams": 10,
+     "evidence": [
+      "[RD+] Torrentio 4k HDR I.swear.2025.2160p.x265.hdr.5.1-dual-lat-cinecalidad.my.mkv 👤 7 💾 8.36 GB ⚙️ EXT Dual Audio / 🇬🇧 / 🇪🇸 / 🇲🇽 I.",
+      "[RD+] Torrentio 4k Incontrolable (I Swear) (2025) [4k 2160p][Esp] 👤 12 💾 22.37 GB ⚙️ Wolfmax4k 🇪🇸 Incontrolable (I Swear) (2025) [4k 216"
+     ]
+    }
+   },
+   "name": "I Swear",
+   "poster": "https://images.metahub.space/poster/small/tt31514146/img",
+   "background": "https://images.metahub.space/background/medium/tt31514146/img",
+   "description": "John Davidson: diagnosed with Tourette's syndrome at a young age which alienated him from his peers, he struggled with a condition few people had witnessed.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Biography",
+    "Drama"
+   ],
+   "rating": 83
+  },
+  "tt12590266": {
+   "id": "tt12590266",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 147,
+     "seen": 1796693347363,
+     "audioStreams": 10,
+     "evidence": [
+      "[RD+] Torrentio 1080p [GetItTwisted] Cyberpunk: Edgerunners S01 v2 [BD 1080p HEVC Opus Dual-Audio] [GetItTwisted] Cyberpunk Edgerunners - S0",
+      "[RD+] Torrentio 1080p [Tasokare] Cyberpunk Edgerunners S01 (BD 1080p Opus AV1) Cyberpunk.Edgerunners.S01E01.1080p.BluRay.Opus5.1.AV1-Tasokar"
+     ]
+    }
+   },
+   "name": "Cyberpunk: Edgerunners",
+   "poster": "https://images.metahub.space/poster/small/tt12590266/img",
+   "background": "https://images.metahub.space/background/medium/tt12590266/img",
+   "description": "A Street Kid trying to survive in a technology and body modification-obsessed city of the future. Having everything to lose, he chooses to stay alive by becoming an Edgerunner, a Mercenary outlaw also known as a Cyberpunk.",
+   "releaseInfo": "2022–",
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure"
+   ],
+   "rating": 83
+  },
+  "tt30988739": {
+   "id": "tt30988739",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 148,
+     "seen": 1796693347363,
+     "audioStreams": 12,
+     "evidence": [
+      "[RD+] Torrentio 4k HDR10+ | HDR Чёрный чемодан – двойная игра / Black Bag [2025 UHD BDRemux 2160p HDR10 HDR10+] [Hybrid] Dub (Movie Dubbing)",
+      "[RD+] Torrentio 4k HDR Black Bag (2025) (2160p BluRay x265 10bit HDR TrueHD 5.1 English Spanish French r00t) [QxR] 👤 31 💾 15.19 GB ⚙️ 1337"
+     ]
+    }
+   },
+   "name": "Black Bag",
+   "poster": "https://images.metahub.space/poster/small/tt30988739/img",
+   "background": "https://images.metahub.space/background/medium/tt30988739/img",
+   "description": "When intelligence agent Kathryn Woodhouse is suspected of betraying the nation, her husband - also a legendary agent - faces the ultimate test of whether to be loyal to his marriage, or his country.",
+   "releaseInfo": "2025",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Romance"
+   ],
+   "rating": 67
+  },
+  "tt2861424": {
+   "id": "tt2861424",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 148,
+     "seen": 1796693347363,
+     "audioStreams": 6,
+     "evidence": [
+      "[RD+] Torrentio 1080p Rick y Morty [HDTV 1080p][Cap.101] 👤 1 💾 744.11 MB ⚙️ Wolfmax4k 🇪🇸 Rick y Morty [HDTV 1080p][Cap.101].mkv",
+      "[RD+] Torrentio 1080p Rick.and.Morty.S01.1080p.HEVC.10bit.AAC.LATiNO.Eng.Sub.Spa-HeCviCu Rick.and.Morty.S01e01.1080p.HEVC.10bit.AAC.LATiNO.E"
+     ]
+    }
+   },
+   "name": "Rick and Morty",
+   "poster": "https://images.metahub.space/poster/small/tt2861424/img",
+   "background": "https://images.metahub.space/background/medium/tt2861424/img",
+   "description": "The fractured domestic lives of a nihilistic mad scientist and his anxious grandson are further complicated by their inter-dimensional misadventures.",
+   "releaseInfo": "2013–",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ],
+   "rating": 90
+  },
+  "tt0120663": {
+   "id": "tt0120663",
+   "type": "movie",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 150,
+     "seen": 1796693347363,
+     "audioStreams": 8,
+     "evidence": [
+      "[RD+] Torrentio 1080p С широко закрытыми глазами / Eyes Wide Shut [1999 Blu-ray disc (custom) 1080p] MVO + AVO (Визгунов) + Original Eng + S",
+      "[RD+] Torrentio 1080p Eyes.Wide.Shut.1999.1080p.BluRay.COMPLETE.REMUX.ENG.LATINO.CASTELLANO.FRENCH.GERMAN.ITALIAN.RUS.PCM.5.1.VC1-BEN.THE.ME"
+     ]
+    }
+   },
+   "name": "Eyes Wide Shut",
+   "poster": "https://images.metahub.space/poster/small/tt0120663/img",
+   "background": "https://images.metahub.space/background/medium/tt0120663/img",
+   "description": "A Manhattan doctor embarks on a bizarre, night-long odyssey after his wife's admission of unfulfilled longing.",
+   "releaseInfo": "1999",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "rating": 75
+  },
+  "tt2149175": {
+   "id": "tt2149175",
+   "type": "series",
+   "firstSeen": 1796693347363,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 149,
+     "seen": 1796693347363,
+     "audioStreams": 3,
+     "evidence": [
+      "[RD+] Torrentio 720p The Americans - Temporada 1 [HDTV 720p][Cap.101][AC3 5.1 Español Castellano] 👤 0 💾 2.25 GB ⚙️ MejorTorrent 🇪🇸 TAmer",
+      "[RD download] Torrentio 720p The Americans - Temporada 1 [HDTV 720p][Cap.101_102][AC3 5.1 Castellano][www.atomixHQ.NET] 👤 1 💾 3.74 GB ⚙️ W"
+     ]
+    }
+   },
+   "name": "The Americans",
+   "poster": "https://images.metahub.space/poster/small/tt2149175/img",
+   "background": "https://images.metahub.space/background/medium/tt2149175/img",
+   "description": "At the height of the Cold War, married KGB spies pose as Americans in Washington, D.C.",
+   "releaseInfo": "2013–2018",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "rating": 84
   }
  },
- "lastRun": "2026-12-08T01:26:52.503Z",
+ "lastRun": "2026-12-08T01:29:07.363Z",
  "health": {
   "provider": {
-   "ok": false,
-   "at": "2026-12-08T01:26:52.503Z",
-   "probed": 24,
-   "errors": 126,
+   "ok": true,
+   "at": "2026-12-08T01:29:07.363Z",
+   "probed": 150,
+   "errors": 0,
    "empty": 0
   }
  }
