@@ -99,7 +99,7 @@ assert.deepEqual(castellano, ['tt0000001', 'tt0000004']);
 assert.deepEqual(readJson('public/catalog/movie/audio-es-movies/skip=100.json').metas, [], 'end-of-pagination page');
 
 const manifest = readJson('public/manifest.json');
-assert.deepEqual(manifest.catalogs.map(c => c.name), ['Películas con Audio en Español', 'Series con Audio en Español']);
+assert.deepEqual(manifest.catalogs.map(c => c.name), ['Películas en Español para Padre', 'Series en Español para Padre']);
 
 // ---- Run 2: tt0000004 loses its dub in Spain → must be removed on refresh
 data['es:movie'][0][1] = show('tt0000004', 'movie', 'Castellano Only', { es: [opt([EN], [ESP])] });

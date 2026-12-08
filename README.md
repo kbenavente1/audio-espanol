@@ -2,8 +2,8 @@
 
 Adds two rows to Nuvio:
 
-- **Películas con Audio en Español**
-- **Series con Audio en Español**
+- **Películas en Español para Padre**
+- **Series en Español para Padre**
 
 Only titles with a real Spanish **audio** track (Latino or Castellano) are listed.
 Spanish subtitles never count. Each row has a Latino / Castellano filter. The

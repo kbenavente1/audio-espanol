@@ -12,8 +12,8 @@ import { config } from './config.js';
 import { loadStore } from './sync.js';
 
 const CATALOGS = [
-  { type: 'movie', id: 'audio-es-movies', name: process.env.MOVIES_CATALOG_NAME || 'Películas con Audio en Español' },
-  { type: 'series', id: 'audio-es-series', name: process.env.SERIES_CATALOG_NAME || 'Series con Audio en Español' },
+  { type: 'movie', id: 'audio-es-movies', name: process.env.MOVIES_CATALOG_NAME || 'Películas en Español para Padre' },
+  { type: 'series', id: 'audio-es-series', name: process.env.SERIES_CATALOG_NAME || 'Series en Español para Padre' },
 ];
 
 // Filter values shown in Nuvio's catalog filter. No spaces → clean static file names.
