@@ -1,0 +1,749 @@
+{
+ "version": 1,
+ "jobs": {
+  "provider": {
+   "index": 150,
+   "cycles": 0
+  }
+ },
+ "items": {
+  "tt33764258": {
+   "id": "tt33764258",
+   "type": "movie",
+   "firstSeen": 1796693212503,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 1,
+     "seen": 1796693212503,
+     "audioStreams": 49,
+     "evidence": [
+      "[RD+] Torrentio 4k DV | HDR10+ The.Odyssey.2026.2160p.Hybrid.UHD.BluRay.REMUX.DV.HDR10+.MULTi.DTS.MA.H265-BTM 👤 702 💾 91.2 GB ⚙️ EXT Multi",
+      "[RD+] Torrentio 4k HDR The.Odyssey.2026.2160p.UHD.BluRay.Remux.HDR.MULTi.LAT.FRE.DTS-HD.MA.H265-BTM 👤 215 💾 86.3 GB ⚙️ EXT Multi Audio / \ud83c"
+     ]
+    }
+   },
+   "name": "The Odyssey",
+   "poster": "https://images.metahub.space/poster/small/tt33764258/img",
+   "background": "https://images.metahub.space/background/medium/tt33764258/img",
+   "description": "After the Trojan War, Odysseus faces a dangerous voyage back to Ithaca, meeting creatures like the Cyclops Polyphemus, Sirens, and Calypso along the way.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama"
+   ],
+   "rating": 84
+  },
+  "tt36413910": {
+   "id": "tt36413910",
+   "type": "movie",
+   "firstSeen": 1796693212503,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 2,
+     "seen": 1796693212503,
+     "audioStreams": 9,
+     "evidence": [
+      "[RD+] Torrentio 4k HDR The.mosquito.bowl.2026.2160p.x265.hdr.5.1-dual-lat-cinecalidad.my.mkv 👤 4 💾 8.95 GB ⚙️ EXT Dual Audio / 🇲🇽 The.mo",
+      "[RD+] Torrentio 4k Mosquito Bowl Un partido en plena guerra (2026) [4k 2160p][Esp] 👤 58 💾 19.21 GB ⚙️ Wolfmax4k 🇬🇧 / 🇪🇸 Mosquito Bowl "
+     ]
+    }
+   },
+   "name": "The Mosquito Bowl",
+   "poster": "https://images.metahub.space/poster/small/tt36413910/img",
+   "background": "https://images.metahub.space/background/medium/tt36413910/img",
+   "description": "After Pearl Harbor, four star college footballers join the Marines. Before facing Okinawa's invasion, they participate in a historic game with legendary players - for many, their final match.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ]
+  },
+  "tt21285562": {
+   "id": "tt21285562",
+   "type": "movie",
+   "firstSeen": 1796693212503,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 3,
+     "seen": 1796693212503,
+     "audioStreams": 18,
+     "evidence": [
+      "[RD+] Torrentio 4k DV | HDR The.Dog.Stars.2026.2160p.UHD.BluRay.REMUX.DV.P7.HDR.MULTi.TrueHD.Atmos.H265-BTM 👤 84 💾 51 GB ⚙️ EXT Multi Audi",
+      "[RD+] Torrentio 4k DV | HDR The Dog Stars (2026) (2160p UHD BluRay x265 10bit DV HDR10 TrueHD Atmos 7.1 English French German Italian Japane"
+     ]
+    }
+   },
+   "name": "The Dog Stars",
+   "poster": "https://images.metahub.space/poster/small/tt21285562/img",
+   "background": "https://images.metahub.space/background/medium/tt21285562/img",
+   "description": "In a post-apocalyptic world, a virus wipes out humanity. Survivors face roaming scavengers called Reapers. Protagonist Hig, a pilot, survived the flu but lost his wife.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Action",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "rating": 62
+  },
+  "tt6611324": {
+   "id": "tt6611324",
+   "type": "movie",
+   "firstSeen": 1796693212503,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 5,
+     "seen": 1796693212503,
+     "audioStreams": 11,
+     "evidence": [
+      "[RD+] Torrentio 4k HDR Guarding.stars.2026.2160p.x265.hdr.5.1-dual-lat 👤 1 💾 7.61 GB ⚙️ TorrentGalaxy Dual Audio / 🇲🇽 Guarding.stars.202",
+      "[RD+] Torrentio 4k Guardaespaldas por Navidad (2026) [4k 2160p][Esp] 👤 30 💾 15.92 GB ⚙️ Wolfmax4k 🇵🇹 / 🇪🇸 Guardaespaldas por Navidad ("
+     ]
+    }
+   },
+   "name": "The Bodyguard",
+   "poster": "https://images.metahub.space/poster/small/tt6611324/img",
+   "background": "https://images.metahub.space/background/medium/tt6611324/img",
+   "description": "A skilled bodyguard is assigned to protect a reclusive movie star from a stalker and must pose as his girlfriend to keep the threat hidden. On his family ranch, the assignment blurs lines as proximity complicates the job.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ]
+  },
+  "tt22084616": {
+   "id": "tt22084616",
+   "type": "movie",
+   "firstSeen": 1796693212503,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 4,
+     "seen": 1796693212503,
+     "audioStreams": 34,
+     "evidence": [
+      "[RD+] Torrentio 4k DV | HDR Spider-Man.Brand.New.Day.2026.2160p.UHD.BluRay.REMUX.DV.P7.HDR.MULTi.H265-BTM 👤 168 💾 77.41 GB ⚙️ EXT Multi Au",
+      "[RD+] Torrentio 4k DV | HDR10+ Spider-Man Brand New Day 2026 UHD BluRay 2160p DV HDR10+ DDP Atmos 7.1 x265-BiTOR 👤 65 💾 19.66 GB ⚙️ EXT 🇬"
+     ]
+    }
+   },
+   "name": "Spider-Man: Brand New Day",
+   "poster": "https://images.metahub.space/poster/small/tt22084616/img",
+   "background": "https://images.metahub.space/background/medium/tt22084616/img",
+   "description": "A forgotten Peter Parker lives alone as a full-time Spider-Man until mounting pressure triggers a dangerous change and a powerful new enemy emerges.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Action",
+    "Adventure"
+   ],
+   "rating": 80
+  },
+  "tt0099785": {
+   "id": "tt0099785",
+   "type": "movie",
+   "firstSeen": 1796693212503,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 6,
+     "seen": 1796693212503,
+     "audioStreams": 13,
+     "evidence": [
+      "[RD+] Torrentio 4k DV | HDR Home.Alone.1990.UHD.2160p.REMUX.HDR10.DV.P8.MULTi.DTS-HD.5.1.TrueHD.DD.H265-KC 👤 66 💾 60.36 GB ⚙️ ThePirateBay",
+      "[RD+] Torrentio 1080p Duologia solo en Casa [MicroHD][1080 px][AC3 5.1-Castellano-AC3 5.1 Ingles+Subs][ES-EN] Soloencasa1M1080.www.newpct1.c"
+     ]
+    }
+   },
+   "name": "Home Alone",
+   "poster": "https://images.metahub.space/poster/small/tt0099785/img",
+   "background": "https://images.metahub.space/background/medium/tt0099785/img",
+   "description": "An eight-year-old troublemaker, mistakenly left home alone, must defend his home against a pair of burglars on Christmas Eve.",
+   "releaseInfo": "1990",
+   "genres": [
+    "Comedy",
+    "Family"
+   ],
+   "rating": 78
+  },
+  "tt28535715": {
+   "id": "tt28535715",
+   "type": "movie",
+   "firstSeen": 1796693212503,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 7,
+     "seen": 1796693212503,
+     "audioStreams": 10,
+     "evidence": [
+      "[RD+] Torrentio 4k HDR Whalefall.2026.2160p.x265.hdr.5.1-dual-lat-cinecalidad.my.mkv 👤 17 💾 7.36 GB ⚙️ EXT Dual Audio / 🇬🇧 / 🇪🇸 / 🇲🇽",
+      "[RD+] Torrentio 4k Whalefall (2026) [4k 2160p][Esp] 👤 79 💾 16.06 GB ⚙️ Wolfmax4k 🇪🇸 Whalefall (2026) [4k 2160p][Esp].mkv"
+     ]
+    }
+   },
+   "name": "Whalefall",
+   "poster": "https://images.metahub.space/poster/small/tt28535715/img",
+   "background": "https://images.metahub.space/background/medium/tt28535715/img",
+   "description": "Follows a scuba diver who, while looking for his father's remains, is swallowed by an 80-foot, 60-ton sperm whale and has just one hour to get out before his oxygen runs out.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Horror"
+   ]
+  },
+  "tt37267166": {
+   "id": "tt37267166",
+   "type": "movie",
+   "firstSeen": 1796693212503,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 8,
+     "seen": 1796693212503,
+     "audioStreams": 7,
+     "evidence": [
+      "[RD+] Torrentio 1080p Quasimodo el alma de París (2026) [x265 1080p][Esp] 👤 129 💾 3.4 GB ⚙️ Wolfmax4k 🇪🇸 Quasimodo el alma de París (202",
+      "[RD+] Torrentio 1080p Quasimodo.el.alma.de.Paris.2026.1080p-Dual-Lat 👤 23 💾 2.26 GB ⚙️ Cinecalidad Dual Audio / 🇲🇽 Quasimodo.el.alma.de."
+     ]
+    }
+   },
+   "name": "The Hunchback, Soul of Paris",
+   "poster": "https://images.metahub.space/poster/small/tt37267166/img",
+   "background": "https://images.metahub.space/background/medium/tt37267166/img",
+   "description": "As cholera threatens to ravage the city of Paris in 1830, a hunchback hunted for medical experiments is caught between political turmoil and impossible love.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Drama"
+   ]
+  },
+  "tt1392170": {
+   "id": "tt1392170",
+   "type": "movie",
+   "firstSeen": 1796693212503,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 9,
+     "seen": 1796693212503,
+     "audioStreams": 18,
+     "evidence": [
+      "[RD+] Torrentio 4k The Hunger Games (2012).4K.dual-lat.cinecalidad.cat.mkv 👤 0 💾 23.16 GB ⚙️ Cinecalidad Dual Audio / 🇲🇽 The Hunger Game",
+      "[RD+] Torrentio 1080p Pack Los Juegos Del Hambre [MicroHD][1080 px][DTS-AC3 5.1-Castellano-AC3 5.1 Ingles+Subs][ES-EN] LosJuegosHambreM1080."
+     ]
+    }
+   },
+   "name": "The Hunger Games",
+   "poster": "https://images.metahub.space/poster/small/tt1392170/img",
+   "background": "https://images.metahub.space/background/medium/tt1392170/img",
+   "description": "Katniss Everdeen voluntarily takes her younger sister's place in the Hunger Games: a televised competition in which two teenagers from each of the twelve Districts of Panem are chosen at random to fight to the death.",
+   "releaseInfo": "2012",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "rating": 72
+  },
+  "tt39126701": {
+   "id": "tt39126701",
+   "type": "movie",
+   "firstSeen": 1796693212503,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 10,
+     "seen": 1796693212503,
+     "audioStreams": 4,
+     "evidence": [
+      "[RD+] Torrentio 1080p Holiday Ever After A Disney World Wish Come True 2026 1080p WEB h264-EDITH 👤 24 💾 3.49 GB ⚙️ EXT 🇬🇧 / 🇪🇸 / 🇩🇪 ",
+      "[RD+] Torrentio 720p Holiday Ever After Un deseo de Navidad en Disney (2026) [Bluray 720p][Esp] 👤 202 💾 2.38 GB ⚙️ Wolfmax4k 🇬🇧 / 🇪🇸 H"
+     ]
+    }
+   },
+   "name": "Holiday Ever After: A Disney World Wish Come True",
+   "poster": "https://images.metahub.space/poster/small/tt39126701/img",
+   "background": "https://images.metahub.space/background/medium/tt39126701/img",
+   "description": "A woman's perfect Disney World Christmas turns chaotic when she finds her awful blind date staying next door. As their families' paths keep crossing, holiday magic sparks unexpected feelings.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Comedy",
+    "Family",
+    "Romance"
+   ]
+  },
+  "tt1160419": {
+   "id": "tt1160419",
+   "type": "movie",
+   "firstSeen": 1796693212503,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 11,
+     "seen": 1796693212503,
+     "audioStreams": 20,
+     "evidence": [
+      "[RD+] Torrentio 4k DV | HDR Dune.2021.Eng.Fre.Ger.Ita.Spa.Cze.Hun.Pol.Hin.Jpn.2160p.BluRay.Remux.DV.P8.HDR.HEVC.Atmos-SGF 👤 14 💾 86.41 GB ",
+      "[RD+] Torrentio 4k DV | HDR Dune.2021.Eng.Fre.Ger.Ita.Spa.Cze.Hun.Pol.Hin.Jpn.2160p.BluRay.Remux.HDR.DV.HEVC.Atmos-SGF 👤 9 💾 86.23 GB ⚙️ T"
+     ]
+    }
+   },
+   "name": "Dune",
+   "poster": "https://images.metahub.space/poster/small/tt1160419/img",
+   "background": "https://images.metahub.space/background/medium/tt1160419/img",
+   "description": "Paul Atreides arrives on Arrakis after his father accepts the stewardship of the dangerous planet. However, chaos ensues after a betrayal as forces clash to control melange, a precious resource.",
+   "releaseInfo": "2021",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama"
+   ],
+   "rating": 80
+  },
+  "tt12003946": {
+   "id": "tt12003946",
+   "type": "movie",
+   "firstSeen": 1796693212503,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 12,
+     "seen": 1796693212503,
+     "audioStreams": 3,
+     "evidence": [
+      "[RD+] Torrentio 4k DV | HDR Violent.Night.2022.UHD.2160p.REMUX.HDR10.DV.P7.TrueHD.7.1.ATMOS.DDP.H265-KC 👤 38 💾 63.11 GB ⚙️ ThePirateBay 🇬",
+      "[RD+] Torrentio 1080p Noche sin paz (2022).1080p.dual-lat.cinecalidad.run.mp4 👤 3 💾 2.35 GB ⚙️ Cinecalidad Dual Audio / 🇲🇽 Noche sin paz"
+     ]
+    }
+   },
+   "name": "Violent Night",
+   "poster": "https://images.metahub.space/poster/small/tt12003946/img",
+   "background": "https://images.metahub.space/background/medium/tt12003946/img",
+   "description": "When an elite team of mercenaries breaks into a family compound on Christmas Eve, a disgruntled Santa Claus must take them out to save both the hostages and his Holiday.",
+   "releaseInfo": "2022",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Thriller"
+   ],
+   "rating": 67
+  },
+  "tt37969426": {
+   "id": "tt37969426",
+   "type": "movie",
+   "firstSeen": 1796693212503,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 13,
+     "seen": 1796693212503,
+     "audioStreams": 5,
+     "evidence": [
+      "[RD+] Torrentio 4k HDR The Muppet Show 2026 HDR 2160p WEB h265-GRACE 👤 32 💾 3.3 GB ⚙️ ThePirateBay 🇬🇧 / 🇯🇵 / 🇮🇹 / 🇵🇹 / 🇪🇸 / 🇰🇷",
+      "[RD+] Torrentio 4k The Muppet Show 2026 2160p WEBRip 👤 95 💾 1.35 GB ⚙️ YTS 🇬🇧 / 🇯🇵 / 🇮🇹 / 🇵🇹 / 🇪🇸 / 🇰🇷 / 🇨🇳 / 🇫🇷 / 🇩🇪 / "
+     ]
+    }
+   },
+   "name": "The Muppet Show",
+   "poster": "https://images.metahub.space/poster/small/tt37969426/img",
+   "background": "https://images.metahub.space/background/medium/tt37969426/img",
+   "description": "Kermit and friends return in a modern take on their classic variety show format, mixing nostalgic charm with new comedy bits while staying true to the Muppets' timeless spirit.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Comedy",
+    "Family",
+    "Music"
+   ],
+   "rating": 80
+  },
+  "tt0097958": {
+   "id": "tt0097958",
+   "type": "movie",
+   "firstSeen": 1796693212503,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 17,
+     "seen": 1796693212503,
+     "audioStreams": 2,
+     "evidence": [
+      "[RD+] Torrentio 4k HDR S.O.S ya es Navidad [4K UHDremux][2160p][HDR10][Custom][Castellano AC3 2.0-Ingles DTS-HD 5.1+Subs] 👤 0 💾 53.11 GB ⚙",
+      "[RD download] Torrentio BDRip Socorro Ya Es Navidad 1989 [BRrip X264 MKV][Castellano] 👤 1 💾 1.07 GB ⚙️ Wolfmax4k 🇪🇸 Socorro_Ya_Es_Navida"
+     ]
+    }
+   },
+   "name": "National Lampoon's Christmas Vacation",
+   "poster": "https://images.metahub.space/poster/small/tt0097958/img",
+   "background": "https://images.metahub.space/background/medium/tt0097958/img",
+   "description": "The Griswold family's plans for a big family Christmas predictably turn into a big disaster.",
+   "releaseInfo": "1989",
+   "genres": [
+    "Comedy"
+   ],
+   "rating": 75
+  },
+  "tt14173636": {
+   "id": "tt14173636",
+   "type": "movie",
+   "firstSeen": 1796693212503,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 26,
+     "seen": 1796693212503,
+     "audioStreams": 7,
+     "evidence": [
+      "[RD+] Torrentio 1080p DV | HDR The Invite 2026 UHD BluRay 1080p DDP 5 1 DoVi HDR10 x265-SM737 👤 8 💾 7.96 GB ⚙️ UIndex 🇬🇧 / 🇵🇹 / 🇪🇸 /",
+      "[RD+] Torrentio 1080p Приглашение / The Invite [2026 BDRemux 1080p] Dub (HDRezka Studio) + MVO (2х HDRezka Studio) + Dub MVO Ukr + Sub (Rus "
+     ]
+    }
+   },
+   "name": "The Invite",
+   "poster": "https://images.metahub.space/poster/small/tt14173636/img",
+   "background": "https://images.metahub.space/background/medium/tt14173636/img",
+   "description": "Joe and Angela's marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "rating": 75
+  },
+  "tt0414387": {
+   "id": "tt0414387",
+   "type": "movie",
+   "firstSeen": 1796693212503,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 31,
+     "seen": 1796693212503,
+     "audioStreams": 3,
+     "evidence": [
+      "[RD+] Torrentio 4k DV | HDR Pride.and.Prejudice.2005.US.Cut.2160p.UHD.Bluray.Remux.DV.HDR.HEVC.TrueHD.Atmos 👤 28 💾 80.58 GB ⚙️ ThePirateBa",
+      "[RD+] Torrentio 1080p Orgoglio e pregiudizio (2005) [1080p H264 AC3 ita eng AAC Spa Fre Ger MultiSub] 👤 3 💾 7.91 GB ⚙️ ilCorSaRoNeRo Multi"
+     ]
+    }
+   },
+   "name": "Pride & Prejudice",
+   "poster": "https://images.metahub.space/poster/small/tt0414387/img",
+   "background": "https://images.metahub.space/background/medium/tt0414387/img",
+   "description": "When Elizabeth Bennet meets the handsome Mr. Darcy, she believes he is the last man she could ever marry, but as their lives become intertwined, she finds herself captivated by the man she has sworn to hate forever.",
+   "releaseInfo": "2005",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "rating": 78
+  },
+  "tt0104431": {
+   "id": "tt0104431",
+   "type": "movie",
+   "firstSeen": 1796693212503,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 36,
+     "seen": 1796693212503,
+     "audioStreams": 5,
+     "evidence": [
+      "[RD+] Torrentio 1080p Duologia solo en Casa [MicroHD][1080 px][AC3 5.1-Castellano-AC3 5.1 Ingles+Subs][ES-EN] Soloencasa2M1080.www.newpct1.c",
+      "[RD+] Torrentio 1080p Solo en Casa 2 (1992)[1080p.BluRay AC3 5.1][Castellano y Latin 👤 7 💾 3.25 GB ⚙️ ThePirateBay 🇬🇧 / 🇪🇸"
+     ]
+    }
+   },
+   "name": "Home Alone 2: Lost in New York",
+   "poster": "https://images.metahub.space/poster/small/tt0104431/img",
+   "background": "https://images.metahub.space/background/medium/tt0104431/img",
+   "description": "Kevin is separated from his family again when he accidentally boards a flight to New York City during a Christmas trip to Miami. However he crosses paths with the same burglars, who now plan to rob a toy store on Christmas Eve.",
+   "releaseInfo": "1992",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Crime"
+   ],
+   "rating": 69
+  },
+  "tt1951264": {
+   "id": "tt1951264",
+   "type": "movie",
+   "firstSeen": 1796693212503,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 41,
+     "seen": 1796693212503,
+     "audioStreams": 18,
+     "evidence": [
+      "[RD+] Torrentio 4k The Hunger Games - Catching Fire (2013).4K.dual-lat.cinecalidad.cat.mkv 👤 15 💾 22.61 GB ⚙️ Cinecalidad Dual Audio / 🇲\ud83c",
+      "[RD+] Torrentio 1080p Los Juegos Del Hambre en Llamas [BluRay 1080p][AC3 5.1 Castellano DTS 5.1-Ingles+Subs][ES-EN] 👤 3 💾 14.25 GB ⚙️ Mejo"
+     ]
+    }
+   },
+   "name": "The Hunger Games: Catching Fire",
+   "poster": "https://images.metahub.space/poster/small/tt1951264/img",
+   "background": "https://images.metahub.space/background/medium/tt1951264/img",
+   "description": "Katniss Everdeen and Peeta Mellark become targets of the Capitol after their victory in the 74th Hunger Games sparks a rebellion in the Districts of Panem.",
+   "releaseInfo": "2013",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Romance"
+   ],
+   "rating": 75
+  },
+  "tt7131622": {
+   "id": "tt7131622",
+   "type": "movie",
+   "firstSeen": 1796693212503,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 45,
+     "seen": 1796693212503,
+     "audioStreams": 13,
+     "evidence": [
+      "[RD+] Torrentio 4k HDR Однажды в… Голливуде / Once Upon a Time... in Hollywood [2019 UHD Blu-ray disc 2160p HDR10] [EUR] Dub + Sub Rus Eng +",
+      "[RD+] Torrentio 4k DV | HDR10+ Once.Upon.A.Time.In.Hollywood.2019.2160p.REMUX.DV.HDR10+.MULTi.TrueHD.H265-BTM 👤 35 💾 82.09 GB ⚙️ ThePirate"
+     ]
+    }
+   },
+   "name": "Once Upon a Time in... Hollywood",
+   "poster": "https://images.metahub.space/poster/small/tt7131622/img",
+   "background": "https://images.metahub.space/background/medium/tt7131622/img",
+   "description": "As Hollywood's Golden Age is winding down, a television actor and his stunt double endeavor to achieve lasting success.",
+   "releaseInfo": "2019",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "rating": 76
+  },
+  "tt37510326": {
+   "id": "tt37510326",
+   "type": "movie",
+   "firstSeen": 1796693212503,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 49,
+     "seen": 1796693212503,
+     "audioStreams": 6,
+     "evidence": [
+      "[RD+] Torrentio 4k El precio de la red (The Social Reckoning) (2026) [4k 2160p][Esp] 👤 77 💾 16.72 GB ⚙️ Wolfmax4k 🇪🇸 El precio de la red",
+      "[RD+] Torrentio 4k The Social Reckoning (2026) [2160p] [WEBRip] [x265] [10bit] [5.1] 👤 100 💾 5.03 GB ⚙️ UIndex 🇬🇧 / 🇷🇺 / 🇮🇹 / 🇵🇹 /"
+     ]
+    }
+   },
+   "name": "The Social Reckoning",
+   "poster": "https://images.metahub.space/poster/small/tt37510326/img",
+   "background": "https://images.metahub.space/background/medium/tt37510326/img",
+   "description": "Follows Frances Haugen, a young Facebook engineer, who enlisted the help of Jeff Horwitz, a Wall Street Journal reporter, to blow the whistle on the social network's most guarded secrets.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Biography",
+    "Drama"
+   ]
+  },
+  "tt0482571": {
+   "id": "tt0482571",
+   "type": "movie",
+   "firstSeen": 1796693212503,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 70,
+     "seen": 1796693212503,
+     "audioStreams": 11,
+     "evidence": [
+      "[RD+] Torrentio 4320p HDR The Prestige (2006) 4320p HDR Ai Upscale 5.1 MultiSub MKV -Mesc 👤 7 💾 57.36 GB ⚙️ EXT Multi Subs / 🇬🇧 / 🇷🇺 /",
+      "[RD+] Torrentio 4k DV | HDR The.Prestige.2006.Eng.Fre.Ger.Ita.Por.Spa.Cze.Hun.Pol.Rus.Tha.Tur.Chi.2160p.BluRay.Hybrid.Remux.DV.HDR.HEVC.DTS-"
+     ]
+    }
+   },
+   "name": "The Prestige",
+   "poster": "https://images.metahub.space/poster/small/tt0482571/img",
+   "background": "https://images.metahub.space/background/medium/tt0482571/img",
+   "description": "Two magicians dismantle their lives to outmaneuver each other following a shared tragedy. They chase the ultimate illusion across Victorian London, sacrificing sanity and safety to master a teleportation feat that defies all logic.",
+   "releaseInfo": "2006",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Sci-Fi"
+   ],
+   "rating": 85
+  },
+  "tt14849194": {
+   "id": "tt14849194",
+   "type": "movie",
+   "firstSeen": 1796693212503,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 127,
+     "seen": 1796693212503,
+     "audioStreams": 1,
+     "evidence": [
+      "[RD+] Torrentio 1080p The.holdovers.2023.1080p-dual-lat-cinecalidad.re.mp4 👤 2 💾 2.37 GB ⚙️ Cinecalidad Dual Audio / 🇲🇽 The.holdovers.20"
+     ]
+    }
+   },
+   "name": "The Holdovers",
+   "poster": "https://images.metahub.space/poster/small/tt14849194/img",
+   "background": "https://images.metahub.space/background/medium/tt14849194/img",
+   "description": "In 1970, a curmudgeonly history teacher at a New England boarding school remains on campus during Christmas break to supervise held over students, and ends up forming an unlikely bond with a brainy but damaged troublemaker.",
+   "releaseInfo": "2023",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "rating": 79
+  }
+ },
+ "lastRun": "2026-12-08T01:26:52.503Z",
+ "health": {
+  "provider": {
+   "ok": false,
+   "at": "2026-12-08T01:26:52.503Z",
+   "probed": 24,
+   "errors": 126,
+   "empty": 0
+  }
+ }
+}
