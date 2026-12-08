@@ -38,7 +38,14 @@ async function loadCandidates() {
       skip += metas.length;
     }
   }
-  return out;
+  // Alternate movies and series so both catalogs fill up evenly
+  const byType = { movie: [], series: [] };
+  for (const c of out.values()) (byType[c.meta.type] || (byType[c.meta.type] = [])).push(c);
+  const mixed = new Map();
+  for (let i = 0; i < Math.max(byType.movie.length, byType.series.length); i++) {
+    for (const t of ['movie', 'series']) if (byType[t][i]) mixed.set(byType[t][i].meta.id, byType[t][i]);
+  }
+  return mixed;
 }
 
 function upsert(store, meta, rank, result, now) {
@@ -118,15 +125,18 @@ export async function providerSync() {
     batch.push(...list.slice(0, Math.min(config.maxProbes - batch.length, job.index)));
   }
 
-  const stats = { candidates: list.length, probed: 0, spanishAudio: 0, noSpanish: 0, subsOnly: 0, empty: 0, errors: 0, removed: 0 };
+  const stats = { candidates: list.length, probed: 0, spanishAudio: 0, noSpanish: 0, subsOnly: 0, empty: 0, errors: 0, removed: 0, errorCodes: {} };
   const removals = [];
   await pool(batch, config.probeConcurrency, async c => {
     let streams;
     try {
       streams = await getStreams(c.meta.type, c.meta.id);
-    } catch {
+    } catch (e) {
       stats.errors++; // timeout / HTTP error: inconclusive, keep previous state
+      stats.errorCodes[e.status || 'other'] = (stats.errorCodes[e.status || 'other'] || 0) + 1;
       return;
+    } finally {
+      await new Promise(r => setTimeout(r, config.probeDelayMs));
     }
     stats.probed++;
     if (!streams.length) {

@@ -68,6 +68,7 @@ const env = {
   PROVIDER_NAME: 'MockProv',
   CINEMETA_URL: `${base}/cinemeta`,
   MAX_PROBES: '50',
+  PROBE_DELAY_MS: '0',
 };
 const run = script => execFileAsync('node', [path.join(projectRoot, 'src', script)], { cwd: work, env, timeout: 30000 });
 const readJson = p => JSON.parse(fs.readFileSync(path.join(work, p), 'utf8'));

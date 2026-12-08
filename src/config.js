@@ -41,7 +41,9 @@ export const config = {
   maxCandidatePages: int(process.env.MAX_CANDIDATE_PAGES, 10),
   // Titles probed against the provider per run (rotates through the candidate list)
   maxProbes: int(process.env.MAX_PROBES, 150),
-  probeConcurrency: int(process.env.PROBE_CONCURRENCY, 3),
+  probeConcurrency: int(process.env.PROBE_CONCURRENCY, 1),
+  // Pause between provider requests (ms) — be gentle, providers rate-limit
+  probeDelayMs: int(process.env.PROBE_DELAY_MS, 1500),
   probeTimeoutMs: int(process.env.PROBE_TIMEOUT_MS, 20000),
   // Spanish-audio streams required before a title qualifies (raise to 2 for stricter)
   minSpanishStreams: int(process.env.MIN_SPANISH_STREAMS, 1),
