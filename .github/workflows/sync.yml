@@ -1,0 +1,67 @@
+name: Sync Spanish-audio catalogs
+
+on:
+  schedule:
+    - cron: '17 9 * * *'   # daily, 09:17 UTC (≈ 4:17 AM New York)
+  workflow_dispatch:       # "Run workflow" button for manual refreshes
+
+permissions:
+  contents: write   # commit data/store.json (sync progress + catalog state)
+  pages: write
+  id-token: write
+
+concurrency:
+  group: sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Sync from Streaming Availability API
+        env:
+          SA_API_KEY: ${{ secrets.SA_API_KEY }}
+          SA_KEY_SOURCE: ${{ vars.SA_KEY_SOURCE || 'direct' }}
+          COUNTRIES: ${{ vars.COUNTRIES || 'us,mx,es' }}
+          CATALOGS: ${{ vars.CATALOGS }}
+          MAX_REQUESTS: ${{ vars.MAX_REQUESTS || '90' }}
+          OUTPUT_LANGUAGE: ${{ vars.OUTPUT_LANGUAGE || 'es' }}
+        run: npm run sync
+
+      - name: Sync from stream provider labels
+        env:
+          PROVIDER_URL: ${{ secrets.PROVIDER_URL }}
+          PROVIDER_NAME: ${{ vars.PROVIDER_NAME || 'Proveedor' }}
+          MAX_PROBES: ${{ vars.MAX_PROBES || '150' }}
+          MIN_SPANISH_STREAMS: ${{ vars.MIN_SPANISH_STREAMS || '1' }}
+        run: npm run sync:provider
+
+      - name: Build static addon
+        env:
+          MOVIES_CATALOG_NAME: ${{ vars.MOVIES_CATALOG_NAME }}
+          SERIES_CATALOG_NAME: ${{ vars.SERIES_CATALOG_NAME }}
+        run: npm run build
+
+      - name: Save sync state
+        run: |
+          git config user.name "catalog-bot"
+          git config user.email "catalog-bot@users.noreply.github.com"
+          git add data/store.json
+          git diff --cached --quiet || git commit -m "sync: $(date -u +%F)"
+          git push || echo "::warning::Could not save sync progress; next run resumes from the previous state."
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+      - id: deploy
+        uses: actions/deploy-pages@v4

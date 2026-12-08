@@ -1,0 +1,17 @@
+{
+  "name": "nuvio-audio-espanol",
+  "version": "1.1.0",
+  "description": "Static Stremio/Nuvio catalog addon: movies and series with a real Spanish audio track (Latino + Castellano).",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "sync": "node src/sync.js",
+    "sync:provider": "node src/provider-sync.js",
+    "build": "node src/build.js",
+    "update": "node src/sync.js && node src/provider-sync.js && node src/build.js",
+    "probe": "node src/probe.js",
+    "serve": "node src/serve.js",
+    "test": "node test/parser-test.js && node test/run-test.js && node test/provider-test.js"
+  }
+}
