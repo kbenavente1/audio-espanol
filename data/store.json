@@ -2,7 +2,7 @@
  "version": 1,
  "jobs": {
   "provider": {
-   "index": 158,
+   "index": 308,
    "cycles": 0
   }
  },
@@ -651,12 +651,12 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 46,
-     "seen": 1797124289351,
+     "rank": 89,
+     "seen": 1797779720104,
      "audioStreams": 6,
      "evidence": [
-      "[RD+] Torrentio 4k El precio de la red (The Social Reckoning) (2026) [4k 2160p][Esp] 👤 43 💾 16.72 GB ⚙️ Wolfmax4k 🇪🇸 El precio de la red",
-      "[RD+] Torrentio 4k The Social Reckoning (2026) [2160p] [WEBRip] [x265] [10bit] [5.1] 👤 100 💾 5.03 GB ⚙️ UIndex 🇬🇧 / 🇷🇺 / 🇮🇹 / 🇵🇹 /"
+      "[RD+] Torrentio 4k El precio de la red (The Social Reckoning) (2026) [4k 2160p][Esp] 👤 40 💾 16.72 GB ⚙️ Wolfmax4k 🇪🇸 El precio de la red",
+      "[RD+] Torrentio 4k The Social Reckoning (2026) [2160p] [WEBRip] [x265] [10bit] [5.1] 👤 195 💾 5.03 GB ⚙️ UIndex 🇬🇧 / 🇷🇺 / 🇮🇹 / 🇵🇹 /"
      ]
     }
    },
@@ -683,8 +683,8 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 61,
-     "seen": 1797124289351,
+     "rank": 88,
+     "seen": 1797779720104,
      "audioStreams": 11,
      "evidence": [
       "[RD+] Torrentio 4320p HDR The Prestige (2006) 4320p HDR Ai Upscale 5.1 MultiSub MKV -Mesc 👤 2 💾 57.36 GB ⚙️ EXT Multi Subs / 🇬🇧 / 🇷🇺 /",
@@ -849,8 +849,8 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 91,
-     "seen": 1797124289351,
+     "rank": 88,
+     "seen": 1797779720104,
      "audioStreams": 7,
      "evidence": [
       "[RD+] Torrentio 1080p Band.Of.Brothers.S01.COMPLETE.1080p.BluRay.REMUX.MULTi.DTS-HD.MA.VC1-BEN.THE.MEN Band.Of.Brothers.S01E01.1080p.BluRay.",
@@ -883,12 +883,12 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 79,
-     "seen": 1797124289351,
+     "rank": 101,
+     "seen": 1797779720104,
      "audioStreams": 15,
      "evidence": [
-      "[RD+] Torrentio 4k HDR In.The.Grey.2026.2160p.UHD.BluRay.REMUX.HDR.MULTi.TrueHD.Atmos.H265-BTM 👤 49 💾 57.84 GB ⚙️ EXT Multi Audio / 🇬🇧 /",
-      "[RD+] Torrentio 4k En la zona gris (In the Grey) (2026) [4k 2160p][Esp] 👤 80 💾 15.84 GB ⚙️ Wolfmax4k 🇬🇧 / 🇪🇸 En la zona gris (In the G"
+      "[RD+] Torrentio 4k HDR In.The.Grey.2026.2160p.UHD.BluRay.REMUX.HDR.MULTi.TrueHD.Atmos.H265-BTM 👤 48 💾 57.84 GB ⚙️ EXT Multi Audio / 🇬🇧 /",
+      "[RD+] Torrentio 4k HDR In.the.grey.2026.2160p.x265.hdr.5.1-dual-lat-cinecalidad.my.mkv 👤 4 💾 6.73 GB ⚙️ TorrentGalaxy Dual Audio / 🇲🇽 In"
      ]
     }
    },
@@ -911,14 +911,15 @@
    "byCountry": {
     "provider": {
      "variants": [
-      "castellano"
+      "castellano",
+      "latino"
      ],
      "services": [
       "Proveedor"
      ],
-     "rank": 92,
-     "seen": 1797124289351,
-     "audioStreams": 6,
+     "rank": 81,
+     "seen": 1797779720104,
+     "audioStreams": 7,
      "evidence": [
       "[RD+] Torrentio 1080p Friends (1994) All Seasons (1-10) 1080p H264 (Spanish & English - Audio & Sub) S01/Friends_S01E01_The One Where Monica",
       "[RD+] Torrentio 720p Friends Temporada 01 BRrip 720p Spanish (x264+aac)(Hi10) Friends 1x01 - Episodio Piloto 720p (Spa)(x264+aac)(Hi10).mkv "
@@ -1077,8 +1078,8 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 72,
-     "seen": 1797124289351,
+     "rank": 128,
+     "seen": 1797779720104,
      "audioStreams": 10,
      "evidence": [
       "[RD+] Torrentio 1080p Los juegos del hambre Sinsajo. Parte 1 [BDremux 1080 px][DTS 5.1 Castellano-DTS 5.1 Ingles+Subs][ES-EN] 👤 0 💾 29.92 ",
@@ -1145,9 +1146,9 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 74,
-     "seen": 1797124289351,
-     "audioStreams": 21,
+     "rank": 96,
+     "seen": 1797779720104,
+     "audioStreams": 20,
      "evidence": [
       "[RD+] Torrentio 4k DV | HDR Inception.2010.Eng.Fre.Ger.Ita.Por.Spa.Cze.Hun.Pol.Rus.Tha.Tur.Chi.Jpn.2160p.BluRay.Hybrid.Remux.DV.HDR.HEVC.DTS",
       "[RD+] Torrentio 4k DV | HDR Inception.2010.2160p.BluRay.DV.HDR.ENG.LATINO.CASTELLANO.HINDI.ITA.GER.FRE.CHI.RUS.UKR.THAI.H265.MP4-BEN.THE.MEN"
@@ -1213,12 +1214,12 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 120,
-     "seen": 1797209711989,
-     "audioStreams": 23,
+     "rank": 106,
+     "seen": 1797779720104,
+     "audioStreams": 20,
      "evidence": [
-      "[RD+] Torrentio 4k HDR The Sheep Detectives 2026 HDR 2160p WEB h265-ETHEL 👤 210 💾 15.59 GB ⚙️ ThePirateBay 🇬🇧 / 🇯🇵 / 🇷🇺 / 🇮🇹 / 🇵\ud83c",
-      "[RD+] Torrentio 4k Las ovejas detectives (The Sheep Detectives) (2026) [4k 2160p][Esp] 👤 10 💾 12.93 GB ⚙️ Wolfmax4k 🇪🇸 Las ovejas detect"
+      "[RD+] Torrentio 4k HDR The Sheep Detectives 2026 HDR 2160p WEB h265-ETHEL 👤 204 💾 15.59 GB ⚙️ ThePirateBay 🇬🇧 / 🇯🇵 / 🇷🇺 / 🇮🇹 / 🇵\ud83c",
+      "[RD+] Torrentio 4k Las ovejas detectives (The Sheep Detectives) (2026) [4k 2160p][Esp] 👤 12 💾 12.93 GB ⚙️ Wolfmax4k 🇪🇸 Las ovejas detect"
      ]
     }
    },
@@ -1281,12 +1282,12 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 85,
-     "seen": 1797124289351,
-     "audioStreams": 17,
+     "rank": 98,
+     "seen": 1797779720104,
+     "audioStreams": 18,
      "evidence": [
       "[RD+] Torrentio 4k DV | HDR Крестный отец / The Godfather [1972 UHD Blu-ray disc 2160p HDR10 Dolby Vision] Dub + Sub Rus Eng + Original Eng ",
-      "[RD+] Torrentio 4k DV | HDR Крестный отец / The Godfather (1972) UHD Blu-Ray EUR 2160p | 4K | HDR | Dolby Vision | Лицензия 👤 0 💾 90.26 GB"
+      "[RD+] Torrentio 4k DV | HDR Крестный отец / The Godfather (1972) UHD Blu-Ray EUR 2160p | 4K | HDR | Dolby Vision | Лицензия 👤 4 💾 90.26 GB"
      ]
     }
    },
@@ -1345,11 +1346,11 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 93,
-     "seen": 1797124289351,
+     "rank": 119,
+     "seen": 1797779720104,
      "audioStreams": 12,
      "evidence": [
-      "[RD+] Torrentio 4k DV | HDR The.Uprising.2026.2160p.UHD.BluRay.REMUX.DV.P7.HDR.MULTi.LAT.FRE.RUS.H265-BTM 👤 15 💾 77.82 GB ⚙️ EXT Multi Aud",
+      "[RD+] Torrentio 4k DV | HDR The.Uprising.2026.2160p.UHD.BluRay.REMUX.DV.P7.HDR.MULTi.LAT.FRE.RUS.H265-BTM 👤 10 💾 77.82 GB ⚙️ EXT Multi Aud",
       "[RD+] Torrentio 4k HDR The.uprising.2026.2160p.x265.hdr.5.1-dual-lat-cinecalidad.my.mkv 👤 10 💾 8.85 GB ⚙️ EXT Dual Audio / 🇲🇽 The.uprisi"
      ]
     }
@@ -1377,8 +1378,8 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 120,
-     "seen": 1797209711989,
+     "rank": 132,
+     "seen": 1797779720104,
      "audioStreams": 3,
      "evidence": [
       "[RD+] Torrentio 1080p Los amos de la ciudad [HDTV 1080p][Cap.101] 👤 0 💾 2.12 GB ⚙️ Wolfmax4k 🇪🇸 Los amos de la ciudad [HDTV 1080p][Cap.1",
@@ -1410,11 +1411,11 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 90,
-     "seen": 1797124289351,
+     "rank": 100,
+     "seen": 1797779720104,
      "audioStreams": 16,
      "evidence": [
-      "[RD+] Torrentio 4k DV | HDR One.Battle.After.Another.2025.2160p.UHD.BluRay.Remux.DV.P7.HDR.MULTi.TrueHD-BTM 👤 108 💾 70.78 GB ⚙️ ThePirateB",
+      "[RD+] Torrentio 4k DV | HDR One.Battle.After.Another.2025.2160p.UHD.BluRay.Remux.DV.P7.HDR.MULTi.TrueHD-BTM 👤 118 💾 70.78 GB ⚙️ ThePirateB",
       "[RD+] Torrentio 4k DV | HDR One Battle After Another (2025) (2160p UHD BluRay x265 10bit DV HDR10 TrueHD Atmos 7.1 English French German Ita"
      ]
     }
@@ -1476,12 +1477,12 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 101,
-     "seen": 1797209711989,
-     "audioStreams": 12,
+     "rank": 113,
+     "seen": 1797779720104,
+     "audioStreams": 13,
      "evidence": [
-      "[RD+] Torrentio 4k DV | HDR Weapons.2025.2160p.UHD.BluRay.REMUX.DV.P7.HDR.MULTi.TrueHD.Atmos.7.1.H265-BTM 👤 45 💾 77.54 GB ⚙️ ThePirateBay ",
-      "[RD+] Torrentio 4k DV Weapons.2025.UHD.BluRay.2160p.TrueHD.Atmos.7.1.DV.HEVC.REMUX-FraMeSToR 👤 10 💾 73.87 GB ⚙️ ThePirateBay 🇬🇧 / 🇷🇺 /"
+      "[RD+] Torrentio 4k DV | HDR Weapons.2025.2160p.UHD.BluRay.REMUX.DV.P7.HDR.MULTi.TrueHD.Atmos.7.1.H265-BTM 👤 48 💾 77.54 GB ⚙️ ThePirateBay ",
+      "[RD+] Torrentio 4k DV Weapons.2025.UHD.BluRay.2160p.TrueHD.Atmos.7.1.DV.HEVC.REMUX-FraMeSToR 👤 9 💾 73.87 GB ⚙️ ThePirateBay 🇬🇧 / 🇷🇺 / "
      ]
     }
    },
@@ -1508,12 +1509,12 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 85,
-     "seen": 1797124289351,
-     "audioStreams": 2,
+     "rank": 79,
+     "seen": 1797779720104,
+     "audioStreams": 3,
      "evidence": [
       "[RD+] Torrentio 1080p Fargo S01e01-10 [1080p Ita Eng Spa h265 10bit SubS] byMe7alh [MIRCrew] Fargo.S01e01.Ita.Eng.Spa.1080p.h265.10bit.SubS-",
-      "[RD download] Torrentio HDTV Fargo - Temporada 1 [HDTV][Cap.101_110][Castellano][www.PCTRELOAD.COM] Fargo - Temporada 1 [HDTV][Cap.101][Cast"
+      "[RD+] Torrentio 720p Fargo - Temporada 1 [HDTV 720p][Cap.101][AC3 5.1 Español Castellano] 👤 0 💾 2.49 GB ⚙️ MejorTorrent 🇪🇸 Far101720p [w"
      ]
     }
    },
@@ -1542,12 +1543,12 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 99,
-     "seen": 1797209711989,
+     "rank": 83,
+     "seen": 1797779720104,
      "audioStreams": 12,
      "evidence": [
-      "[RD+] Torrentio 4k HDR X-Men.2000.UHD.2160p.BluRay.Remux.HEVC.HDR.DTS-XLL-DTOne 👤 60 💾 53.74 GB ⚙️ ThePirateBay 🇬🇧 / 🇪🇸",
-      "[RD+] Torrentio 4k HDR X-Men.2000.Eng.Fre.Ger.Ita.Spa.Cze.Pol.Jpn.2160p.BluRay.Remux.HDR.HEVC.DTS-HD.MA-SGF 👤 11 💾 53.18 GB ⚙️ TorrentGala"
+      "[RD+] Torrentio 4k HDR X-Men.2000.UHD.2160p.BluRay.Remux.HEVC.HDR.DTS-XLL-DTOne 👤 53 💾 53.74 GB ⚙️ ThePirateBay 🇬🇧 / 🇪🇸",
+      "[RD+] Torrentio 4k HDR X-Men.2000.Eng.Fre.Ger.Ita.Spa.Cze.Pol.Jpn.2160p.BluRay.Remux.HDR.HEVC.DTS-HD.MA-SGF 👤 18 💾 53.18 GB ⚙️ TorrentGala"
      ]
     }
    },
@@ -1643,11 +1644,11 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 102,
-     "seen": 1797209711989,
+     "rank": 139,
+     "seen": 1797779720104,
      "audioStreams": 2,
      "evidence": [
-      "[RD+] Torrentio 720p Los ensayos - Temporada 1 [HDTV 720p][Cap.101][AC3 5.1 Castellano][www.AtomoHD.LINK] 👤 6 💾 1.24 GB ⚙️ MejorTorrent 🇪",
+      "[RD+] Torrentio 720p Los ensayos - Temporada 1 [HDTV 720p][Cap.101][AC3 5.1 Castellano][www.AtomoHD.LINK] 👤 5 💾 1.24 GB ⚙️ MejorTorrent 🇪",
       "[RD+] Torrentio HDTV Los ensayos - Temporada 1 [HDTV][Cap.101][Castellano][www.AtomoHD.LINK] 👤 4 💾 499.85 MB ⚙️ MejorTorrent 🇪🇸 Los ensa"
      ]
     }
@@ -1676,12 +1677,12 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 113,
-     "seen": 1797209711989,
-     "audioStreams": 15,
+     "rank": 132,
+     "seen": 1797779720104,
+     "audioStreams": 16,
      "evidence": [
-      "[RD+] Torrentio 4k DV | HDR Oppenheimer.2023.Eng.Fre.Ger.Ita.Spa.Cze.Pol.2160p.BluRay.Hybrid.Remux.DV.HDR.HEVC.DTS-HD.MA-SGF.mkv 👤 9 💾 90.",
-      "[RD+] Torrentio 4k HDR Oppenheimer.2023.Eng.Fre.Ger.Ita.Spa.Cze.Pol.2160p.BluRay.Remux.HDR.HEVC.DTS-HD.MA-SGF 👤 16 💾 90.16 GB ⚙️ TorrentGa"
+      "[RD+] Torrentio 4k DV | HDR Oppenheimer.2023.Eng.Fre.Ger.Ita.Spa.Cze.Pol.2160p.BluRay.Hybrid.Remux.DV.HDR.HEVC.DTS-HD.MA-SGF.mkv 👤 16 💾 90",
+      "[RD+] Torrentio 4k HDR Oppenheimer.2023.Eng.Fre.Ger.Ita.Spa.Cze.Pol.2160p.BluRay.Remux.HDR.HEVC.DTS-HD.MA-SGF 👤 17 💾 90.16 GB ⚙️ TorrentGa"
      ]
     }
    },
@@ -1741,11 +1742,11 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 90,
-     "seen": 1796693347363,
+     "rank": 147,
+     "seen": 1797779720104,
      "audioStreams": 11,
      "evidence": [
-      "[RD+] Torrentio 4k Unabomber (2026) [4k 2160p][Esp] 👤 12 💾 10.82 GB ⚙️ Wolfmax4k 🇬🇧 / 🇪🇸 Unabomber (2026) [4k 2160p][Esp].mkv",
+      "[RD+] Torrentio 4k Unabomber (2026) [4k 2160p][Esp] 👤 13 💾 10.82 GB ⚙️ Wolfmax4k 🇬🇧 / 🇪🇸 Unabomber (2026) [4k 2160p][Esp].mkv",
       "[RD+] Torrentio 4k Unabomber (2026) 4K - Telegram @infoiptvs 👤 2 💾 10.82 GB ⚙️ EXT 🇬🇧 / 🇪🇸 Unabomber (2026) 4K - Telegram @infoiptvs.m"
      ]
     }
@@ -1774,9 +1775,9 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 96,
-     "seen": 1797124289351,
-     "audioStreams": 5,
+     "rank": 86,
+     "seen": 1797779720104,
+     "audioStreams": 6,
      "evidence": [
       "[RD+] Torrentio 1080p Succession S01e01-10 [1080p Ita Eng Spa H265 SubS][MirCrewRelease] REPACK byMe7alh Succession.S01e01.Ita.Eng.Spa.1080p",
       "[RD+] Torrentio 720p Succession - Temporada 1 [HDTV 720p][Cap.101][AC3 5.1 Castellano] 👤 1 💾 1.99 GB ⚙️ MejorTorrent 🇪🇸 Succession 720p "
@@ -1807,12 +1808,12 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 108,
-     "seen": 1797209711989,
-     "audioStreams": 13,
+     "rank": 114,
+     "seen": 1797779720104,
+     "audioStreams": 12,
      "evidence": [
       "[RD+] Torrentio 1080p Prisioneros [BDremux 1080p][AC3 5.1 Castellano-DTS 5.1 Ingles+Subs][ES-EN] 👤 4 💾 25.53 GB ⚙️ MejorTorrent 🇬🇧 / 🇪\ud83c",
-      "[RD+] Torrentio 1080p Prisioneros [BluRay 1080p][AC3 5.1 Castellano DTS 5.1-Ingles+Subs][ES-EN] 👤 16 💾 12.76 GB ⚙️ MejorTorrent 🇬🇧 / 🇪\ud83c"
+      "[RD+] Torrentio 1080p Prisioneros [BluRay 1080p][AC3 5.1 Castellano DTS 5.1-Ingles+Subs][ES-EN] 👤 23 💾 12.76 GB ⚙️ MejorTorrent 🇬🇧 / 🇪\ud83c"
      ]
     }
    },
@@ -1875,12 +1876,12 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 92,
-     "seen": 1797042562419,
-     "audioStreams": 13,
+     "rank": 94,
+     "seen": 1797779720104,
+     "audioStreams": 15,
      "evidence": [
       "[RD+] Torrentio 4k HDR Der.Kinderfluesterer.2026.GERMAN.DL.HDR.2160p.WEB.h265-TRB Sample/der.kinderfluesterer.2026.german.dl.hdr.2160p.web.h",
-      "[RD+] Torrentio 4k Susurran tu nombre (The Whisper Man) (2026) [4k 2160p][Esp] 👤 8 💾 16.93 GB ⚙️ Wolfmax4k 🇪🇸 Susurran tu nombre (The Wh"
+      "[RD+] Torrentio 4k Susurran tu nombre (The Whisper Man) (2026) [4k 2160p][Esp] 👤 9 💾 16.93 GB ⚙️ Wolfmax4k 🇪🇸 Susurran tu nombre (The Wh"
      ]
     }
    },
@@ -1908,12 +1909,12 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 91,
-     "seen": 1797124289351,
-     "audioStreams": 13,
+     "rank": 125,
+     "seen": 1797779720104,
+     "audioStreams": 14,
      "evidence": [
-      "[RD+] Torrentio 4k DV | HDR Sinners.2025.2160p.UHD.BluRay.REMUX.DV.P7.HDR.LATINO.FRE.ITA.TrueHD.Atmos-BTM 👤 66 💾 68.63 GB ⚙️ ThePirateBay ",
-      "[RD+] Torrentio 4k DV | HDR Sinners (2025) (2160p BluRay x265 10bit DV HDR TrueHD Atmos 7.1 English French Spanish r00t) [QxR] 👤 26 💾 31.7"
+      "[RD+] Torrentio 4k DV | HDR Sinners.2025.2160p.UHD.BluRay.REMUX.DV.P7.HDR.LATINO.FRE.ITA.TrueHD.Atmos-BTM 👤 63 💾 68.63 GB ⚙️ ThePirateBay ",
+      "[RD+] Torrentio 4k DV | HDR Sinners (2025) (2160p BluRay x265 10bit DV HDR TrueHD Atmos 7.1 English French Spanish r00t) [QxR] 👤 27 💾 31.7"
      ]
     }
    },
@@ -1939,8 +1940,8 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 106,
-     "seen": 1797209711989,
+     "rank": 112,
+     "seen": 1797779720104,
      "audioStreams": 11,
      "evidence": [
       "[RD+] Torrentio 4k Chacal [4k 2160p][Cap.101] 👤 4 💾 6.46 GB ⚙️ Wolfmax4k 🇪🇸 Chacal [4k 2160p][Cap.101](wolfmax4k.com).mkv",
@@ -2041,11 +2042,11 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 105,
-     "seen": 1797209711989,
+     "rank": 138,
+     "seen": 1797779720104,
      "audioStreams": 16,
      "evidence": [
-      "[RD+] Torrentio 4k Un talento unico (2025) [4k 2160p][Esp] 👤 9 💾 19.77 GB ⚙️ Wolfmax4k 🇪🇸 Un talento unico (2025) [4k 2160p][Esp].mkv",
+      "[RD+] Torrentio 4k Un talento unico (2025) [4k 2160p][Esp] 👤 10 💾 19.77 GB ⚙️ Wolfmax4k 🇪🇸 Un talento unico (2025) [4k 2160p][Esp].mkv",
       "[RD+] Torrentio 1080p Настройщик / Tuner [2025 BDRemux 1080p] Dub (CPI Films) + MVO (WinMedia TVShows) + Dub MVO DVO Ukr + Sub (Rus Ukr Eng "
      ]
     }
@@ -2075,12 +2076,12 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 112,
-     "seen": 1797209711989,
+     "rank": 115,
+     "seen": 1797779720104,
      "audioStreams": 10,
      "evidence": [
-      "[RD+] Torrentio 4k Mayday [4K 2160p][Esp] 👤 21 💾 20.63 GB ⚙️ Wolfmax4k 🇪🇸 Mayday [4K 2160p][Esp].mkv",
-      "[RD+] Torrentio 1080p Mayday [Bluray 1080p][Esp] 👤 28 💾 9.26 GB ⚙️ Wolfmax4k 🇪🇸 Mayday [Bluray 1080p][Esp].mkv"
+      "[RD+] Torrentio 4k Mayday [4K 2160p][Esp] 👤 16 💾 20.63 GB ⚙️ Wolfmax4k 🇪🇸 Mayday [4K 2160p][Esp].mkv",
+      "[RD+] Torrentio 1080p Mayday [Bluray 1080p][Esp] 👤 31 💾 9.26 GB ⚙️ Wolfmax4k 🇪🇸 Mayday [Bluray 1080p][Esp].mkv"
      ]
     }
    },
@@ -2109,11 +2110,11 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 63,
-     "seen": 1797124289351,
-     "audioStreams": 5,
+     "rank": 130,
+     "seen": 1797779720104,
+     "audioStreams": 12,
      "evidence": [
-      "[RD+] Torrentio 1080p Phony S01E01 1080p WEB H264-CAKES 👤 205 💾 1.24 GB ⚙️ EZTV 🇬🇧 / 🇯🇵 / 🇮🇹 / 🇵🇹 / 🇪🇸 / 🇰🇷 / 🇫🇷 / 🇩🇪 / 🇵",
+      "[RD+] Torrentio 1080p Phony S01E01 1080p WEB H264-CAKES 👤 169 💾 1.24 GB ⚙️ EZTV 🇬🇧 / 🇯🇵 / 🇮🇹 / 🇵🇹 / 🇪🇸 / 🇰🇷 / 🇫🇷 / 🇩🇪 / 🇵",
       "[RD+] Torrentio 1080p Phony.La.Otra.Madre.S01e01.2026.1080P-Dual-Lat 👤 2 💾 696.73 MB ⚙️ EXT Dual Audio / 🇲🇽 Phony.La.Otra.Madre.S01e01.2"
      ]
     }
@@ -2173,12 +2174,12 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 89,
-     "seen": 1797124289351,
+     "rank": 110,
+     "seen": 1797779720104,
      "audioStreams": 9,
      "evidence": [
-      "[RD+] Torrentio 4k Punales por la espalda De entre los muertos (2025) [4k 2160p][Esp] 👤 2 💾 21.42 GB ⚙️ Wolfmax4k 🇵🇹 / 🇪🇸 Punales por ",
-      "[RD+] Torrentio 4k Wake Up Dead Man: A Knives Out Mystery 2025 2160p WEBRip 👤 102 💾 6.54 GB ⚙️ YTS 🇬🇧 / 🇯🇵 / 🇷🇺 / 🇮🇹 / 🇵🇹 / 🇪🇸"
+      "[RD+] Torrentio 4k Punales por la espalda De entre los muertos (2025) [4k 2160p][Esp] 👤 5 💾 21.42 GB ⚙️ Wolfmax4k 🇵🇹 / 🇪🇸 Punales por ",
+      "[RD+] Torrentio 4k Wake Up Dead Man: A Knives Out Mystery 2025 2160p WEBRip 👤 109 💾 6.54 GB ⚙️ YTS 🇬🇧 / 🇯🇵 / 🇷🇺 / 🇮🇹 / 🇵🇹 / 🇪🇸"
      ]
     }
    },
@@ -2273,8 +2274,8 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 104,
-     "seen": 1797209711989,
+     "rank": 100,
+     "seen": 1797779720104,
      "audioStreams": 3,
      "evidence": [
       "[RD+] Torrentio 1080p Kiss Me (2026) [HDTV 1080p][Cap.101] 👤 2 💾 3.63 GB ⚙️ Wolfmax4k 🇪🇸 Kiss Me (2026) [HDTV 1080p][Cap.101].mkv",
@@ -2341,9 +2342,9 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 94,
-     "seen": 1797124289351,
-     "audioStreams": 6,
+     "rank": 95,
+     "seen": 1797779720104,
+     "audioStreams": 5,
      "evidence": [
       "[RD+] Torrentio 1080p One Piece [HDTV 1080p][Cap.101](wolfmax4k.com) 👤 10 💾 2.76 GB ⚙️ Wolfmax4k 🇪🇸 One Piece [HDTV 1080p][Cap.101](wolf",
       "[RD+] Torrentio 1080p [Erai-raws] One Piece - 0892 ~ 1089 [1080p][HEVC][BATCH][Multiple Subtitle] [ENG][POR-BR][SPA-LA][SPA][ARA][FRE][GER]["
@@ -2375,12 +2376,12 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 124,
-     "seen": 1797209711989,
+     "rank": 145,
+     "seen": 1797779720104,
      "audioStreams": 23,
      "evidence": [
       "[RD+] Torrentio 4k DV | HDR Spider-Man.No.Way.Home.2021.Eng.Fre.Ger.Ita.Por.Rus.Spa.Cze.Hun.Pol.Slo.Tha.Tur.Hin.Tam.Tel.2160p.BluRay.Remux.H",
-      "[RD+] Torrentio 4k DV | HDR Spider-Man.No.Way.Home.2021.2160p.UHD.BluRay.REMUX.DV.P7.HDR.MULTi.H265-BTM 👤 111 💾 80.69 GB ⚙️ EXT Multi Audi"
+      "[RD+] Torrentio 4k DV | HDR Spider-Man.No.Way.Home.2021.2160p.UHD.BluRay.REMUX.DV.P7.HDR.MULTi.H265-BTM 👤 107 💾 80.69 GB ⚙️ EXT Multi Audi"
      ]
     }
    },
@@ -2443,11 +2444,11 @@
       "Proveedor"
      ],
      "rank": 130,
-     "seen": 1797209711989,
-     "audioStreams": 34,
+     "seen": 1797779720104,
+     "audioStreams": 33,
      "evidence": [
       "[RD+] Torrentio 4320p HDR Masters of the Universe (2026) 4320p HDR Ai Upscale 7.1 Atmos MultiDub/Sub -Mesc 👤 2 💾 57.08 GB ⚙️ ThePirateBay ",
-      "[RD+] Torrentio 4k DV | HDR10+ Masters.Of.The.Universe.2026.2160p.UHD.BluRay.REMUX.DV.P7.HDR10+.MULTi.H265-BTM 👤 35 💾 72.97 GB ⚙️ ThePirat"
+      "[RD+] Torrentio 4k DV | HDR10+ Masters.Of.The.Universe.2026.2160p.UHD.BluRay.REMUX.DV.P7.HDR10+.MULTi.H265-BTM 👤 38 💾 72.97 GB ⚙️ ThePirat"
      ]
     }
    },
@@ -2475,8 +2476,8 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 118,
-     "seen": 1797209711989,
+     "rank": 125,
+     "seen": 1797779720104,
      "audioStreams": 7,
      "evidence": [
       "[RD+] Torrentio 4k DV | HDR Dark.Matter.2024.S01.Eng.Fre.Ger.Ita.Por.Spa.2160p.WEBMux.DV.HDR.HEVC.Atmos-SGF Dark.Matter.2024.S01E01.Eng.Fre.",
@@ -2509,8 +2510,8 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 121,
-     "seen": 1797209711989,
+     "rank": 144,
+     "seen": 1797779720104,
      "audioStreams": 11,
      "evidence": [
       "[RD+] Torrentio 4k Buena Suerte Pasalo Bien No Mueras (2026) [4K 2160p][Esp] 👤 14 💾 29.93 GB ⚙️ Wolfmax4k 🇪🇸 Buena Suerte Pasalo Bien No",
@@ -2542,9 +2543,9 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 98,
-     "seen": 1797209711989,
-     "audioStreams": 5,
+     "rank": 83,
+     "seen": 1797779720104,
+     "audioStreams": 4,
      "evidence": [
       "[RD+] Torrentio 4k HDR The.Boys.S01.Eng.Fre.Ger.Ita.Por.Spa.2160p.WEBMux.HDR.HEVC.DDP-SGF The.Boys.S01E01.Eng.Fre.Ger.Ita.Por.Spa.2160p.WEBM",
       "[RD+] Torrentio 1080p The.Boys.S01.Eng.Fre.Ger.Ita.Por.Spa.1080p.WEBMux.AVC.DDP-SGF The.Boys.S01E01.Eng.Fre.Ger.Ita.Por.Spa.1080p.WEBMux.AVC"
@@ -2610,8 +2611,8 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 100,
-     "seen": 1797209711989,
+     "rank": 97,
+     "seen": 1797779720104,
      "audioStreams": 3,
      "evidence": [
       "[RD+] Torrentio 1080p Perdidos 1 Temporada Completa [BluRay 1080p][AC3 5.1 Castellano DTS 5.1-Ingles+Subs][ES-EN] Perdidos 1x01 BD1080.www.d",
@@ -2644,12 +2645,12 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 109,
-     "seen": 1797209711989,
-     "audioStreams": 18,
+     "rank": 104,
+     "seen": 1797779720104,
+     "audioStreams": 17,
      "evidence": [
       "[RD+] Torrentio 4k DV | HDR Семь / Se7en (1995) UHD BDRemux 2160p | 4K | HDR10 | Dolby Vision 8.1 | D P P2 A L1 👤 4 💾 100.62 GB ⚙️ Rutor \ud83c",
-      "[RD+] Torrentio 4k DV | HDR Se7en.1995.Eng.Fre.Ger.Spa.Cze.Jpn.2160p.BluRay.Hybrid.Remux.DV.HDR.HEVC.DTS-HD.MA-SGF 👤 42 💾 69.89 GB ⚙️ Torr"
+      "[RD+] Torrentio 4k DV | HDR Se7en.1995.Eng.Fre.Ger.Spa.Cze.Jpn.2160p.BluRay.Hybrid.Remux.DV.HDR.HEVC.DTS-HD.MA-SGF 👤 50 💾 69.89 GB ⚙️ Torr"
      ]
     }
    },
@@ -2677,8 +2678,8 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 105,
-     "seen": 1797209711989,
+     "rank": 108,
+     "seen": 1797779720104,
      "audioStreams": 2,
      "evidence": [
       "[RD+] Torrentio 720p Person of Interest - Temporada 1 [HDTV 720p][Cap.101_123][AC3 5.1 Castellano][www.pctnew.com] Person of Interest - Temp",
@@ -2711,11 +2712,11 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 143,
-     "seen": 1797209711989,
+     "rank": 146,
+     "seen": 1797779720104,
      "audioStreams": 16,
      "evidence": [
-      "[RD+] Torrentio 4k DV | HDR Crime.101.2026.2160p.UHD.BluRya.REMUX.DV.P7.HDR.MULTi.TrueHD.Atmos.H265-BTM 👤 31 💾 79.93 GB ⚙️ ThePirateBay Mu",
+      "[RD+] Torrentio 4k DV | HDR Crime.101.2026.2160p.UHD.BluRya.REMUX.DV.P7.HDR.MULTi.TrueHD.Atmos.H265-BTM 👤 27 💾 79.93 GB ⚙️ ThePirateBay Mu",
       "[RD+] Torrentio 4k DV | HDR10+ Crime 101 (2026) (2160p UHD BluRay x265 10bit DV HDR10+ TrueHD Atmos 7.1 English + French + German + Italian "
      ]
     }
@@ -2745,12 +2746,12 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 110,
-     "seen": 1797209711989,
-     "audioStreams": 13,
+     "rank": 102,
+     "seen": 1797779720104,
+     "audioStreams": 14,
      "evidence": [
-      "[RD+] Torrentio 4k Pluribus [4k 2160p][Cap.101] 👤 6 💾 10.31 GB ⚙️ Wolfmax4k 🇪🇸 Pluribus [4k 2160p][Cap.101].mkv",
-      "[RD+] Torrentio 1080p Pluribus.S01E01.1080p.WEB.h264-ETHEL 👤 110 💾 4.26 GB ⚙️ ThePirateBay 🇬🇧 / 🇯🇵 / 🇷🇺 / 🇮🇹 / 🇵🇹 / 🇪🇸 / 🇰🇷 "
+      "[RD+] Torrentio 4k Pluribus [4k 2160p][Cap.101] 👤 7 💾 10.31 GB ⚙️ Wolfmax4k 🇪🇸 Pluribus [4k 2160p][Cap.101].mkv",
+      "[RD+] Torrentio 1080p Pluribus.S01E01.1080p.WEB.h264-ETHEL 👤 121 💾 4.26 GB ⚙️ ThePirateBay 🇬🇧 / 🇯🇵 / 🇷🇺 / 🇮🇹 / 🇵🇹 / 🇪🇸 / 🇰🇷 "
      ]
     }
    },
@@ -2811,8 +2812,8 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 107,
-     "seen": 1796693347363,
+     "rank": 105,
+     "seen": 1797779720104,
      "audioStreams": 2,
      "evidence": [
       "[RD+] Torrentio 720p Shetland [HDTV 720p][cap.101] 👤 1 💾 1.26 GB ⚙️ Wolfmax4k 🇪🇸 Shetland [HDTV 720p][cap.101](wolfmax4k.com).mkv",
@@ -2845,8 +2846,8 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 111,
-     "seen": 1797209711989,
+     "rank": 99,
+     "seen": 1797779720104,
      "audioStreams": 3,
      "evidence": [
       "[RD+] Torrentio 1080p House - Temporada 1 Completa [BluRay 1080p][AC3 5.1 Español Castellano] House 1x01.mkv 👤 4 💾 2.01 GB ⚙️ MejorTorrent",
@@ -2910,9 +2911,9 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 122,
-     "seen": 1797209711989,
-     "audioStreams": 38,
+     "rank": 120,
+     "seen": 1797779720104,
+     "audioStreams": 39,
      "evidence": [
       "[RD+] Torrentio 4k DV Lanterns.2026.S01E01.iNTERNAL.DV.2160p.WEB.h265-EDITH 👤 1 💾 8.07 GB ⚙️ EXT 🇬🇧 / 🇮🇹 / 🇵🇹 / 🇪🇸 / 🇫🇷 / 🇩🇪 /",
       "[RD+] Torrentio 4k HDR Lanterns.2026.S01E01.iNTERNAL.HDR.2160p.WEB.h265-EDITH 👤 4 💾 7.84 GB ⚙️ EXT 🇬🇧 / 🇮🇹 / 🇵🇹 / 🇪🇸 / 🇫🇷 / 🇩🇪"
@@ -2975,12 +2976,12 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 123,
-     "seen": 1797209711989,
+     "rank": 119,
+     "seen": 1797779720104,
      "audioStreams": 3,
      "evidence": [
       "[RD+] Torrentio 1080p Los asesinatos de Breslavia [HDTV 1080p][Cap.101] 👤 0 💾 1.33 GB ⚙️ Wolfmax4k 🇪🇸 Los asesinatos de Breslavia [HDTV ",
-      "[RD download] Torrentio 720p Los asesinatos de Breslavia [HDTV 720p][Cap.101] 👤 1 💾 1.32 GB ⚙️ Wolfmax4k 🇪🇸 Los asesinatos de Breslavia "
+      "[RD download] Torrentio 720p Los asesinatos de Breslavia [HDTV 720p][Cap.101] 👤 3 💾 1.32 GB ⚙️ Wolfmax4k 🇪🇸 Los asesinatos de Breslavia "
      ]
     }
    },
@@ -3009,12 +3010,12 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 111,
-     "seen": 1796693347363,
-     "audioStreams": 22,
+     "rank": 127,
+     "seen": 1797779720104,
+     "audioStreams": 23,
      "evidence": [
-      "[RD+] Torrentio 4k DV | HDR Coyote.VS.Acme.2026.2160p.UHD.BluRay.REMUX.DV.P7.HDR.MULTi.LAT.FRE.RUS.H265-BTM 👤 55 💾 51.45 GB ⚙️ EXT Multi A",
-      "[RD+] Torrentio 4k HDR Coyote.vs.acme.2026.2160p.x265.hdr.5.1-dual-lat-cinecalidad.my.mkv 👤 22 💾 7.08 GB ⚙️ EXT Dual Audio / 🇬🇧 / 🇪🇸 /"
+      "[RD+] Torrentio 4k DV | HDR Coyote.VS.Acme.2026.2160p.UHD.BluRay.REMUX.DV.P7.HDR.MULTi.LAT.FRE.RUS.H265-BTM 👤 80 💾 51.45 GB ⚙️ EXT Multi A",
+      "[RD+] Torrentio 4k DV | HDR10+ Coyote vs. Acme (2026) (2160p UHD BluRay x265 10bit DV HDR10+ TrueHD Atmos 7.1 r00t) [QxR] 👤 5 💾 16.67 GB ⚙"
      ]
     }
    },
@@ -3042,8 +3043,8 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 130,
-     "seen": 1797209711989,
+     "rank": 138,
+     "seen": 1797779720104,
      "audioStreams": 1,
      "evidence": [
       "[RD+] Torrentio HDTV Power - Temporada 1 [HDTV][Cap.101][Castellano][www.pctnew.com] 👤 2 💾 652.73 MB ⚙️ MejorTorrent 🇪🇸 Power - Temporad"
@@ -3074,9 +3075,9 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 100,
-     "seen": 1797209711989,
-     "audioStreams": 13,
+     "rank": 105,
+     "seen": 1797779720104,
+     "audioStreams": 11,
      "evidence": [
       "[RD+] Torrentio 4k HDR Heat [4K UHDremux][2160p][HDR10][DTS 5.1 AC3 5.1 Castellano-DTS-HD 5.1-Ingles+Subs][ES-EN] 👤 8 💾 54.88 GB ⚙️ MejorT",
       "[RD+] Torrentio 1080p Heat [BDremux 1080 px][AC3 5.1 Castellano-DTS 5.1 Ingles+Subs][ES-EN] 👤 2 💾 30.24 GB ⚙️ MejorTorrent 🇬🇧 / 🇪🇸 Hea"
@@ -3108,8 +3109,8 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 121,
-     "seen": 1797209711989,
+     "rank": 106,
+     "seen": 1797779720104,
      "audioStreams": 9,
      "evidence": [
       "[RD+] Torrentio 720p Expediente X - Temporada 1 Completa [BluRay Rip 720p][Cap. 101_124][AC3 2.0 Español Castellano-English-Subs] Expediente",
@@ -3142,11 +3143,11 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 102,
-     "seen": 1797209711989,
+     "rank": 126,
+     "seen": 1797779720104,
      "audioStreams": 12,
      "evidence": [
-      "[RD+] Torrentio 4k DV | HDR The.Departed.2006.2160p.REMUX.BluRay.DV.HDR.ENG.LATINO.CASTELLANO.ITA.RUS.DDP5.1.H265.MP4-BEN.THE.MEN 👤 1 💾 64",
+      "[RD+] Torrentio 4k DV | HDR The.Departed.2006.2160p.REMUX.BluRay.DV.HDR.ENG.LATINO.CASTELLANO.ITA.RUS.DDP5.1.H265.MP4-BEN.THE.MEN 👤 2 💾 64",
       "[RD+] Torrentio 1080p Infiltrados [BDremux 1080 px][AC3 5.1 Castellano-AC3 5.1 Ingles+Subs][ES-EN] 👤 1 💾 17.11 GB ⚙️ MejorTorrent 🇬🇧 / \ud83c"
      ]
     }
@@ -3175,8 +3176,8 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 113,
-     "seen": 1797209711989,
+     "rank": 107,
+     "seen": 1797779720104,
      "audioStreams": 3,
      "evidence": [
       "[RD+] Torrentio 720p Mad Men - Temporada 1 [HDTV 720p][Cap.101_113][AC3 5.1 Castellano][www.descargas2020.org][www.pctnew.org] Mad Men - Tem",
@@ -3240,8 +3241,8 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 115,
-     "seen": 1797209711989,
+     "rank": 116,
+     "seen": 1797779720104,
      "audioStreams": 5,
      "evidence": [
       "[RD+] Torrentio HDTV Modern Family - Temp.1 [HDTV][Cap.101_104][Spanish] Modern Family - Temp.1 [HDTV][Cap.101][Spanish][www.pctestrenos.com",
@@ -3307,9 +3308,9 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 117,
-     "seen": 1797209711989,
-     "audioStreams": 4,
+     "rank": 118,
+     "seen": 1797779720104,
+     "audioStreams": 5,
      "evidence": [
       "[RD+] Torrentio 1080p The Bear S01e01-08 [1080p Ita Eng Spa 5.1 HEVC10 SubS] byMe7alh [MIRCrew] The.Bear.S01e01.Ita.Eng.Spa.5.1.1080p.Hevc10",
       "[RD+] Torrentio 720p The Bear S01e01-08 [720p Ita Eng Spa 5.1 SubS] byMe7alh [MIRCrew] The.Bear.S01e01.Ita.Eng.Spa.5.1.720p.h264.SubS-Me7alh"
@@ -3340,12 +3341,12 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 106,
-     "seen": 1797209711989,
-     "audioStreams": 20,
+     "rank": 95,
+     "seen": 1797779720104,
+     "audioStreams": 21,
      "evidence": [
-      "[RD+] Torrentio 4k DV | HDR Deadpool.and.Wolverine.2024.Eng.Fre.Ger.Ita.Spa.Cze.Pol.2160p.BluRay.Hybrid.Remux.DV.HDR.HEVC.Atmos-SGF 👤 11 💾",
-      "[RD+] Torrentio 4k DV | HDR Deadpool And Wolverine (2024) [2160p.BluRay.REMUX.DV.P7.HDR.TrueHD.Atmos.7.1.H265] [ENG] [NapisyPL] 👤 85 💾 50."
+      "[RD+] Torrentio 4k DV | HDR Deadpool.and.Wolverine.2024.Eng.Fre.Ger.Ita.Spa.Cze.Pol.2160p.BluRay.Hybrid.Remux.DV.HDR.HEVC.Atmos-SGF 👤 13 💾",
+      "[RD+] Torrentio 4k DV | HDR Deadpool And Wolverine (2024) [2160p.BluRay.REMUX.DV.P7.HDR.TrueHD.Atmos.7.1.H265] [ENG] [NapisyPL] 👤 98 💾 50."
      ]
     }
    },
@@ -3373,11 +3374,11 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 129,
-     "seen": 1797209711989,
+     "rank": 134,
+     "seen": 1797779720104,
      "audioStreams": 5,
      "evidence": [
-      "[RD+] Torrentio HDTV American Horror Story - Temp.1 [HDTV][Cap.101][Spanish] 👤 0 💾 549.81 MB ⚙️ MejorTorrent 🇪🇸 American Horror Story - ",
+      "[RD+] Torrentio HDTV American Horror Story - Temp.1 [HDTV][Cap.101][Spanish] 👤 2 💾 549.81 MB ⚙️ MejorTorrent 🇪🇸 American Horror Story - ",
       "[RD+] Torrentio American Horror Story (2011) S01E01-E12 American Horror Story (2011) - 01x01 - Pilot.mkv 👤 1 💾 1.4 GB ⚙️ EXT 🇬🇧 / 🇪🇸 A"
      ]
     }
@@ -3407,12 +3408,12 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 117,
-     "seen": 1797209711989,
-     "audioStreams": 15,
+     "rank": 121,
+     "seen": 1797779720104,
+     "audioStreams": 16,
      "evidence": [
-      "[RD+] Torrentio 4k DV Pulp.Fiction.1994.Hybrid.2160p.UHD.Blu-ray.Remux.DV.HDR10P.HEVC.DTS-HD.MA.5.1-CiNEPHiLES 👤 75 💾 83.5 GB ⚙️ ThePirate",
-      "[RD+] Torrentio 4k HDR Pulp Fiction [4K UHDremux][2160p][HDR10][AC3 5.1-DTS 5.1 Castellano-DTS 5.1-Ingles+Subs][ES-EN] 👤 0 💾 76.39 GB ⚙️ W"
+      "[RD+] Torrentio 4k DV Pulp.Fiction.1994.Hybrid.2160p.UHD.Blu-ray.Remux.DV.HDR10P.HEVC.DTS-HD.MA.5.1-CiNEPHiLES 👤 87 💾 83.5 GB ⚙️ ThePirate",
+      "[RD+] Torrentio 4k DV | HDR Pulp.Fiction.1994.UNCUT.UHD.2160p.REMUX.Hybrid.HDR.DV.DTS-HD.TrueHD.5.1.H265-KC 👤 4 💾 82.18 GB ⚙️ ThePirateBay"
      ]
     }
    },
@@ -3440,11 +3441,11 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 119,
-     "seen": 1797209711989,
+     "rank": 110,
+     "seen": 1797779720104,
      "audioStreams": 7,
      "evidence": [
-      "[RD+] Torrentio 1080p Euphoria1x01.1080p.dual-lat.cinecalidad.lol.mp4 👤 3 💾 963.64 MB ⚙️ Cinecalidad Dual Audio / 🇲🇽 Euphoria 1x01.1080p",
+      "[RD+] Torrentio 1080p Euphoria1x01.1080p.dual-lat.cinecalidad.lol.mp4 👤 1 💾 963.64 MB ⚙️ Cinecalidad Dual Audio / 🇲🇽 Euphoria 1x01.1080p",
       "[RD+] Torrentio 1080p Euphoria US S01e01-10 [1080p Ita Eng Spa HEVC10 SubS] REPACK byMe7alh [MIRCrew] Euphoria.US.S01e01.Ita.Eng.Spa.1080p.H"
      ]
     }
@@ -3472,7 +3473,7 @@
       "Proveedor"
      ],
      "rank": 126,
-     "seen": 1797209711989,
+     "seen": 1797779720104,
      "audioStreams": 1,
      "evidence": [
       "[RD+] Torrentio 720p Mayor Of Kingstown - Temporada 1 [HDTV 720p][Cap.101][AC3 5.1 Castellano][www.AtomoHD.HOW] 👤 3 💾 2.36 GB ⚙️ MejorTorr"
@@ -3536,12 +3537,12 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 89,
-     "seen": 1797124289351,
+     "rank": 98,
+     "seen": 1797779720104,
      "audioStreams": 2,
      "evidence": [
-      "[RD+] Torrentio 1080p Ley y Orden Toronto [HDTV 1080p][Cap.101] 👤 7 💾 1.53 GB ⚙️ Wolfmax4k 🇪🇸 Ley y Orden Toronto [HDTV 1080p][Cap.101].",
-      "[RD+] Torrentio 720p Ley y Orden Toronto [HDTV 720p][Cap.101] 👤 11 💾 1.2 GB ⚙️ Wolfmax4k 🇪🇸 Ley y Orden Toronto [HDTV 720p][Cap.101].mkv"
+      "[RD+] Torrentio 1080p Ley y Orden Toronto [HDTV 1080p][Cap.101] 👤 5 💾 1.53 GB ⚙️ Wolfmax4k 🇪🇸 Ley y Orden Toronto [HDTV 1080p][Cap.101].",
+      "[RD+] Torrentio 720p Ley y Orden Toronto [HDTV 720p][Cap.101] 👤 9 💾 1.2 GB ⚙️ Wolfmax4k 🇪🇸 Ley y Orden Toronto [HDTV 720p][Cap.101].mkv"
      ]
     }
    },
@@ -3604,12 +3605,12 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 114,
-     "seen": 1797209711989,
+     "rank": 104,
+     "seen": 1797779720104,
      "audioStreams": 14,
      "evidence": [
-      "[RD+] Torrentio 1080p The Big Bang Theory (2007) Season 1 S01 Extras (1080p BluRay x265 HEVC 10bit AAC 5.1 English German Spanish RCVR) [QxR",
-      "[RD+] Torrentio 720p The Big Bang Theory - Temporada 1 [HDTV 720p][Cap.101_117][AC3 5.1 Castellano][www.descargas2020.org] The Big Bang Theo"
+      "[RD+] Torrentio 1080p La.Teoría.del.Big.Bang.S01E01.2007.1080p-Dual-Lat 👤 6 💾 1.3 GB ⚙️ Cinecalidad Dual Audio / 🇲🇽",
+      "[RD+] Torrentio 1080p The Big Bang Theory (2007) Season 1 S01 Extras (1080p BluRay x265 HEVC 10bit AAC 5.1 English German Spanish RCVR) [QxR"
      ]
     }
    },
@@ -3637,8 +3638,8 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 147,
-     "seen": 1797209711989,
+     "rank": 148,
+     "seen": 1797779720104,
      "audioStreams": 2,
      "evidence": [
       "[RD+] Torrentio 720p Las.Chicas.Gilmore.S01E01.2000.720p-Dual-Lat 👤 1 💾 335.64 MB ⚙️ Cinecalidad Dual Audio / 🇲🇽",
@@ -3803,12 +3804,12 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 137,
-     "seen": 1797209711989,
-     "audioStreams": 8,
+     "rank": 143,
+     "seen": 1797779720104,
+     "audioStreams": 9,
      "evidence": [
-      "[RD+] Torrentio 4k DV | HDR Marty.Supreme.2025.2160p.UHD.BluRay.REMUX.DV.P7.HDR.MULTi.TrueHD… 👤 74 💾 79.1 GB ⚙️ TorrentGalaxy Multi Audio ",
-      "[RD+] Torrentio 4k Marty Supreme (2025) [4k 2160p][Esp] 👤 13 💾 21.29 GB ⚙️ Wolfmax4k 🇪🇸 Marty Supreme (2025) [4k 2160p][Esp].mkv"
+      "[RD+] Torrentio 4k DV | HDR Marty.Supreme.2025.2160p.UHD.BluRay.REMUX.DV.P7.HDR.MULTi.TrueHD… 👤 64 💾 79.1 GB ⚙️ TorrentGalaxy Multi Audio ",
+      "[RD+] Torrentio 4k Marty Supreme (2025) [4k 2160p][Esp] 👤 15 💾 21.29 GB ⚙️ Wolfmax4k 🇪🇸 Marty Supreme (2025) [4k 2160p][Esp].mkv"
      ]
     }
    },
@@ -3837,12 +3838,12 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 78,
-     "seen": 1797124289351,
-     "audioStreams": 9,
+     "rank": 81,
+     "seen": 1797779720104,
+     "audioStreams": 8,
      "evidence": [
-      "[RD+] Torrentio 4k Un amor posible (2026) [4k 2160p][Esp] 👤 9 💾 25.26 GB ⚙️ Wolfmax4k 🇪🇸 Un amor posible (2026) [4k 2160p][Esp].mkv",
-      "[RD+] Torrentio 4k Ganeunghan sarang (2026) [2160p] [WEBRip] [x265] [10bit] [5.1] 👤 56 💾 7.44 GB ⚙️ UIndex 🇬🇧 / 🇯🇵 / 🇷🇺 / 🇮🇹 / 🇵\ud83c"
+      "[RD+] Torrentio 4k Un amor posible (2026) [4k 2160p][Esp] 👤 7 💾 25.26 GB ⚙️ Wolfmax4k 🇪🇸 Un amor posible (2026) [4k 2160p][Esp].mkv",
+      "[RD+] Torrentio 4k Ganeunghan sarang (2026) [2160p] [WEBRip] [x265] [10bit] [5.1] 👤 58 💾 7.44 GB ⚙️ UIndex 🇬🇧 / 🇯🇵 / 🇷🇺 / 🇮🇹 / 🇵\ud83c"
      ]
     }
    },
@@ -4037,8 +4038,8 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 131,
-     "seen": 1797209711989,
+     "rank": 127,
+     "seen": 1797779720104,
      "audioStreams": 6,
      "evidence": [
       "[RD+] Torrentio 1080p Peaky Blinders (2013) [tmdbid-60574] Season 01/Peaky Blinders - S01E01 - Episodio 1 - [BluRay-1080p][Dolby Digital Plu",
@@ -4104,8 +4105,8 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 109,
-     "seen": 1797209711989,
+     "rank": 113,
+     "seen": 1797779720104,
      "audioStreams": 15,
      "evidence": [
       "[RD+] Torrentio 4k DV | HDR The.Last.of.Us.S01.Eng.Fre.Ger.Ita.Spa.Cze.Jpn.2160p.BluRay.Remux.DV.HDR.HEVC.Atmos-SGF The.Last.of.Us.S01E01.En",
@@ -4170,12 +4171,12 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 136,
-     "seen": 1797209711989,
-     "audioStreams": 4,
+     "rank": 111,
+     "seen": 1797779720104,
+     "audioStreams": 5,
      "evidence": [
-      "[RD+] Torrentio 4k Teenage Sex And Death at Camp Miasma 2026 2160p AMZN WEB-DL DDP2… 👤 276 💾 11.85 GB ⚙️ TorrentGalaxy 🇬🇧 / 🇮🇹 / 🇵🇹 ",
-      "[RD+] Torrentio 4k Teenage Sex and Death at Camp Miasma 2026 2160p WEBRip 👤 140 💾 5.02 GB ⚙️ YTS 🇬🇧 / 🇮🇹 / 🇵🇹 / 🇪🇸 / 🇫🇷 / 🇩🇪 /"
+      "[RD+] Torrentio 4k Teenage Sex And Death at Camp Miasma 2026 2160p AMZN WEB-DL DDP2… 👤 289 💾 11.85 GB ⚙️ TorrentGalaxy 🇬🇧 / 🇮🇹 / 🇵🇹 ",
+      "[RD+] Torrentio 4k Teenage Sex and Death at Camp Miasma 2026 2160p WEBRip 👤 205 💾 5.02 GB ⚙️ YTS 🇬🇧 / 🇮🇹 / 🇵🇹 / 🇪🇸 / 🇫🇷 / 🇩🇪 /"
      ]
     }
    },
@@ -4235,11 +4236,11 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 123,
-     "seen": 1797209711989,
+     "rank": 131,
+     "seen": 1797779720104,
      "audioStreams": 10,
      "evidence": [
-      "[RD+] Torrentio 4k DV | HDR10+ Send.Help.2026.2160p.Hybrid.UHD.Bluray.REMUX.DV.HDR10+.MULTi.TrueHD.Atmos-BTM 👤 42 💾 56.87 GB ⚙️ ThePirateB",
+      "[RD+] Torrentio 4k DV | HDR10+ Send.Help.2026.2160p.Hybrid.UHD.Bluray.REMUX.DV.HDR10+.MULTi.TrueHD.Atmos-BTM 👤 43 💾 56.87 GB ⚙️ ThePirateB",
       "[RD+] Torrentio 4k DV | HDR Send Help (2026) (2160p UHD BluRay x265 10bit DV HDR10 TrueHD Atmos 7.1 English French German Italian Spanish r0"
      ]
     }
@@ -4268,8 +4269,8 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 133,
-     "seen": 1797209711989,
+     "rank": 144,
+     "seen": 1797779720104,
      "audioStreams": 3,
      "evidence": [
       "[RD+] Torrentio 720p El Ala Oeste De La Casa Blanca - Temporada 1 Completa [BluRay Rip 720p][Cap. 101_122][AC3 2.0 Castellano-AAC 2.0 Englis",
@@ -4332,9 +4333,9 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 136,
-     "seen": 1797209711989,
-     "audioStreams": 14,
+     "rank": 91,
+     "seen": 1797779720104,
+     "audioStreams": 11,
      "evidence": [
       "[RD+] Torrentio 4k DV Fallout.S01.Multi.29.Eng.Fre.Ger.Ita.Por.Spa.2160p.WEBMux.DV.HEVC.Atmos-SGF Fallout.S01E01.Multi.29.Eng.Fre.Ger.Ita.Po",
       "[RD+] Torrentio 4k HDR10+ | HDR Fallout.S01.Multi.29.Eng.Fre.Ger.Ita.Por.Spa.2160p.WEBMux.HDR10Plus.HDR.HEVC.Atmos-SGF Fallout.S01E01.Multi."
@@ -4398,12 +4399,12 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 104,
-     "seen": 1797209711989,
-     "audioStreams": 12,
+     "rank": 103,
+     "seen": 1797779720104,
+     "audioStreams": 13,
      "evidence": [
-      "[RD+] Torrentio 4k DV | HDR Gremlins.1984.UHD.2160p.REMUX.Hybrid.HDR10.DV.P8.DTS-HD.5.1.TrueHD.DDP.H265-KC 👤 7 💾 53.69 GB ⚙️ ThePirateBay ",
-      "[RD+] Torrentio 4k HDR gremlins [4K UHDremux][2160p][HDR10][AC3 5.1 Castellano-DTS-HD 5.1-Ingles+Subs][ES-EN] 👤 7 💾 49.81 GB ⚙️ MejorTorre"
+      "[RD+] Torrentio 4k DV | HDR Gremlins.1984.UHD.2160p.REMUX.Hybrid.HDR10.DV.P8.DTS-HD.5.1.TrueHD.DDP.H265-KC 👤 9 💾 53.69 GB ⚙️ ThePirateBay ",
+      "[RD+] Torrentio 4k HDR gremlins [4K UHDremux][2160p][HDR10][AC3 5.1 Castellano-DTS-HD 5.1-Ingles+Subs][ES-EN] 👤 6 💾 49.81 GB ⚙️ MejorTorre"
      ]
     }
    },
@@ -4498,8 +4499,8 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 138,
-     "seen": 1797209711989,
+     "rank": 123,
+     "seen": 1797779720104,
      "audioStreams": 2,
      "evidence": [
       "[RD+] Torrentio HDTV Shameless - Temp.1 [HDTV][Cap.101][Spanish] 👤 2 💾 781.72 MB ⚙️ MejorTorrent 🇪🇸 Shameless - Temp.1 [HDTV][Cap.101][S",
@@ -4530,12 +4531,12 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 129,
-     "seen": 1797209711989,
-     "audioStreams": 3,
+     "rank": 116,
+     "seen": 1797779720104,
+     "audioStreams": 4,
      "evidence": [
       "[RD+] Torrentio 1080p The Best Christmas Pageant Ever (2024) (1080p BluRay x265 10bit EAC3 Atmos 7.1 English French Spanish r00t) [QxR] The ",
-      "[RD+] Torrentio 720p La peor obra de Navidad (2024) [Bluray 720p][Esp] 👤 2 💾 2.38 GB ⚙️ Wolfmax4k 🇪🇸 La peor obra de Navidad (2024) [Blu"
+      "[RD+] Torrentio 720p La peor obra de Navidad (2024) [Bluray 720p][Esp] 👤 1 💾 2.38 GB ⚙️ Wolfmax4k 🇪🇸 La peor obra de Navidad (2024) [Blu"
      ]
     }
    },
@@ -4564,12 +4565,12 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 158,
-     "seen": 1797209711989,
-     "audioStreams": 12,
+     "rank": 140,
+     "seen": 1797779720104,
+     "audioStreams": 11,
      "evidence": [
       "[RD+] Torrentio 4k El botin (The Rip) (2026) [4k 2160p][Esp] 👤 4 💾 16.66 GB ⚙️ Wolfmax4k 🇪🇸 El botin (The Rip) (2026) [4k 2160p][Esp].mk",
-      "[RD+] Torrentio 4k The Rip 2026 2160p WEBRip 👤 100 💾 5.14 GB ⚙️ YTS 🇬🇧 / 🇯🇵 / 🇷🇺 / 🇮🇹 / 🇵🇹 / 🇪🇸 / 🇰🇷 / 🇨🇳 / 🇫🇷 / 🇩🇪 / "
+      "[RD+] Torrentio 4k The Rip 2026 2160p WEBRip 👤 99 💾 5.14 GB ⚙️ YTS 🇬🇧 / 🇯🇵 / 🇷🇺 / 🇮🇹 / 🇵🇹 / 🇪🇸 / 🇰🇷 / 🇨🇳 / 🇫🇷 / 🇩🇪 / \ud83c"
      ]
     }
    },
@@ -4698,8 +4699,8 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 103,
-     "seen": 1797209711989,
+     "rank": 145,
+     "seen": 1797779720104,
      "audioStreams": 2,
      "evidence": [
       "[RD+] Torrentio 480p В Филадельфии всегда солнечно / It's Always Sunny in Philadelphia / Сезон: 1-4 / Серии: 1-45 из 45 [2005-2008 DVDRemux]",
@@ -4730,12 +4731,12 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 141,
-     "seen": 1797209711989,
-     "audioStreams": 29,
+     "rank": 109,
+     "seen": 1797779720104,
+     "audioStreams": 27,
      "evidence": [
-      "[RD+] Torrentio 4k HDR Avengers.Infinity.War.2018.Eng.Fre.Ger.Ita.Spa.Jpn.2160p.BluRay.Remux.HDR.HEVC.Atmos-SGF 👤 8 💾 59.82 GB ⚙️ TorrentG",
-      "[RD+] Torrentio 4k HDR Vengadores Infinity War [4K UHDremux][2160p][HDR][AC3 5.1 Castellano DTS 5.1-Ingles+Subs][ES-EN] 👤 16 💾 53.17 GB ⚙️"
+      "[RD+] Torrentio 4k HDR Avengers.Infinity.War.2018.Eng.Fre.Ger.Ita.Spa.Jpn.2160p.BluRay.Remux.HDR.HEVC.Atmos-SGF 👤 15 💾 59.82 GB ⚙️ Torrent",
+      "[RD+] Torrentio 4k HDR Vengadores Infinity War [4K UHDremux][2160p][HDR][AC3 5.1 Castellano DTS 5.1-Ingles+Subs][ES-EN] 👤 18 💾 53.17 GB ⚙️"
      ]
     }
    },
@@ -4764,12 +4765,12 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 140,
-     "seen": 1797209711989,
+     "rank": 152,
+     "seen": 1797779720104,
      "audioStreams": 7,
      "evidence": [
       "[RD+] Torrentio 1080p Terapia sin filtro (2023) [tmdbid-136311] Season 01/Terapia sin filtro - S01E01 - Echarlo a suertes - [1080p][Dolby Di",
-      "[RD+] Torrentio 1080p Shrinking.S01.1080p.ATVP.WEB-DL.DDP5.1.Atmos.H264.Dual.YG⭐ S01E01.mkv 👤 4 💾 818.7 MB ⚙️ TorrentGalaxy Dual Audio / \ud83c"
+      "[RD+] Torrentio 1080p Shrinking.S01.1080p.ATVP.WEB-DL.DDP5.1.Atmos.H264.Dual.YG⭐ S01E01.mkv 👤 8 💾 818.7 MB ⚙️ TorrentGalaxy Dual Audio / \ud83c"
      ]
     }
    },
@@ -4830,8 +4831,8 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 142,
-     "seen": 1797209711989,
+     "rank": 133,
+     "seen": 1797779720104,
      "audioStreams": 9,
      "evidence": [
       "[RD+] Torrentio 1080p Simpsons.S01E01.1989.1080p-Dual-Lat 👤 3 💾 450.49 MB ⚙️ Cinecalidad Dual Audio / 🇲🇽",
@@ -4896,8 +4897,8 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 143,
-     "seen": 1797209711989,
+     "rank": 146,
+     "seen": 1797779720104,
      "audioStreams": 2,
      "evidence": [
       "[RD download] Torrentio 720p Bones - Temporada 1 [HDTV 720p][Cap.101_122][AC3 5.1 Castellano][www.pctnew.ORG] Bones - Temporada 1 [HDTV 720p",
@@ -4963,9 +4964,9 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 137,
-     "seen": 1797209711989,
-     "audioStreams": 2,
+     "rank": 149,
+     "seen": 1797779720104,
+     "audioStreams": 3,
      "evidence": [
       "[RD+] Torrentio 720p Doctor Who (2005) - Temporada 1 [HDTV 720p][Cap.101_107][AC3 5.1 Castellano][www.PCTRELOAD.COM] Doctor Who (2005) - Tem",
       "[RD+] Torrentio HDTV Doctor Who (2005) - Temporada 1 [HDTV][Cap.101_107][Castellano][www.PCTRELOAD.COM] Doctor Who (2005) - Temporada 1 [HDT"
@@ -4997,8 +4998,8 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 144,
-     "seen": 1797209711989,
+     "rank": 135,
+     "seen": 1797779720104,
      "audioStreams": 4,
      "evidence": [
       "[RD+] Torrentio 1080p The.Blacklist.S01E01.2013.1080p-Dual-Lat 👤 2 💾 1019.61 MB ⚙️ Cinecalidad Dual Audio / 🇲🇽 The.Blacklist.S01E01.2013",
@@ -5199,8 +5200,8 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 146,
-     "seen": 1797209711989,
+     "rank": 140,
+     "seen": 1797779720104,
      "audioStreams": 7,
      "evidence": [
       "[RD+] Torrentio 1080p Rick y Morty [HDTV 1080p][Cap.101] 👤 1 💾 744.11 MB ⚙️ Wolfmax4k 🇪🇸 Rick y Morty [HDTV 1080p][Cap.101].mkv",
@@ -5233,9 +5234,9 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 125,
-     "seen": 1797209711989,
-     "audioStreams": 9,
+     "rank": 134,
+     "seen": 1797779720104,
+     "audioStreams": 11,
      "evidence": [
       "[RD+] Torrentio 1080p С широко закрытыми глазами / Eyes Wide Shut [1999 Blu-ray disc (custom) 1080p] MVO + AVO (Визгунов) + Original Eng + S",
       "[RD+] Torrentio 1080p Eyes.Wide.Shut.1999.1080p.BluRay.COMPLETE.REMUX.ENG.LATINO.CASTELLANO.FRENCH.GERMAN.ITALIAN.RUS.PCM.5.1.VC1-BEN.THE.ME"
@@ -5334,9 +5335,9 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 147,
-     "seen": 1797209711989,
-     "audioStreams": 11,
+     "rank": 129,
+     "seen": 1797779720104,
+     "audioStreams": 12,
      "evidence": [
       "[RD+] Torrentio 4k DV | HDR Shang.Chi.And.The.Legend.Of.The.Ten.Rings.2021.2160p.UHD.BluRay.REMUX.DV.HDR.MULTi.TrueHD.Atmos.7.1.H265-BEN.THE",
       "[RD+] Torrentio 4k HDR Shang-Chi y la leyenda de los diez Anillos [4K UHDremux][2160p][HDR10][DTS 5.1 Castellano-TrueHD 5.1-Ingles+Subs][ES-"
@@ -5399,12 +5400,12 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 108,
-     "seen": 1797209711989,
+     "rank": 80,
+     "seen": 1797779720104,
      "audioStreams": 9,
      "evidence": [
       "[RD+] Torrentio 4k Furious.S01E01.REPACK.2160p.WEB.H265-TRB 👤 2 💾 5.44 GB ⚙️ EXT 🇬🇧 / 🇪🇸 furious.s01e01.repack.2160p.web.h265-TRB.mkv",
-      "[RD+] Torrentio 4k Furious [4k 2160p][Cap.101] 👤 10 💾 5.07 GB ⚙️ Wolfmax4k 🇪🇸 Furious [4k 2160p][Cap.101].mkv"
+      "[RD+] Torrentio 4k Furious [4k 2160p][Cap.101] 👤 8 💾 5.07 GB ⚙️ Wolfmax4k 🇪🇸 Furious [4k 2160p][Cap.101].mkv"
      ]
     }
    },
@@ -5465,9 +5466,9 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 135,
-     "seen": 1797209711989,
-     "audioStreams": 11,
+     "rank": 124,
+     "seen": 1797779720104,
+     "audioStreams": 10,
      "evidence": [
       "[RD+] Torrentio 4k Paradise [4k 2160p][Cap.101] 👤 2 💾 4.62 GB ⚙️ Wolfmax4k 🇪🇸 Paradise [4k 2160p][Cap.101](wolfmax4k.com).mkv",
       "[RD+] Torrentio 1080p Paradise [HDTV 1080p][Cap.101] 👤 3 💾 1.86 GB ⚙️ Wolfmax4k 🇪🇸 Paradise [HDTV 1080p][Cap.101](wolfmax4k.com).mkv"
@@ -5531,8 +5532,8 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 112,
-     "seen": 1797209711989,
+     "rank": 94,
+     "seen": 1797779720104,
      "audioStreams": 3,
      "evidence": [
       "[RD+] Torrentio 1080p Elsbeth [HDTV 1080p][Cap.101] 👤 0 💾 2.43 GB ⚙️ Wolfmax4k 🇪🇸 Elsbeth [HDTV 1080p][Cap.101](wolfmax4k.com).mkv",
@@ -5724,8 +5725,8 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 145,
-     "seen": 1797209711989,
+     "rank": 142,
+     "seen": 1797779720104,
      "audioStreams": 10,
      "evidence": [
       "[RD+] Torrentio 4k DV Andor.S01.UHD.BluRay.2160p.TrueHD.Atmos.7.1.DV.HEVC.HYBRID.REMUX-FraMeSToR Andor.S01E01.Kassa.UHD.BluRay.2160p.TrueHD.",
@@ -5758,12 +5759,12 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 153,
-     "seen": 1797209711989,
-     "audioStreams": 26,
+     "rank": 122,
+     "seen": 1797779720104,
+     "audioStreams": 27,
      "evidence": [
-      "[RD+] Torrentio 4k DV | HDR The Avengers.2012.2160p.60fps.Ai-Remaster.RIFE4.18.DV.HDR10.Atmos-Acemt01 👤 10 💾 65.9 GB ⚙️ TorrentGalaxy 🇬🇧",
-      "[RD+] Torrentio 4k DV | HDR The.Avengers.2012.2160p.BluRay.COMPLETE.REMUX.DV.HDR.MULTi.TrueHD.Atmos.7.1.Hybrid.H265-BEN.THE.MEN 👤 20 💾 65."
+      "[RD+] Torrentio 4k DV | HDR The Avengers.2012.2160p.60fps.Ai-Remaster.RIFE4.18.DV.HDR10.Atmos-Acemt01 👤 8 💾 65.9 GB ⚙️ TorrentGalaxy 🇬🇧 ",
+      "[RD+] Torrentio 4k DV | HDR The.Avengers.2012.2160p.BluRay.COMPLETE.REMUX.DV.HDR.MULTi.TrueHD.Atmos.7.1.Hybrid.H265-BEN.THE.MEN 👤 18 💾 65."
      ]
     }
    },
@@ -5989,11 +5990,11 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 161,
-     "seen": 1797209711989,
+     "rank": 150,
+     "seen": 1797779720104,
      "audioStreams": 4,
      "evidence": [
-      "[RD+] Torrentio 1080p Suits LA [HDTV 1080p][Cap.101] 👤 0 💾 1.23 GB ⚙️ Wolfmax4k 🇪🇸 Suits LA [HDTV 1080p][Cap.101].mkv",
+      "[RD+] Torrentio 1080p Suits LA [HDTV 1080p][Cap.101] 👤 1 💾 1.23 GB ⚙️ Wolfmax4k 🇪🇸 Suits LA [HDTV 1080p][Cap.101].mkv",
       "[RD download] Torrentio 720p Suits LA [HDTV 720p][Cap.101] 👤 2 💾 1.27 GB ⚙️ Wolfmax4k 🇪🇸 Suits LA [HDTV 720p][Cap.101].mkv"
      ]
     }
@@ -6288,8 +6289,8 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 161,
-     "seen": 1797209711989,
+     "rank": 142,
+     "seen": 1797779720104,
      "audioStreams": 15,
      "evidence": [
       "[RD+] Torrentio 4k DV | HDR The.Matrix.1999.Eng.Fre.Ger.Ita.Por.Spa.Cze.Hun.Pol.Rus.Tha.Tur.Jpn.2160p.BluRay.Remux.DV.HDR.HEVC.Atmos-SGF 👤 ",
@@ -6619,12 +6620,12 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 264,
-     "seen": 1797394790021,
-     "audioStreams": 13,
+     "rank": 137,
+     "seen": 1797779720104,
+     "audioStreams": 12,
      "evidence": [
       "[RD+] Torrentio 4k HDR Jumanji [4K UHDremux][2160p][HDR][AC3 5.1-DTS 5.1 Castellano True HD 5.1-Ingles+Subs][ES-EN] 👤 1 💾 45.35 GB ⚙️ Mejo",
-      "[RD+] Torrentio 4k HDR Jumanji 2017 [4K UHDmicro][2160p][HDR][AC3 5.1 Castellano-AC3 5.1-Ingles+Subs][ES-EN] 👤 0 💾 4.88 GB ⚙️ Wolfmax4k 🇬"
+      "[RD+] Torrentio 4k HDR Jumanji 2017 [4K UHDmicro][2160p][HDR][AC3 5.1 Castellano-AC3 5.1-Ingles+Subs][ES-EN] 👤 1 💾 4.88 GB ⚙️ Wolfmax4k 🇬"
      ]
     }
    },
@@ -6853,9 +6854,9 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 173,
-     "seen": 1797209711989,
-     "audioStreams": 5,
+     "rank": 129,
+     "seen": 1797779720104,
+     "audioStreams": 3,
      "evidence": [
       "[RD+] Torrentio 1080p VikingosTemporada 1 Completa [BluRay 1080p][AC3 5.1 Castellano DTS 5.1-Ingles+Subs][ES-EN] Vikingos S01E01 BD1080.pctf",
       "[RD+] Torrentio 1080p Vikingos Temporada 1-4 [BluRay 1080p HEVC X265][10 Bits][AC3 5.1 Castellano AC3 5.1-Ingles+Subs][ES-EN] Vikingos 1x01 "
@@ -6952,12 +6953,12 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 171,
-     "seen": 1797209711989,
+     "rank": 123,
+     "seen": 1797779720104,
      "audioStreams": 5,
      "evidence": [
       "[RD+] Torrentio 1080p Cronicas de Navidad [1080p][Castellano][wWw.EliteTorrent.BiZ] 👤 0 💾 4.3 GB ⚙️ Wolfmax4k 🇪🇸 Cr0nicaNav1dad.m1080p.C",
-      "[RD+] Torrentio 1080p The.christmas.chronicles.2018.1080P-Dual-Lat 👤 1 💾 1.67 GB ⚙️ Cinecalidad Dual Audio / 🇲🇽 The.christmas.chronicles"
+      "[RD+] Torrentio 1080p The.christmas.chronicles.2018.1080P-Dual-Lat 👤 5 💾 1.67 GB ⚙️ Cinecalidad Dual Audio / 🇲🇽 The.christmas.chronicles"
      ]
     }
    },
@@ -7120,8 +7121,8 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 177,
-     "seen": 1797316767326,
+     "rank": 136,
+     "seen": 1797779720104,
      "audioStreams": 4,
      "evidence": [
       "[RD+] Torrentio 720p Chicago Fire - Temporada 1 [HDTV 720p][Cap.101][AC3 5.1 Español Castellano] 👤 3 💾 1.44 GB ⚙️ MejorTorrent 🇪🇸 CF1017",
@@ -7488,8 +7489,8 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 149,
-     "seen": 1797209711989,
+     "rank": 137,
+     "seen": 1797779720104,
      "audioStreams": 3,
      "evidence": [
       "[RD+] Torrentio 720p FBI - Temporada 1 [HDTV 720p][Cap.101][AC3 5.1 Castellano][www.descargas2020.com] 👤 3 💾 1.7 GB ⚙️ MejorTorrent 🇪🇸 F",
@@ -7621,8 +7622,8 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 132,
-     "seen": 1797209711989,
+     "rank": 153,
+     "seen": 1797779720104,
      "audioStreams": 3,
      "evidence": [
       "[RD+] Torrentio 720p The Crown - Temporada 1 [HDTV 720p][Cap.101_110][AC3 5.1 Español Castellano] The Crown 720p 1x01 [www.newpct1.com].mkv ",
@@ -7786,12 +7787,12 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 218,
-     "seen": 1797316767326,
-     "audioStreams": 15,
+     "rank": 151,
+     "seen": 1797779720104,
+     "audioStreams": 14,
      "evidence": [
-      "[RD+] Torrentio 4k HDR X2 X-Men United 2003 UHD 2160p BluRay Remux HDR HEVC DTS-XLL 5 1 👤 44 💾 55.45 GB ⚙️ EXT 🇬🇧 / 🇯🇵 / 🇪🇸 / 🇨🇳 /",
-      "[RD+] Torrentio 4k HDR X2.X-Men.United.2003.Eng.Fre.Ger.Ita.Spa.Cze.Pol.Jpn.2160p.BluRay.Remux.HDR.HEVC.DTS-HD.MA-SGF 👤 14 💾 54.5 GB ⚙️ To"
+      "[RD+] Torrentio 4k HDR X2 X-Men United 2003 UHD 2160p BluRay Remux HDR HEVC DTS-XLL 5 1 👤 43 💾 55.45 GB ⚙️ EXT 🇬🇧 / 🇯🇵 / 🇪🇸 / 🇨🇳 /",
+      "[RD+] Torrentio 4k HDR X2.X-Men.United.2003.Eng.Fre.Ger.Ita.Spa.Cze.Pol.Jpn.2160p.BluRay.Remux.HDR.HEVC.DTS-HD.MA-SGF 👤 13 💾 54.5 GB ⚙️ To"
      ]
     }
    },
@@ -9181,8 +9182,8 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 213,
-     "seen": 1796694343228,
+     "rank": 133,
+     "seen": 1797779720104,
      "audioStreams": 11,
      "evidence": [
       "[RD+] Torrentio 4k DV | HDR Nosferatu (2024) Extended Cut (2160p BluRay x265 10bit DV HDR TrueHD Atmos 7.1 English Spanish French r00t) [QxR",
@@ -9448,12 +9449,12 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 80,
-     "seen": 1797124289351,
-     "audioStreams": 18,
+     "rank": 91,
+     "seen": 1797779720104,
+     "audioStreams": 23,
      "evidence": [
-      "[RD+] Torrentio 4k HDR One.Night.Only.2026.2160p.UHD.BluRay.RERUX.HDR.MULTi.LAT.FRE.GER.RUS.UKR-BTM 👤 5 💾 52.77 GB ⚙️ Cinecalidad Multi Au",
-      "[RD+] Torrentio 4k Una noche al ano (2026) [4k 2160p][Esp] 👤 7 💾 19.01 GB ⚙️ Wolfmax4k 🇪🇸 Una noche al ano (2026) [4k 2160p][Esp].mkv"
+      "[RD+] Torrentio 4k HDR One.Night.Only.2026.2160p.UHD.BluRay.RERUX.HDR.MULTi.LAT.FRE.GER.RUS.UKR-BTM 👤 3 💾 52.77 GB ⚙️ Cinecalidad Multi Au",
+      "[RD+] Torrentio 4k Una noche al ano (2026) [4k 2160p][Esp] 👤 5 💾 19.01 GB ⚙️ Wolfmax4k 🇪🇸 Una noche al ano (2026) [4k 2160p][Esp].mkv"
      ]
     }
    },
@@ -9480,8 +9481,8 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 248,
-     "seen": 1797316767326,
+     "rank": 154,
+     "seen": 1797779720104,
      "audioStreams": 2,
      "evidence": [
       "[RD+] Torrentio 720p Fire Country [HDTV 720p][Cap.101] 👤 1 💾 1.77 GB ⚙️ Wolfmax4k 🇪🇸 Fire Country [HDTV 720p][Cap.101](wolfmax4k.com).mk",
@@ -9545,12 +9546,12 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 244,
-     "seen": 1797316767326,
+     "rank": 90,
+     "seen": 1797779720104,
      "audioStreams": 3,
      "evidence": [
-      "[RD+] Torrentio 1080p Sheriff Country [HDTV 1080p][Cap.101] 👤 21 💾 1.51 GB ⚙️ Wolfmax4k 🇪🇸 Sheriff Country [HDTV 1080p][Cap.101].mkv",
-      "[RD+] Torrentio 720p Sheriff Country [HDTV 720p][Cap.101] 👤 24 💾 1.16 GB ⚙️ Wolfmax4k 🇪🇸 Sheriff Country [HDTV 720p][Cap.101].mkv"
+      "[RD+] Torrentio 1080p Sheriff Country [HDTV 1080p][Cap.101] 👤 18 💾 1.51 GB ⚙️ Wolfmax4k 🇪🇸 Sheriff Country [HDTV 1080p][Cap.101].mkv",
+      "[RD+] Torrentio 720p Sheriff Country [HDTV 720p][Cap.101] 👤 19 💾 1.16 GB ⚙️ Wolfmax4k 🇪🇸 Sheriff Country [HDTV 720p][Cap.101].mkv"
      ]
     }
    },
@@ -9905,11 +9906,11 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 88,
-     "seen": 1797124289351,
-     "audioStreams": 20,
+     "rank": 153,
+     "seen": 1797779720104,
+     "audioStreams": 22,
      "evidence": [
-      "[RD+] Torrentio 4k DV | HDR The.Super.Mario.Galaxy.Movie.2026.2160p.UHD.BluRay.REMUX.DV.P7.HDR.MULTi-BTM 👤 140 💾 58.84 GB ⚙️ ThePirateBay ",
+      "[RD+] Torrentio 4k DV | HDR The.Super.Mario.Galaxy.Movie.2026.2160p.UHD.BluRay.REMUX.DV.P7.HDR.MULTi-BTM 👤 130 💾 58.84 GB ⚙️ ThePirateBay ",
       "[RD+] Torrentio 4k DV | HDR The Super Mario Galaxy Movie (2026) (2160p UHD BluRay x265 10bit DV HDR10 TrueHD Atmos 7.1 English French Spanis"
      ]
     }
@@ -11495,8 +11496,8 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 224,
-     "seen": 1797316767326,
+     "rank": 147,
+     "seen": 1797779720104,
      "audioStreams": 3,
      "evidence": [
       "[RD+] Torrentio 1080p El Primer Matrimonio De Georgie y Mandy [HDTV 1080p][Cap.101] 👤 1 💾 1.63 GB ⚙️ Wolfmax4k 🇪🇸 El Primer Matrimonio D",
@@ -11626,12 +11627,12 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 186,
-     "seen": 1797316767326,
-     "audioStreams": 10,
+     "rank": 117,
+     "seen": 1797779720104,
+     "audioStreams": 9,
      "evidence": [
       "[RD+] Torrentio 4k Dune La profecia [4k 2160p][Cap.101] 👤 4 💾 9.58 GB ⚙️ Wolfmax4k 🇪🇸 Dune La profecia [4k 2160p][Cap.101](wolfmax4k.com",
-      "[RD+] Torrentio 720p Dune La profecia [HDTV 720p][Cap.101] 👤 11 💾 1.95 GB ⚙️ Wolfmax4k 🇪🇸 Dune La profecia [HDTV 720p][Cap.101](wolfmax4"
+      "[RD+] Torrentio 1080p Dune La profecia [HDTV 1080p][Cap.101] 👤 1 💾 3.38 GB ⚙️ Wolfmax4k 🇪🇸 Dune La profecia [HDTV 1080p][Cap.101](wolfma"
      ]
     }
    },
@@ -14306,11 +14307,12 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 316,
-     "seen": 1797394790021,
-     "audioStreams": 1,
+     "rank": 85,
+     "seen": 1797779720104,
+     "audioStreams": 2,
      "evidence": [
-      "[RD+] Torrentio 1080p HDR Naza.(2026).1080p.HDR.10bit.x265.DDP.VO.Sub.ITA.All28Subs.MTRx 👤 19 💾 911.67 MB ⚙️ EXT 🇬🇧 / 🇯🇵 / 🇷🇺 / 🇮🇹"
+      "[RD+] Torrentio 1080p HDR Naza.(2026).1080p.HDR.10bit.x265.DDP.VO.Sub.ITA.All28Subs.MTRx 👤 14 💾 911.67 MB ⚙️ EXT 🇬🇧 / 🇯🇵 / 🇷🇺 / 🇮🇹",
+      "[RD download] Torrentio 720p NAZA.2026.720p.10bit.WEBRip.6CH.x265.HEVC.mkv 👤 2 💾 743.8 MB ⚙️ EXT 🇬🇧 / 🇯🇵 / 🇮🇹 / 🇵🇹 / 🇪🇸 / 🇨🇳 /"
      ]
     }
    },
@@ -17609,8 +17611,8 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 415,
-     "seen": 1797522557103,
+     "rank": 89,
+     "seen": 1797779720104,
      "audioStreams": 3,
      "evidence": [
       "[RD+] Torrentio 1080p Boston Blue [HDTV 1080p][Cap.101] 👤 2 💾 1.52 GB ⚙️ MejorTorrent 🇪🇸 Boston Blue [HDTV 1080p][Cap.101].mkv",
@@ -18331,12 +18333,12 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 386,
-     "seen": 1796956730730,
-     "audioStreams": 8,
+     "rank": 120,
+     "seen": 1797779720104,
+     "audioStreams": 9,
      "evidence": [
       "[RD+] Torrentio 4k HDR Собиратель душ / Longlegs [2024 UHD BDRemux 2160p HDR10] Dub (Пифагор) + 4х MVO (HDRezka TVShows GoLTFilm LineFilm) +",
-      "[RD+] Torrentio 1080p HDR Longlegs 2024 REPACK UHD BluRay 1080p DDP 5 1 HDR10 x265-SM737 👤 22 💾 5.56 GB ⚙️ ThePirateBay 🇬🇧 / 🇯🇵 / 🇮🇹"
+      "[RD+] Torrentio 1080p HDR Longlegs 2024 REPACK UHD BluRay 1080p DDP 5 1 HDR10 x265-SM737 👤 24 💾 5.56 GB ⚙️ ThePirateBay 🇬🇧 / 🇯🇵 / 🇮🇹"
      ]
     }
    },
@@ -20833,12 +20835,12 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 425,
-     "seen": 1797522557103,
+     "rank": 101,
+     "seen": 1797779720104,
      "audioStreams": 3,
      "evidence": [
       "[RD+] Torrentio 4k Maxton Hall [4k 2160p][Cap.101] 👤 1 💾 5.05 GB ⚙️ Wolfmax4k 🇪🇸 Maxton Hall [4k 2160p][Cap.101].mkv",
-      "[RD+] Torrentio 1080p Maxton Hall Un Mundo Entre Nosotros [HDTV 1080p][Cap.101] 👤 1 💾 2.37 GB ⚙️ Wolfmax4k 🇪🇸 Maxton Hall Un Mundo Entre"
+      "[RD+] Torrentio 1080p Maxton Hall Un Mundo Entre Nosotros [HDTV 1080p][Cap.101] 👤 9 💾 2.37 GB ⚙️ Wolfmax4k 🇪🇸 Maxton Hall Un Mundo Entre"
      ]
     }
    },
@@ -25214,11 +25216,11 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 30,
-     "seen": 1797124289351,
+     "rank": 93,
+     "seen": 1797779720104,
      "audioStreams": 9,
      "evidence": [
-      "[RD+] Torrentio 4k El camino del pequeño guerrero (2026) [4k 2160p][Esp] 👤 56 💾 18.72 GB ⚙️ Wolfmax4k 🇪🇸 El camino del pequeño guerrero ",
+      "[RD+] Torrentio 4k El camino del pequeño guerrero (2026) [4k 2160p][Esp] 👤 30 💾 18.72 GB ⚙️ Wolfmax4k 🇪🇸 El camino del pequeño guerrero ",
       "[RD+] Torrentio 4k Way of the Warrior Kid (2026) [2160p] [WEBRip] [x265] [10bit] [5.1] 👤 100 💾 4.77 GB ⚙️ UIndex 🇬🇧 / 🇯🇵 / 🇷🇺 / 🇮🇹"
      ]
     }
@@ -26070,11 +26072,11 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 45,
-     "seen": 1797124289351,
+     "rank": 96,
+     "seen": 1797779720104,
      "audioStreams": 6,
      "evidence": [
-      "[RD+] Torrentio 4k Sweetpea [4k 2160p][Cap.101] 👤 5 💾 4.75 GB ⚙️ Wolfmax4k 🇪🇸 Sweetpea [4k 2160p][Cap.101](wolfmax4k.com).mkv",
+      "[RD+] Torrentio 4k Sweetpea [4k 2160p][Cap.101] 👤 2 💾 4.75 GB ⚙️ Wolfmax4k 🇪🇸 Sweetpea [4k 2160p][Cap.101](wolfmax4k.com).mkv",
       "[RD+] Torrentio 1080p Sweetpea [HDTV 1080p][Cap.101] 👤 2 💾 3.06 GB ⚙️ Wolfmax4k 🇪🇸 Sweetpea [HDTV 1080p][Cap.101](wolfmax4k.com).mkv"
      ]
     }
@@ -26172,8 +26174,8 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 47,
-     "seen": 1797124289351,
+     "rank": 122,
+     "seen": 1797779720104,
      "audioStreams": 2,
      "evidence": [
       "[RD download] Torrentio 720p Chicago Med - Temporada 1 [HDTV 720p][Cap.101_109][AC3 5.1 Castellano][www.PCTRELOAD.COM] Chicago Med - Tempora",
@@ -26269,12 +26271,12 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 49,
-     "seen": 1797124289351,
+     "rank": 141,
+     "seen": 1797779720104,
      "audioStreams": 5,
      "evidence": [
-      "[RD+] Torrentio 1080p Yaga [HDTV 1080p][Cap.101] 👤 15 💾 1.63 GB ⚙️ Wolfmax4k 🇪🇸 Yaga [HDTV1080p][Cap.101].mkv",
-      "[RD download] Torrentio 720p Yaga [HDTV 720p][Cap.101] 👤 18 💾 807.62 MB ⚙️ Wolfmax4k 🇪🇸 Yaga [HDTV 720p][Cap.101].mkv"
+      "[RD+] Torrentio 1080p Yaga [HDTV 1080p][Cap.101] 👤 6 💾 1.63 GB ⚙️ Wolfmax4k 🇪🇸 Yaga [HDTV1080p][Cap.101].mkv",
+      "[RD download] Torrentio 720p Yaga [HDTV 720p][Cap.101] 👤 8 💾 807.62 MB ⚙️ Wolfmax4k 🇪🇸 Yaga [HDTV 720p][Cap.101].mkv"
      ]
     }
    },
@@ -26467,12 +26469,12 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 53,
-     "seen": 1797124289351,
+     "rank": 92,
+     "seen": 1797779720104,
      "audioStreams": 7,
      "evidence": [
-      "[RD+] Torrentio 4k HDR Runner.2026.2160p.x265.hdr.5.1-dual-lat-cinecalidad.my.mkv 👤 20 💾 6.77 GB ⚙️ EXT Dual Audio / 🇬🇧 / 🇪🇸 / 🇲🇽 Ru",
-      "[RD+] Torrentio 4k Runner 2026 2160p WEBRip 👤 100 💾 4.37 GB ⚙️ YTS 🇬🇧 / 🇪🇸 Runner.2026.2160p.4K.WEB.x265.10bit.AAC5.1-[YTS.GG - YTS.BZ"
+      "[RD+] Torrentio 4k HDR Runner.2026.2160p.x265.hdr.5.1-dual-lat-cinecalidad.my.mkv 👤 18 💾 6.77 GB ⚙️ EXT Dual Audio / 🇬🇧 / 🇪🇸 / 🇲🇽 Ru",
+      "[RD+] Torrentio 4k Runner 2026 2160p WEBRip 👤 248 💾 4.37 GB ⚙️ YTS 🇬🇧 / 🇪🇸 Runner.2026.2160p.4K.WEB.x265.10bit.AAC5.1-[YTS.GG - YTS.BZ"
      ]
     }
    },
@@ -26601,12 +26603,12 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 55,
-     "seen": 1797124289351,
-     "audioStreams": 24,
+     "rank": 86,
+     "seen": 1797779720104,
+     "audioStreams": 26,
      "evidence": [
       "[RD+] Torrentio 4k DV | HDR Blade.Runner.2049.2017.2160p.BluRay.REMUX.DV.HDR.ENG.LATINO.CASTELLANO.CZE.FRE.HINDI.GER.ITA.HUN.PORTUGUESE.RUS.",
-      "[RD+] Torrentio 4k DV | HDR Blade.Runner.2049.2017.Hybrid.2160p.UHD.Blu-ray.Remux.HEVC.DV.HDR.TrueHD.7.1.Atmos-HDT 👤 39 💾 71.8 GB ⚙️ ThePi"
+      "[RD+] Torrentio 4k DV | HDR Blade.Runner.2049.2017.Hybrid.2160p.UHD.Blu-ray.Remux.HEVC.DV.HDR.TrueHD.7.1.Atmos-HDT 👤 41 💾 71.8 GB ⚙️ ThePi"
      ]
     }
    },
@@ -26667,8 +26669,8 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 78,
-     "seen": 1797692361534,
+     "rank": 79,
+     "seen": 1797779720104,
      "audioStreams": 6,
      "evidence": [
       "[RD+] Torrentio 4k Tomy (2026) [4K 2160p][Esp] 👤 3 💾 19.75 GB ⚙️ Wolfmax4k 🇪🇸 Tomy (2026) [4K 2160p][Esp].mkv",
@@ -26967,9 +26969,9 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 62,
-     "seen": 1797124289351,
-     "audioStreams": 19,
+     "rank": 80,
+     "seen": 1797779720104,
+     "audioStreams": 21,
      "evidence": [
       "[RD+] Torrentio 4k DV | HDR The.Dark.Knight.2008.Eng.Fre.Ger.Ita.Por.Spa.Cze.Hun.Pol.Rus.Tha.Jpn.2160p.BluRay.Hybrid.Remux.DV.HDR.HEVC.DTS-H",
       "[RD+] Torrentio 4k HDR El Caballero Oscuro [4K Remux][2160p][HDR][AC3 5.1 Castellano DTS 5.1-Ingles+Subs][ES-EN] 👤 2 💾 54.8 GB ⚙️ MejorTor"
@@ -27000,11 +27002,11 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 62,
-     "seen": 1797124289351,
+     "rank": 84,
+     "seen": 1797779720104,
      "audioStreams": 2,
      "evidence": [
-      "[RD+] Torrentio 1080p The Lowdown 2025 S01E01 1080p WEB h264-ETHEL 👤 46 💾 2.44 GB ⚙️ EZTV 🇬🇧 / 🇯🇵 / 🇮🇹 / 🇵🇹 / 🇪🇸 / 🇰🇷 / 🇨🇳 /",
+      "[RD+] Torrentio 1080p The Lowdown 2025 S01E01 1080p WEB h264-ETHEL 👤 44 💾 2.44 GB ⚙️ EZTV 🇬🇧 / 🇯🇵 / 🇮🇹 / 🇵🇹 / 🇪🇸 / 🇰🇷 / 🇨🇳 /",
       "[RD download] Torrentio 1080p The.Lowdown.S01E01.2025.WEB-DL.1080p-Dual-Lat 👤 4 💾 2.54 GB ⚙️ Cinecalidad Dual Audio / 🇲🇽 The.Lowdown.S01"
      ]
     }
@@ -27034,12 +27036,12 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 63,
-     "seen": 1797124289351,
+     "rank": 87,
+     "seen": 1797779720104,
      "audioStreams": 11,
      "evidence": [
-      "[RD+] Torrentio 4k DV | HDR10+ The.Housemaid.2025.2160p.UHD.BluRay.REMUX.DV.P7.HDR10+.MULTi.TrueHD.Atmos-BTM 👤 60 💾 86.27 GB ⚙️ ThePirateB",
-      "[RD+] Torrentio 1080p DV | HDR The Housemaid 2025 REPACK UHD BluRay 1080p DD Atmos 5 1 DoVi HDR10 x265-SM737 👤 135 💾 7.42 GB ⚙️ ThePirateB"
+      "[RD+] Torrentio 4k DV | HDR10+ The.Housemaid.2025.2160p.UHD.BluRay.REMUX.DV.P7.HDR10+.MULTi.TrueHD.Atmos-BTM 👤 52 💾 86.27 GB ⚙️ ThePirateB",
+      "[RD+] Torrentio 1080p DV | HDR The Housemaid 2025 REPACK UHD BluRay 1080p DD Atmos 5 1 DoVi HDR10 x265-SM737 👤 138 💾 7.42 GB ⚙️ ThePirateB"
      ]
     }
    },
@@ -27101,12 +27103,12 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 66,
-     "seen": 1797124289351,
-     "audioStreams": 3,
+     "rank": 93,
+     "seen": 1797779720104,
+     "audioStreams": 4,
      "evidence": [
       "[RD+] Torrentio 720p The Dropout Auge - Temporada 1 [HDTV 720p][Cap.101][AC3 5.1 Castellano][www.atomixHQ.Club] 👤 3 💾 1.43 GB ⚙️ MejorTorr",
-      "[RD+] Torrentio HDTV The Dropout Auge - Temporada 1 [HDTV][Cap.101][Castellano][www.atomixHQ.Club] 👤 1 💾 588.7 MB ⚙️ MejorTorrent 🇪🇸 The"
+      "[RD+] Torrentio HDTV The Dropout Auge - Temporada 1 [HDTV][Cap.101][Castellano][www.atomixHQ.Club] 👤 2 💾 588.7 MB ⚙️ MejorTorrent 🇪🇸 The"
      ]
     }
    },
@@ -27298,12 +27300,12 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 71,
-     "seen": 1797124289351,
+     "rank": 82,
+     "seen": 1797779720104,
      "audioStreams": 12,
      "evidence": [
-      "[RD+] Torrentio 4k DV | HDR The.Drama.2026.2160p.UHD.BluRay.REMUX.DV.P7.HDR.MULTi.TrueHD.Atmos.H265-BTM 👤 98 💾 68.3 GB ⚙️ ThePirateBay Mul",
-      "[RD+] Torrentio 4k El Drama (The Drama) (2026) [4k 2160p][Esp] 👤 19 💾 15 GB ⚙️ Wolfmax4k 🇪🇸 El Drama (The Drama) (2026) [4k 2160p][Esp]."
+      "[RD+] Torrentio 4k DV | HDR The.Drama.2026.2160p.UHD.BluRay.REMUX.DV.P7.HDR.MULTi.TrueHD.Atmos.H265-BTM 👤 84 💾 68.3 GB ⚙️ ThePirateBay Mul",
+      "[RD+] Torrentio 4k El Drama (The Drama) (2026) [4k 2160p][Esp] 👤 21 💾 15 GB ⚙️ Wolfmax4k 🇪🇸 El Drama (The Drama) (2026) [4k 2160p][Esp]."
      ]
     }
    },
@@ -27331,11 +27333,11 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 71,
-     "seen": 1797124289351,
+     "rank": 109,
+     "seen": 1797779720104,
      "audioStreams": 1,
      "evidence": [
-      "[RD+] Torrentio 1080p 100 Days of Deception S01E01 1080p WEB H264-KBBQ 👤 102 💾 2.65 GB ⚙️ EZTV 🇬🇧 / 🇯🇵 / 🇷🇺 / 🇮🇹 / 🇵🇹 / 🇪🇸 / \ud83c"
+      "[RD+] Torrentio 1080p 100 Days of Deception S01E01 1080p WEB H264-KBBQ 👤 103 💾 2.65 GB ⚙️ EZTV 🇬🇧 / 🇯🇵 / 🇷🇺 / 🇮🇹 / 🇵🇹 / 🇪🇸 / \ud83c"
      ]
     }
    },
@@ -27363,11 +27365,11 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 73,
-     "seen": 1797124289351,
-     "audioStreams": 22,
+     "rank": 97,
+     "seen": 1797779720104,
+     "audioStreams": 18,
      "evidence": [
-      "[RD+] Torrentio 4k DV | HDR Michael.2026.2160p.UHD.BluRay.REMUX.DV.P7.HDR.MULTi.TrueHD.Atmos.H265-BTM 👤 102 💾 83.07 GB ⚙️ ThePirateBay Mul",
+      "[RD+] Torrentio 4k DV | HDR Michael.2026.2160p.UHD.BluRay.REMUX.DV.P7.HDR.MULTi.TrueHD.Atmos.H265-BTM 👤 89 💾 83.07 GB ⚙️ ThePirateBay Mult",
       "[RD+] Torrentio 4k DV | HDR Michael 2026 2160p UHD BluRay DV P7 HDR TrueHD Atmos 7.1 x265 - RMXG 👤 1 💾 79.05 GB ⚙️ EXT 🇬🇧 / 🇯🇵 / 🇷🇺 "
      ]
     }
@@ -27460,11 +27462,11 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 75,
-     "seen": 1797124289351,
+     "rank": 118,
+     "seen": 1797779720104,
      "audioStreams": 1,
      "evidence": [
-      "[RD download] Torrentio 1080p Buddy (2026) 1080p WEBDL h265 ENG - ZeiZ 👤 84 💾 1.54 GB ⚙️ EXT 🇬🇧 / 🇪🇸 Buddy (2026) 1080p WEBDL h265 ENG"
+      "[RD download] Torrentio 1080p Buddy (2026) 1080p WEBDL h265 ENG - ZeiZ 👤 89 💾 1.54 GB ⚙️ EXT 🇬🇧 / 🇪🇸 Buddy (2026) 1080p WEBDL h265 ENG"
      ]
     }
    },
@@ -27560,12 +27562,12 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 77,
-     "seen": 1797124289351,
-     "audioStreams": 12,
+     "rank": 135,
+     "seen": 1797779720104,
+     "audioStreams": 15,
      "evidence": [
-      "[RD+] Torrentio 4k HDR Blade.Runner.1982.The.Final.Cut.Eng.Fre.Ger.Ita.Por.Spa.Cze.Pol.Rus.Jpn.2160p.BluRay.Remux.HDR.HEVC.Atmos-SGF 👤 8 💾",
-      "[RD+] Torrentio 4k HDR Blade Runner [4K UHDremux 2160p][HDR10][DTS-HD 7.1 Castellano-TrueHD 7.1-Ingles+Subs][ES-EN] 👤 0 💾 49.26 GB ⚙️ Wolf"
+      "[RD+] Torrentio 4k HDR Blade.Runner.1982.The.Final.Cut.Eng.Fre.Ger.Ita.Por.Spa.Cze.Pol.Rus.Jpn.2160p.BluRay.Remux.HDR.HEVC.Atmos-SGF 👤 5 💾",
+      "[RD+] Torrentio 4k HDR Blade Runner [4K UHDremux 2160p][HDR10][DTS-HD 7.1 Castellano-TrueHD 7.1-Ingles+Subs][ES-EN] 👤 1 💾 49.26 GB ⚙️ Wolf"
      ]
     }
    },
@@ -27627,8 +27629,8 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 82,
-     "seen": 1797124289351,
+     "rank": 152,
+     "seen": 1797779720104,
      "audioStreams": 14,
      "evidence": [
       "[RD+] Torrentio 4k The Hunger Games - Mockingjay - Part 2 (2015).4K.dual-lat.cinecalidad.cat.mkv 👤 0 💾 22.93 GB ⚙️ Cinecalidad Dual Audio ",
@@ -27661,8 +27663,8 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 82,
-     "seen": 1797124289351,
+     "rank": 92,
+     "seen": 1797779720104,
      "audioStreams": 4,
      "evidence": [
       "[RD+] Torrentio 1080p South.Park.S01E01.1997.1080p-Dual-Lat 👤 2 💾 209.76 MB ⚙️ Cinecalidad Dual Audio / 🇲🇽",
@@ -27761,8 +27763,8 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 84,
-     "seen": 1797124289351,
+     "rank": 82,
+     "seen": 1797779720104,
      "audioStreams": 2,
      "evidence": [
       "[RD+] Torrentio 720p Yellowstone.1x01.Dual.720p-lat 👤 1 💾 1.06 GB ⚙️ Cinecalidad Dual Audio / 🇲🇽 Yellowstone.1x01.Dual.720p-lat.mkv",
@@ -27860,12 +27862,12 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 90,
-     "seen": 1797124289351,
-     "audioStreams": 13,
+     "rank": 85,
+     "seen": 1797779720104,
+     "audioStreams": 11,
      "evidence": [
       "[RD+] Torrentio 4k DV Below S01E01 DV 2160p WEB H265-CROiSSANTS 👤 2 💾 6.46 GB ⚙️ EXT 🇬🇧 / 🇯🇵 / 🇷🇺 / 🇮🇹 / 🇵🇹 / 🇪🇸 / 🇰🇷 / 🇨🇳",
-      "[RD+] Torrentio 1080p Bajo la superficie [HDTV 1080p][Cap.101] 👤 8 💾 1.98 GB ⚙️ EXT 🇬🇧 / 🇪🇸 Bajo la superficie [HDTV 1080p][Cap.101].m"
+      "[RD+] Torrentio 1080p Bajo la superficie [HDTV 1080p][Cap.101] 👤 12 💾 1.98 GB ⚙️ EXT 🇬🇧 / 🇪🇸 Bajo la superficie [HDTV 1080p][Cap.101]."
      ]
     }
    },
@@ -27893,8 +27895,8 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 92,
-     "seen": 1797124289351,
+     "rank": 141,
+     "seen": 1797779720104,
      "audioStreams": 1,
      "evidence": [
       "[RD+] Torrentio 1080p The Weight (2026) [1080p][Latino] 👤 4 💾 1.81 GB ⚙️ EXT 🇲🇽 The Weight (2026) [1080p][Latino][VerPeliculasOnline.net"
@@ -27988,11 +27990,11 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 97,
-     "seen": 1797124289351,
-     "audioStreams": 9,
+     "rank": 90,
+     "seen": 1797779720104,
+     "audioStreams": 10,
      "evidence": [
-      "[RD+] Torrentio 4k DV | HDR Nobody.2021.2160p.BluRay.DV.HDR10.PLUS.ENG.LATINO.ITALIAN.HINDI.TrueHD.Atmos.7.1.H265-BEN.THE.MEN 👤 33 💾 21.9 ",
+      "[RD+] Torrentio 4k DV | HDR Nobody.2021.2160p.BluRay.DV.HDR10.PLUS.ENG.LATINO.ITALIAN.HINDI.TrueHD.Atmos.7.1.H265-BEN.THE.MEN 👤 40 💾 21.9 ",
       "[RD+] Torrentio 4k Nadie-(2021)-4K-dual-lat-cinecalidad.link.mkv 👤 0 💾 10.13 GB ⚙️ Cinecalidad Dual Audio / 🇲🇽 Nadie-(2021)-4K-dual-lat-"
      ]
     }
@@ -28021,12 +28023,12 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 97,
-     "seen": 1797124289351,
-     "audioStreams": 3,
+     "rank": 131,
+     "seen": 1797779720104,
+     "audioStreams": 2,
      "evidence": [
       "[RD+] Torrentio 1080p Nadie quiere esto [HDTV 1080p][Cap.101] 👤 2 💾 1.14 GB ⚙️ Wolfmax4k 🇪🇸 Nadie quiere esto [HDTV 1080p][Cap.101](wolf",
-      "[RD+] Torrentio 720p Nadie quiere esto [HDTV 720p][Cap.101] 👤 3 💾 773.47 MB ⚙️ Wolfmax4k 🇪🇸 Nadie quiere esto [HDTV 720p][Cap.101](wolfm"
+      "[RD download] Torrentio 720p Nadie quiere esto [HDTV 720p][Cap.101] 👤 3 💾 773.47 MB ⚙️ Wolfmax4k 🇪🇸 Nadie quiere esto [HDTV 720p][Cap.10"
      ]
     }
    },
@@ -28055,9 +28057,9 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 98,
-     "seen": 1797124289351,
-     "audioStreams": 12,
+     "rank": 136,
+     "seen": 1797779720104,
+     "audioStreams": 11,
      "evidence": [
       "[RD+] Torrentio 4k HDR Rocky [4Kreescalado][2160p][HDR10][DTS-HD 5.1-AC3 5.1 Castellano-DTS-HD 5.1-Ingles+Subs][ES-EN] 👤 4 💾 54.08 GB ⚙️ M",
       "[RD+] Torrentio 1080p Rocky.1976.1080P-Dual-Lat 👤 14 💾 1.94 GB ⚙️ Cinecalidad Dual Audio / 🇲🇽 Rocky.1976.1080P-Dual-Lat.mp4"
@@ -28087,8 +28089,8 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 101,
-     "seen": 1797209711989,
+     "rank": 151,
+     "seen": 1797779720104,
      "audioStreams": 3,
      "evidence": [
       "[RD+] Torrentio 1080p Its Florida Man [HDTV 1080p][Cap.101] 👤 1 💾 1.59 GB ⚙️ Wolfmax4k 🇪🇸 Its Florida Man [HDTV 1080p][Cap.101].mkv",
@@ -28119,11 +28121,11 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 111,
-     "seen": 1797209711989,
+     "rank": 117,
+     "seen": 1797779720104,
      "audioStreams": 1,
      "evidence": [
-      "[RD+] Torrentio 720p La Gran Escapada (2023) [Bluray 720p][Esp] 👤 2 💾 4.61 GB ⚙️ Wolfmax4k 🇪🇸 La Gran Escapada (2023) [Bluray 720p][Esp]"
+      "[RD+] Torrentio 720p La Gran Escapada (2023) [Bluray 720p][Esp] 👤 0 💾 4.61 GB ⚙️ Wolfmax4k 🇪🇸 La Gran Escapada (2023) [Bluray 720p][Esp]"
      ]
     }
    },
@@ -28151,8 +28153,8 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 116,
-     "seen": 1797209711989,
+     "rank": 111,
+     "seen": 1797779720104,
      "audioStreams": 6,
      "evidence": [
       "[RD+] Torrentio 4k DV 3.Body.Problem.S01.Eng.Fre.Ger.Ita.Por.Spa.Chi.Hin.Pol.Ukr.2160p.WEBMux.DV.HEVC.Atmos-SGF 3.Body.Problem.S01E01.Eng.Fr",
@@ -28640,11 +28642,11 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 205,
-     "seen": 1797316767326,
+     "rank": 149,
+     "seen": 1797779720104,
      "audioStreams": 2,
      "evidence": [
-      "[RD+] Torrentio 1080p Чудо на 34-ой улице / Miracle on 34th Street [1947 Blu-ray disc 1080p] [EUR] Dub + Original Eng + Sub Rus Ukr Eng 👤 9",
+      "[RD+] Torrentio 1080p Чудо на 34-ой улице / Miracle on 34th Street [1947 Blu-ray disc 1080p] [EUR] Dub + Original Eng + Sub Rus Ukr Eng 👤 4",
       "[RD download] Torrentio 1080p Milagro.En.La.Calle.34.1947.1080p-dual-lat 👤 1 💾 1.9 GB ⚙️ Cinecalidad Dual Audio / 🇬🇧 / 🇲🇽 Milagro.En.L"
      ]
     }
@@ -28869,11 +28871,11 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 241,
-     "seen": 1797316767326,
+     "rank": 148,
+     "seen": 1797779720104,
      "audioStreams": 3,
      "evidence": [
-      "[RD+] Torrentio 4k DV | HDR Trading.Places.1983.UHD.2160p.REMUX.HDR10.DV.P7.TrueHD.5.1.DTS-HD.DDP.H265-KC 👤 27 💾 59.13 GB ⚙️ ThePirateBay ",
+      "[RD+] Torrentio 4k DV | HDR Trading.Places.1983.UHD.2160p.REMUX.HDR10.DV.P7.TrueHD.5.1.DTS-HD.DDP.H265-KC 👤 22 💾 59.13 GB ⚙️ ThePirateBay ",
       "[RD download] Torrentio 1080p Trading Places (1983) 1080p H.264 ENG-FRE-SPA (moviesbyrizzo) multisub 👤 2 💾 3.9 GB ⚙️ 1337x Multi Subs / 🇬"
      ]
     }
@@ -28934,9 +28936,9 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 260,
-     "seen": 1797394790021,
-     "audioStreams": 5,
+     "rank": 150,
+     "seen": 1797779720104,
+     "audioStreams": 6,
      "evidence": [
       "[RD+] Torrentio 4k HDR Dune Version.Extendida [4Kreescaldo][2160p][HDR10][AC3 2.0 Castellano-Ingles DTS-HD 5.1+Subs][ES-EN] 👤 4 💾 54.42 GB",
       "[RD+] Torrentio 1080p Dune [MicroHD][1080 px][DTS 5.1-Castellano-DTS 5.1 Ingles+Subs][ES-EN] 👤 1 💾 4.47 GB ⚙️ MejorTorrent 🇬🇧 / 🇪🇸 Dun"
@@ -29260,8 +29262,8 @@
      "services": [
       "Proveedor"
      ],
-     "rank": 274,
-     "seen": 1797394790021,
+     "rank": 143,
+     "seen": 1797779720104,
      "audioStreams": 1,
      "evidence": [
       "[RD download] Torrentio 1080p 2.Chicas.Quebradas.S01E01.2011.1080p-Dual-Lat 👤 1 💾 585.41 MB ⚙️ Cinecalidad Dual Audio / 🇲🇽"
@@ -32212,16 +32214,274 @@
     "Thriller"
    ],
    "rating": 70
+  },
+  "tt18270542": {
+   "id": "tt18270542",
+   "type": "movie",
+   "firstSeen": 1797779720104,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 84,
+     "seen": 1797779720104,
+     "audioStreams": 4,
+     "evidence": [
+      "[RD+] Torrentio 1080p Ray Gunn (2026) [Bluray 1080p][Esp] 👤 176 💾 3.14 GB ⚙️ Wolfmax4k 🇪🇸 Ray Gunn (2026) [Bluray 1080p][Esp].mkv",
+      "[RD+] Torrentio 1080p Ray Gunn Castellano-Ingles+Subt Castellano-Ingles+forzados H264 E-AC3 5.1 BD-Rip hd 1080p 👤 71 💾 2.89 GB ⚙️ TorrentG"
+     ]
+    }
+   },
+   "name": "Ray Gunn",
+   "poster": "https://images.metahub.space/poster/small/tt18270542/img",
+   "background": "https://images.metahub.space/background/medium/tt18270542/img",
+   "description": "The film is a passion project of Bird's that he's being trying to make for nearly 30 years. Originally created alongside Matthew Robbins, it's reportedly the story of the last human private detective, Raymund Gunn, in a future wor...",
+   "releaseInfo": "2026",
+   "genres": [
+    "Animation",
+    "Family",
+    "Sci-Fi"
+   ]
+  },
+  "tt0094012": {
+   "id": "tt0094012",
+   "type": "movie",
+   "firstSeen": 1797779720104,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 99,
+     "seen": 1797779720104,
+     "audioStreams": 8,
+     "evidence": [
+      "[RD+] Torrentio 4k DV La loca historia de las galaxias [4K UHDremux][2160p][Dolby Vision][AC3 5.1-Castellano-Ingles DTS-HD 5.1+Subs][ES-EN] ",
+      "[RD+] Torrentio 4k HDR La loca historia de las galaxias [4K UHDmicro][2160p][HDR10][AC3 5.1-Castellano-Ingles DTS-HD 5.1+Subs][ES-EN] 👤 1 \ud83d"
+     ]
+    }
+   },
+   "name": "Spaceballs",
+   "poster": "https://images.metahub.space/poster/small/tt0094012/img",
+   "background": "https://images.metahub.space/background/medium/tt0094012/img",
+   "description": "A star-pilot for hire and his trusty half-dog sidekick must come to the rescue of a spoiled princess and save Planet Druidia from the clutches of the evil Spaceballs.",
+   "releaseInfo": "1987",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Sci-Fi"
+   ],
+   "rating": 71
+  },
+  "tt32333324": {
+   "id": "tt32333324",
+   "type": "movie",
+   "firstSeen": 1797779720104,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 108,
+     "seen": 1797779720104,
+     "audioStreams": 13,
+     "evidence": [
+      "[RD+] Torrentio 4k DV | HDR Batman.Knightfall.Part.1.Knightfall.2026.2160p.UHD.BluRay.REMUX.DV.HDR.MULTI-BTM 👤 61 💾 48.86 GB ⚙️ ThePirateB",
+      "[RD+] Torrentio 4k DV | HDR Batman: Knightfall - Part 1: Knightfall (2026) (2160p UHD BluRay… 👤 78 💾 10.92 GB ⚙️ TorrentGalaxy 🇬🇧 / 🇵🇹"
+     ]
+    }
+   },
+   "name": "Batman: Knightfall - Part 1: Knightfall",
+   "poster": "https://images.metahub.space/poster/small/tt32333324/img",
+   "background": "https://images.metahub.space/background/medium/tt32333324/img",
+   "description": "When the mysterious behemoth known only as Bane frees Batman's entire rogue's gallery from Arkham Asylum, the Caped Crusader is pushed to his mental and physical breaking point.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure"
+   ],
+   "rating": 78
+  },
+  "tt38807532": {
+   "id": "tt38807532",
+   "type": "movie",
+   "firstSeen": 1797779720104,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 112,
+     "seen": 1797779720104,
+     "audioStreams": 3,
+     "evidence": [
+      "[RD+] Torrentio 1080p Batman Knightfall Part 2 Knightquest 2026 m1080p BluRay x264-GeneMige 👤 15 💾 1.73 GB ⚙️ UIndex 🇬🇧 / 🇪🇸 / 🇫🇷 Ba",
+      "[RD+] Torrentio 1080p Batman Knightfall Part 2 Knightquest 2026 1080p Bluray 10Bit DDP5 1 x265-NeoNoir 👤 45 💾 1.72 GB ⚙️ UIndex 🇬🇧 / 🇪\ud83c"
+     ]
+    }
+   },
+   "name": "Batman Knightfall Part 2: Knightquest",
+   "poster": "https://images.metahub.space/poster/small/tt38807532/img",
+   "background": "https://images.metahub.space/background/medium/tt38807532/img",
+   "description": "Arkham Asylum's destruction releases Gotham's most dangerous criminals onto the streets. Batman must recapture them while being pushed to his breaking point, leading to an ultimate showdown with the formidable Bane.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Crime"
+   ]
+  },
+  "tt38681839": {
+   "id": "tt38681839",
+   "type": "series",
+   "firstSeen": 1797779720104,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 114,
+     "seen": 1797779720104,
+     "audioStreams": 2,
+     "evidence": [
+      "[RD+] Torrentio 1080p The Riot S01E01 1080p WEB h264-GRACE 👤 40 💾 2.77 GB ⚙️ EZTV 🇬🇧 / 🇯🇵 / 🇷🇺 / 🇮🇹 / 🇵🇹 / 🇪🇸 / 🇰🇷 / 🇨🇳 / ",
+      "[RD+] Torrentio 1080p The.Riot.S01E01.1080p.WEB.h264-GRACE 👤 1 💾 2.77 GB ⚙️ EXT 🇬🇧 / 🇯🇵 / 🇷🇺 / 🇮🇹 / 🇵🇹 / 🇪🇸 / 🇰🇷 / 🇨🇳 / 🇫"
+     ]
+    }
+   },
+   "name": "Bunt",
+   "poster": "https://images.metahub.space/poster/small/tt38681839/img",
+   "background": "https://images.metahub.space/background/medium/tt38681839/img",
+   "description": "Chaos erupts as inmates seize control during Poland's largest post-war prison uprising. Amid violence and political scheming, two ex-cellmates now on opposing sides race to stop a looming bloodbath and save lives.",
+   "releaseInfo": "2026–",
+   "genres": [
+    "Drama"
+   ]
+  },
+  "tt5180504": {
+   "id": "tt5180504",
+   "type": "series",
+   "firstSeen": 1797779720104,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 115,
+     "seen": 1797779720104,
+     "audioStreams": 1,
+     "evidence": [
+      "[RD+] Torrentio HDTV The Witcher - Temporada 1 [HDTV][Cap.101].avi 👤 11 💾 715.94 MB ⚙️ MejorTorrent 🇪🇸 The Witcher - Temporada 1 [HDTV]["
+     ]
+    }
+   },
+   "name": "The Witcher",
+   "poster": "https://images.metahub.space/poster/small/tt5180504/img",
+   "background": "https://images.metahub.space/background/medium/tt5180504/img",
+   "description": "Geralt of Rivia, a solitary monster hunter, struggles to find his place in a world where people often prove more wicked than beasts.",
+   "releaseInfo": "2019–",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama"
+   ],
+   "rating": 78
+  },
+  "tt0098936": {
+   "id": "tt0098936",
+   "type": "series",
+   "firstSeen": 1797779720104,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 121,
+     "seen": 1797779720104,
+     "audioStreams": 2,
+     "evidence": [
+      "[RD+] Torrentio 720p Twin Peaks - Temporada 1 [HDTV 720p][Cap.101][AC3 5.1 Español Castellano] 👤 2 💾 3.26 GB ⚙️ MejorTorrent 🇪🇸 TwinPeak",
+      "[RD download] Torrentio Serie Twin Peaks De David Lynch Completa En Castellano: Por Guitotok 01 - Pistas Sin Salida.avi 👤 1 💾 349.35 MB ⚙️"
+     ]
+    }
+   },
+   "name": "Twin Peaks",
+   "poster": "https://live.metahub.space/poster/small/tt0098936/img",
+   "background": "https://live.metahub.space/background/medium/tt0098936/img",
+   "description": "The body of Laura Palmer is washed up on a beach near the small Washington state town of Twin Peaks. FBI Special Agent Dale Cooper is called in to investigate her strange demise only to uncover a web of mystery that ultimately leads him deep into the heart of the surrounding woodland and his very own soul.",
+   "releaseInfo": "1990–2017",
+   "genres": [
+    "Drama",
+    "Mystery"
+   ],
+   "rating": 87
+  },
+  "tt0075860": {
+   "id": "tt0075860",
+   "type": "movie",
+   "firstSeen": 1797779720104,
+   "byCountry": {
+    "provider": {
+     "variants": [
+      "castellano",
+      "latino"
+     ],
+     "services": [
+      "Proveedor"
+     ],
+     "rank": 139,
+     "seen": 1797779720104,
+     "audioStreams": 11,
+     "evidence": [
+      "[RD+] Torrentio 4k HDR Encuentros en la tercera fase (40.Aniversario) [Full UHD][2160p][HDR10][AC3 5.1 Castellano DTS-HD 5.1-Ingles+Subs][ES",
+      "[RD+] Torrentio 1080p Close Encounters of the Third Kind (1977) 40th Anniv DC (1080p BluRay x265 HEVC 10bit AAC 5.1 Tigole) [QxR] 👤 45 💾 6"
+     ]
+    }
+   },
+   "name": "Close Encounters of the Third Kind",
+   "poster": "https://images.metahub.space/poster/small/tt0075860/img",
+   "background": "https://images.metahub.space/background/medium/tt0075860/img",
+   "description": "An Indiana electric lineman finds his quiet and ordinary daily life turned upside down after a close encounter with a UFO, spurring him to an obsessed cross-country quest for answers as a momentous event approaches.",
+   "releaseInfo": "1977",
+   "genres": [
+    "Drama",
+    "Sci-Fi"
+   ],
+   "rating": 76
   }
  },
- "lastRun": "2026-12-19T14:59:21.534Z",
+ "lastRun": "2026-12-20T15:15:20.104Z",
  "health": {
   "provider": {
    "ok": true,
-   "at": "2026-12-19T14:59:21.534Z",
+   "at": "2026-12-20T15:15:20.104Z",
    "probed": 150,
    "errors": 0,
-   "empty": 0
+   "empty": 1
   }
  }
 }
